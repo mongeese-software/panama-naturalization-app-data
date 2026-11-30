@@ -14,7 +14,7 @@
     {
       "questionId": 1,
       "prompt": { "es": "¿Con qué otro nombre se conoce a la Constitución?", "en": "What other name is the Constitution known by?" },
-      "correct": { "es": "Carta Magna", "en": "Magna Carta (Carta Magna)" },
+      "correct": { "es": "Carta Magna", "en": "Magna Carta" },
       "wrong": [
         { "es": "Código Civil", "en": "Civil Code" },
         { "es": "Gaceta Oficial", "en": "Official Gazette" },
@@ -34,7 +34,7 @@
     {
       "questionId": 2,
       "prompt": { "es": "¿Cuántas constituciones ha tenido la República de Panamá?", "en": "How many constitutions has the Republic of Panama had?" },
-      "correct": { "es": "Cuatro (1904, 1941, 1946 y 1972)", "en": "Four (1904, 1941, 1946, and 1972)" },
+      "correct": { "es": "Cuatro", "en": "Four" },
       "wrong": [
         { "es": "Dos", "en": "Two" },
         { "es": "Tres", "en": "Three" },
@@ -274,7 +274,7 @@
     {
       "questionId": 23,
       "prompt": { "es": "¿Quién nombra al gobernador de una provincia?", "en": "Who appoints a province's governor?" },
-      "correct": { "es": "El Órgano Ejecutivo (el presidente, por conducto del ministro de Gobierno)", "en": "The Executive Branch (the President, through the Minister of Government)" },
+      "correct": { "es": "El Órgano Ejecutivo", "en": "The Executive Branch" },
       "wrong": [
         { "es": "Los votantes de la provincia", "en": "The voters of the province" },
         { "es": "La Asamblea Nacional", "en": "The National Assembly" },
@@ -304,7 +304,7 @@
     {
       "questionId": 25,
       "prompt": { "es": "¿Cuál de estas es una función del Tribunal Electoral?", "en": "Which of these is a function of the Electoral Tribunal?" },
-      "correct": { "es": "Expedir la cédula de identidad personal", "en": "Issuing the personal identity card (cédula)" },
+      "correct": { "es": "Expedir la cédula de identidad personal", "en": "Issuing the personal identity card" },
       "wrong": [
         { "es": "Expedir los pasaportes", "en": "Issuing passports" },
         { "es": "Juzgar los delitos comunes", "en": "Trying ordinary crimes" },
@@ -314,7 +314,7 @@
     {
       "questionId": 26,
       "prompt": { "es": "¿Cuáles son las direcciones sustantivas del Tribunal Electoral?", "en": "What are the main directorates of the Electoral Tribunal?" },
-      "correct": { "es": "Registro Civil, Cedulación y Organización Electoral", "en": "Civil Registry, Identity Cards (Cedulación), and Electoral Organization" },
+      "correct": { "es": "Registro Civil, Cedulación y Organización Electoral", "en": "Civil Registry, Identity Cards, and Electoral Organization" },
       "wrong": [
         { "es": "Migración, Pasaportes y Aduanas", "en": "Immigration, Passports, and Customs" },
         { "es": "Registro Civil, Migración y Catastro", "en": "Civil Registry, Immigration, and Land Registry" },

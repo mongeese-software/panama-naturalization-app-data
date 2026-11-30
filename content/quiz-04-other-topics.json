@@ -184,7 +184,7 @@
     {
       "questionId": 65,
       "prompt": { "es": "¿Quién fue la primera mujer presidenta de Panamá?", "en": "Who was Panama's first woman president?" },
-      "correct": { "es": "Mireya Moscoso Rodríguez (1999–2004)", "en": "Mireya Moscoso Rodríguez (1999–2004)" },
+      "correct": { "es": "Mireya Moscoso Rodríguez", "en": "Mireya Moscoso Rodríguez" },
       "wrong": [
         { "es": "Balbina Herrera", "en": "Balbina Herrera" },
         { "es": "Ana Matilde Gómez", "en": "Ana Matilde Gómez" },

@@ -74,7 +74,7 @@
     {
       "questionId": 47,
       "prompt": { "es": "¿Cuántos años estuvo Panamá bajo dominio español?", "en": "How many years was Panama under Spanish rule?" },
-      "correct": { "es": "320 años (1501–1821)", "en": "320 years (1501–1821)" },
+      "correct": { "es": "320 años", "en": "320 years" },
       "wrong": [
         { "es": "82 años", "en": "82 years" },
         { "es": "250 años", "en": "250 years" },
@@ -184,7 +184,7 @@
     {
       "questionId": 53,
       "prompt": { "es": "¿Quién ha sido el único presidente de Panamá asesinado?", "en": "Who is the only Panamanian president to have been assassinated?" },
-      "correct": { "es": "José Antonio Remón Cantera (1955)", "en": "José Antonio Remón Cantera (1955)" },
+      "correct": { "es": "José Antonio Remón Cantera", "en": "José Antonio Remón Cantera" },
       "wrong": [
         { "es": "Arnulfo Arias Madrid", "en": "Arnulfo Arias Madrid" },
         { "es": "Belisario Porras", "en": "Belisario Porras" },
@@ -213,7 +213,7 @@
     },
     {
       "questionId": 53,
-      "prompt": { "es": "¿Quién firmó en nombre de Panamá los tratados Torrijos-Carter?", "en": "Who signed the Torrijos-Carter Treaties on behalf of Panama?" },
+      "prompt": { "es": "¿Quién firmó en nombre de Panamá los tratados del Canal de 1977?", "en": "Who signed the 1977 Canal treaties on behalf of Panama?" },
       "correct": { "es": "Omar Torrijos Herrera", "en": "Omar Torrijos Herrera" },
       "wrong": [
         { "es": "Manuel Antonio Noriega", "en": "Manuel Antonio Noriega" },

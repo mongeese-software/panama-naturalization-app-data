@@ -104,7 +104,7 @@
     {
       "questionId": 33,
       "prompt": { "es": "¿Cuál es la altura máxima del istmo de Panamá?", "en": "What is the highest point on the Isthmus of Panama?" },
-      "correct": { "es": "El volcán Barú (3,475 m), en Chiriquí", "en": "Barú Volcano (3,475 m), in Chiriquí" },
+      "correct": { "es": "El volcán Barú, en Chiriquí", "en": "Barú Volcano, in Chiriquí" },
       "wrong": [
         { "es": "El cerro Ancón, en Panamá", "en": "Cerro Ancón, in Panamá" },
         { "es": "El cerro Pirre, en Darién", "en": "Cerro Pirre, in Darién" },
@@ -144,7 +144,7 @@
     {
       "questionId": 36,
       "prompt": { "es": "¿Cuál de estas es una de las principales maderas de Panamá?", "en": "Which of these is one of Panama's main woods?" },
-      "correct": { "es": "Caoba", "en": "Mahogany (caoba)" },
+      "correct": { "es": "Caoba", "en": "Mahogany" },
       "wrong": [
         { "es": "Abedul", "en": "Birch" },
         { "es": "Arce", "en": "Maple" },
@@ -154,7 +154,7 @@
     {
       "questionId": 37,
       "prompt": { "es": "¿Cuáles son dos de las principales hidroeléctricas de Panamá?", "en": "Which are two of Panama's main hydroelectric plants?" },
-      "correct": { "es": "Bayano (Panamá) y Fortuna (Chiriquí)", "en": "Bayano (Panamá) and Fortuna (Chiriquí)" },
+      "correct": { "es": "Bayano y Fortuna", "en": "Bayano and Fortuna" },
       "wrong": [
         { "es": "Itaipú y Guri", "en": "Itaipú and Guri" },
         { "es": "Chixoy y Pueblo Viejo", "en": "Chixoy and Pueblo Viejo" },
