@@ -1,0 +1,325 @@
+{
+  "sectionId": "other",
+  "items": [
+    {
+      "questionId": 56,
+      "prompt": { "es": "¿Cuáles son los símbolos patrios de Panamá?", "en": "What are Panama's national symbols?" },
+      "correct": { "es": "La Bandera, el Escudo y el Himno Nacional", "en": "The Flag, the Coat of Arms, and the National Anthem" },
+      "wrong": [
+        { "es": "La Bandera, la pollera y el Canal", "en": "The Flag, the pollera, and the Canal" },
+        { "es": "El Escudo, el águila harpía y el Himno", "en": "The Coat of Arms, the harpy eagle, and the Anthem" },
+        { "es": "La Bandera, el Himno y la Constitución", "en": "The Flag, the Anthem, and the Constitution" }
+      ]
+    },
+    {
+      "questionId": 56,
+      "prompt": { "es": "¿Qué representa la estrella azul de la bandera?", "en": "What does the blue star on the flag represent?" },
+      "correct": { "es": "La pureza y la honestidad de la vida cívica de la patria", "en": "The purity and honesty of the nation's civic life" },
+      "wrong": [
+        { "es": "La autoridad y la ley", "en": "Authority and law" },
+        { "es": "El Partido Liberal", "en": "The Liberal Party" },
+        { "es": "El mar Caribe", "en": "The Caribbean Sea" }
+      ]
+    },
+    {
+      "questionId": 56,
+      "prompt": { "es": "¿Qué representa la estrella roja de la bandera?", "en": "What does the red star on the flag represent?" },
+      "correct": { "es": "La autoridad y la ley", "en": "Authority and law" },
+      "wrong": [
+        { "es": "La pureza y la honestidad", "en": "Purity and honesty" },
+        { "es": "La sangre de los mártires", "en": "The blood of the martyrs" },
+        { "es": "El Partido Conservador", "en": "The Conservative Party" }
+      ]
+    },
+    {
+      "questionId": 56,
+      "prompt": { "es": "¿Quién diseñó la Bandera Nacional?", "en": "Who designed the National Flag?" },
+      "correct": { "es": "Manuel Encarnación Amador", "en": "Manuel Encarnación Amador" },
+      "wrong": [
+        { "es": "Nicanor Villalaz", "en": "Nicanor Villalaz" },
+        { "es": "Manuel Amador Guerrero", "en": "Manuel Amador Guerrero" },
+        { "es": "Jerónimo de la Ossa", "en": "Jerónimo de la Ossa" }
+      ]
+    },
+    {
+      "questionId": 56,
+      "prompt": { "es": "¿Qué ave aparece en el Escudo Nacional?", "en": "Which bird appears on the National Coat of Arms?" },
+      "correct": { "es": "El águila harpía", "en": "The harpy eagle" },
+      "wrong": [
+        { "es": "El cóndor", "en": "The condor" },
+        { "es": "El quetzal", "en": "The quetzal" },
+        { "es": "El colibrí", "en": "The hummingbird" }
+      ]
+    },
+    {
+      "questionId": 56,
+      "prompt": { "es": "¿Cuál es el lema que aparece en el Escudo Nacional?", "en": "What motto appears on the National Coat of Arms?" },
+      "correct": { "es": "Pro Mundi Beneficio (a beneficio del mundo)", "en": "Pro Mundi Beneficio (for the benefit of the world)" },
+      "wrong": [
+        { "es": "Libertad y Orden", "en": "Libertad y Orden (Liberty and Order)" },
+        { "es": "Dios, Patria y Libertad", "en": "Dios, Patria y Libertad (God, Homeland, and Liberty)" },
+        { "es": "Unión y Progreso", "en": "Unión y Progreso (Union and Progress)" }
+      ]
+    },
+    {
+      "questionId": 56,
+      "prompt": { "es": "¿Quién escribió la letra del Himno Nacional?", "en": "Who wrote the lyrics of the National Anthem?" },
+      "correct": { "es": "Jerónimo de la Ossa", "en": "Jerónimo de la Ossa" },
+      "wrong": [
+        { "es": "Santos Jorge", "en": "Santos Jorge" },
+        { "es": "Ricardo Miró", "en": "Ricardo Miró" },
+        { "es": "Amelia Denis de Icaza", "en": "Amelia Denis de Icaza" }
+      ]
+    },
+    {
+      "questionId": 56,
+      "prompt": { "es": "¿Quién compuso la música del Himno Nacional?", "en": "Who composed the music of the National Anthem?" },
+      "correct": { "es": "Santos Jorge", "en": "Santos Jorge" },
+      "wrong": [
+        { "es": "Jerónimo de la Ossa", "en": "Jerónimo de la Ossa" },
+        { "es": "Max Lemm", "en": "Max Lemm" },
+        { "es": "Rubén Blades", "en": "Rubén Blades" }
+      ]
+    },
+    {
+      "questionId": 57,
+      "prompt": { "es": "Completa el coro: «Alcanzamos por fin la victoria…»", "en": "Complete the chorus: «Alcanzamos por fin la victoria…»" },
+      "correct": { "es": "en el campo feliz de la unión", "en": "en el campo feliz de la unión (in the happy field of union)" },
+      "wrong": [
+        { "es": "en la lucha por la libertad", "en": "en la lucha por la libertad (in the fight for freedom)" },
+        { "es": "bajo el cielo de nuestra nación", "en": "bajo el cielo de nuestra nación (under the sky of our nation)" },
+        { "es": "con la fuerza de nuestro valor", "en": "con la fuerza de nuestro valor (with the strength of our courage)" }
+      ]
+    },
+    {
+      "questionId": 57,
+      "prompt": { "es": "Completa: «Es preciso cubrir con un velo…»", "en": "Complete: «Es preciso cubrir con un velo…»" },
+      "correct": { "es": "del pasado el calvario y la cruz", "en": "del pasado el calvario y la cruz (the ordeal and the cross of the past)" },
+      "wrong": [
+        { "es": "de concordia la espléndida luz", "en": "de concordia la espléndida luz (the splendid light of harmony)" },
+        { "es": "los guerreros fragores de ayer", "en": "los guerreros fragores de ayer (yesterday's clamor of war)" },
+        { "es": "el dolor de la antigua nación", "en": "el dolor de la antigua nación (the pain of the old nation)" }
+      ]
+    },
+    {
+      "questionId": 57,
+      "prompt": { "es": "¿Cuántas estrofas y coros tiene el Himno Nacional?", "en": "How many verses and choruses does the National Anthem have?" },
+      "correct": { "es": "Cuatro estrofas y un coro", "en": "Four verses and one chorus" },
+      "wrong": [
+        { "es": "Tres estrofas y un coro", "en": "Three verses and one chorus" },
+        { "es": "Seis estrofas y dos coros", "en": "Six verses and two choruses" },
+        { "es": "Dos estrofas y un coro", "en": "Two verses and one chorus" }
+      ]
+    },
+    {
+      "questionId": 58,
+      "prompt": { "es": "¿Quién escribió el poema «Patria»?", "en": "Who wrote the poem «Patria»?" },
+      "correct": { "es": "Ricardo Miró", "en": "Ricardo Miró" },
+      "wrong": [
+        { "es": "Amelia Denis de Icaza", "en": "Amelia Denis de Icaza" },
+        { "es": "Rogelio Sinán", "en": "Rogelio Sinán" },
+        { "es": "Jerónimo de la Ossa", "en": "Jerónimo de la Ossa" }
+      ]
+    },
+    {
+      "questionId": 59,
+      "prompt": { "es": "¿Quién es la autora del poema al Cerro Ancón?", "en": "Who wrote the poem to Cerro Ancón?" },
+      "correct": { "es": "Amelia Denis de Icaza", "en": "Amelia Denis de Icaza" },
+      "wrong": [
+        { "es": "María Olimpia de Obaldía", "en": "María Olimpia de Obaldía" },
+        { "es": "Ernestina Sucre Tapia", "en": "Ernestina Sucre Tapia" },
+        { "es": "Elsie Alvarado de Ricord", "en": "Elsie Alvarado de Ricord" }
+      ]
+    },
+    {
+      "questionId": 60,
+      "prompt": { "es": "¿Cuál de estos es un escritor panameño destacado?", "en": "Which of these is a notable Panamanian writer?" },
+      "correct": { "es": "Rogelio Sinán", "en": "Rogelio Sinán" },
+      "wrong": [
+        { "es": "Gabriel García Márquez", "en": "Gabriel García Márquez" },
+        { "es": "Rubén Darío", "en": "Rubén Darío" },
+        { "es": "Pablo Neruda", "en": "Pablo Neruda" }
+      ]
+    },
+    {
+      "questionId": 61,
+      "prompt": { "es": "¿Cuál es el traje típico principal y más lujoso de Panamá?", "en": "What is Panama's main and most elaborate traditional dress?" },
+      "correct": { "es": "La pollera de gala", "en": "The pollera de gala" },
+      "wrong": [
+        { "es": "El huipil", "en": "The huipil" },
+        { "es": "La china poblana", "en": "The china poblana" },
+        { "es": "El poncho", "en": "The poncho" }
+      ]
+    },
+    {
+      "questionId": 62,
+      "prompt": { "es": "¿Cuál de estos es un plato típico panameño?", "en": "Which of these is a traditional Panamanian dish?" },
+      "correct": { "es": "Sancocho", "en": "Sancocho" },
+      "wrong": [
+        { "es": "Pupusas", "en": "Pupusas" },
+        { "es": "Mole poblano", "en": "Mole poblano" },
+        { "es": "Feijoada", "en": "Feijoada" }
+      ]
+    },
+    {
+      "questionId": 63,
+      "prompt": { "es": "¿Cuál de estos es un género de música típica panameña?", "en": "Which of these is a traditional Panamanian music genre?" },
+      "correct": { "es": "El tamborito", "en": "The tamborito" },
+      "wrong": [
+        { "es": "El tango", "en": "Tango" },
+        { "es": "El mariachi", "en": "Mariachi" },
+        { "es": "La samba", "en": "Samba" }
+      ]
+    },
+    {
+      "questionId": 64,
+      "prompt": { "es": "Al colocar la bandera en forma vertical, ¿dónde va el cuadrante blanco con la estrella azul?", "en": "When the flag is hung vertically, where does the white quarter with the blue star go?" },
+      "correct": { "es": "A la izquierda del observador, con el cuadrante azul hacia la derecha", "en": "On the viewer's left, with the blue quarter toward the right" },
+      "wrong": [
+        { "es": "A la derecha del observador, con el cuadrante azul hacia la izquierda", "en": "On the viewer's right, with the blue quarter toward the left" },
+        { "es": "Abajo a la derecha del observador", "en": "At the bottom, on the viewer's right" },
+        { "es": "La bandera nunca se coloca en forma vertical", "en": "The flag is never hung vertically" }
+      ]
+    },
+    {
+      "questionId": 65,
+      "prompt": { "es": "¿Quién fue la primera mujer presidenta de Panamá?", "en": "Who was Panama's first woman president?" },
+      "correct": { "es": "Mireya Moscoso Rodríguez (1999–2004)", "en": "Mireya Moscoso Rodríguez (1999–2004)" },
+      "wrong": [
+        { "es": "Balbina Herrera", "en": "Balbina Herrera" },
+        { "es": "Ana Matilde Gómez", "en": "Ana Matilde Gómez" },
+        { "es": "María Olimpia de Obaldía", "en": "María Olimpia de Obaldía" }
+      ]
+    },
+    {
+      "questionId": 66,
+      "prompt": { "es": "¿Cuál de estos es un partido político panameño legalmente reconocido?", "en": "Which of these is a legally recognized Panamanian political party?" },
+      "correct": { "es": "Partido Revolucionario Democrático (PRD)", "en": "Democratic Revolutionary Party (PRD)" },
+      "wrong": [
+        { "es": "Partido Acción Nacional (PAN)", "en": "National Action Party (PAN)" },
+        { "es": "Partido Liberación Nacional", "en": "National Liberation Party" },
+        { "es": "Partido Justicialista", "en": "Justicialist Party" }
+      ]
+    },
+    {
+      "questionId": 67,
+      "prompt": { "es": "¿Cuál de estos es un diario de circulación nacional en Panamá?", "en": "Which of these is a national newspaper in Panama?" },
+      "correct": { "es": "La Estrella de Panamá", "en": "La Estrella de Panamá" },
+      "wrong": [
+        { "es": "El Tiempo", "en": "El Tiempo" },
+        { "es": "El País", "en": "El País" },
+        { "es": "Clarín", "en": "Clarín" }
+      ]
+    },
+    {
+      "questionId": 68,
+      "prompt": { "es": "¿En qué deporte se destacó Roberto Durán?", "en": "In which sport did Roberto Durán stand out?" },
+      "correct": { "es": "Boxeo", "en": "Boxing" },
+      "wrong": [
+        { "es": "Béisbol", "en": "Baseball" },
+        { "es": "Fútbol", "en": "Soccer" },
+        { "es": "Atletismo", "en": "Track and field" }
+      ]
+    },
+    {
+      "questionId": 68,
+      "prompt": { "es": "¿En qué deporte se destacó Mariano Rivera?", "en": "In which sport did Mariano Rivera stand out?" },
+      "correct": { "es": "Béisbol", "en": "Baseball" },
+      "wrong": [
+        { "es": "Boxeo", "en": "Boxing" },
+        { "es": "Natación", "en": "Swimming" },
+        { "es": "Fútbol", "en": "Soccer" }
+      ]
+    },
+    {
+      "questionId": 68,
+      "prompt": { "es": "¿En qué deporte se destacó Irving Saladino?", "en": "In which sport did Irving Saladino stand out?" },
+      "correct": { "es": "Atletismo", "en": "Track and field" },
+      "wrong": [
+        { "es": "Natación", "en": "Swimming" },
+        { "es": "Boxeo", "en": "Boxing" },
+        { "es": "Pesas", "en": "Weightlifting" }
+      ]
+    },
+    {
+      "questionId": 68,
+      "prompt": { "es": "¿En qué campo se destaca Rubén Blades?", "en": "In which field does Rubén Blades stand out?" },
+      "correct": { "es": "Música", "en": "Music" },
+      "wrong": [
+        { "es": "Pintura", "en": "Painting" },
+        { "es": "Béisbol", "en": "Baseball" },
+        { "es": "Física nuclear", "en": "Nuclear physics" }
+      ]
+    },
+    {
+      "questionId": 69,
+      "prompt": { "es": "¿Entre qué horas puede estar izada la Bandera Nacional?", "en": "Between what hours may the National Flag be flown?" },
+      "correct": { "es": "De 7:00 a.m. a 6:00 p.m.", "en": "From 7:00 a.m. to 6:00 p.m." },
+      "wrong": [
+        { "es": "De 6:00 a.m. a 7:00 p.m.", "en": "From 6:00 a.m. to 7:00 p.m." },
+        { "es": "De 8:00 a.m. a 5:00 p.m.", "en": "From 8:00 a.m. to 5:00 p.m." },
+        { "es": "Las 24 horas del día", "en": "24 hours a day" }
+      ]
+    },
+    {
+      "questionId": 69,
+      "prompt": { "es": "¿En cuál de estos casos NO debe usarse la Bandera Nacional?", "en": "In which of these cases should the National Flag NOT be used?" },
+      "correct": { "es": "Como propaganda comercial o adorno de cantinas", "en": "As commercial advertising or as decoration in bars" },
+      "wrong": [
+        { "es": "En un desfile patrio", "en": "In a patriotic parade" },
+        { "es": "En un edificio público", "en": "On a public building" },
+        { "es": "En un acto escolar", "en": "At a school ceremony" }
+      ]
+    },
+    {
+      "questionId": 70,
+      "prompt": { "es": "¿Qué se conmemora el 28 de noviembre?", "en": "What is commemorated on November 28?" },
+      "correct": { "es": "La Independencia de Panamá de España", "en": "Panama's Independence from Spain" },
+      "wrong": [
+        { "es": "La Separación de Panamá de Colombia", "en": "Panama's Separation from Colombia" },
+        { "es": "El Grito de Independencia de La Villa de Los Santos", "en": "The Cry of Independence of La Villa de Los Santos" },
+        { "es": "El Día de los Mártires", "en": "Martyrs' Day" }
+      ]
+    },
+    {
+      "questionId": 70,
+      "prompt": { "es": "¿Qué se conmemora el 5 de noviembre?", "en": "What is commemorated on November 5?" },
+      "correct": { "es": "La reafirmación de la separación, en la ciudad de Colón", "en": "The reaffirmation of the separation, in the city of Colón" },
+      "wrong": [
+        { "es": "La Separación de Panamá de Colombia", "en": "Panama's Separation from Colombia" },
+        { "es": "El Grito de Independencia de La Villa de Los Santos", "en": "The Cry of Independence of La Villa de Los Santos" },
+        { "es": "La Independencia de Panamá de España", "en": "Panama's Independence from Spain" }
+      ]
+    },
+    {
+      "questionId": 70,
+      "prompt": { "es": "¿Qué día se celebra el Día de la Madre en Panamá?", "en": "What day is Mother's Day in Panama?" },
+      "correct": { "es": "El 8 de diciembre", "en": "December 8" },
+      "wrong": [
+        { "es": "El segundo domingo de mayo", "en": "The second Sunday in May" },
+        { "es": "El 10 de mayo", "en": "May 10" },
+        { "es": "El 1 de mayo", "en": "May 1" }
+      ]
+    },
+    {
+      "questionId": 71,
+      "prompt": { "es": "¿Quién es la autora del juramento a la Bandera Nacional?", "en": "Who wrote the Pledge to the National Flag?" },
+      "correct": { "es": "Ernestina Sucre Tapia", "en": "Ernestina Sucre Tapia" },
+      "wrong": [
+        { "es": "María de la Ossa de Amador", "en": "María de la Ossa de Amador" },
+        { "es": "Amelia Denis de Icaza", "en": "Amelia Denis de Icaza" },
+        { "es": "Mireya Moscoso Rodríguez", "en": "Mireya Moscoso Rodríguez" }
+      ]
+    },
+    {
+      "questionId": 71,
+      "prompt": { "es": "Completa el juramento: «Bandera panameña: juro a Dios y a la Patria…»", "en": "Complete the pledge: «Bandera panameña: juro a Dios y a la Patria…»" },
+      "correct": { "es": "amarte, respetarte y defenderte, como símbolo sagrado de nuestra Nación", "en": "amarte, respetarte y defenderte, como símbolo sagrado de nuestra Nación (to love, respect, and defend you, as the sacred symbol of our Nation)" },
+      "wrong": [
+        { "es": "servirte, honrarte y obedecerte, como emblema eterno de nuestra Patria", "en": "servirte, honrarte y obedecerte, como emblema eterno de nuestra Patria (to serve, honor, and obey you, as the eternal emblem of our Homeland)" },
+        { "es": "amarte y protegerte, como bandera de la libertad", "en": "amarte y protegerte, como bandera de la libertad (to love and protect you, as the flag of freedom)" },
+        { "es": "respetarte y llevarte en alto, como orgullo de nuestro pueblo", "en": "respetarte y llevarte en alto, como orgullo de nuestro pueblo (to respect you and hold you high, as the pride of our people)" }
+      ]
+    }
+  ]
+}

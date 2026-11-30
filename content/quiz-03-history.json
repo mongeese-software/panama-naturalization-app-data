@@ -1,0 +1,265 @@
+{
+  "sectionId": "history",
+  "items": [
+    {
+      "questionId": 42,
+      "prompt": { "es": "¿Cuál fue la primera población fundada en el Istmo?", "en": "What was the first town founded on the Isthmus?" },
+      "correct": { "es": "Santa María la Antigua del Darién", "en": "Santa María la Antigua del Darién" },
+      "wrong": [
+        { "es": "Ciudad de Panamá", "en": "Panama City" },
+        { "es": "Natá", "en": "Natá" },
+        { "es": "Portobelo", "en": "Portobelo" }
+      ]
+    },
+    {
+      "questionId": 43,
+      "prompt": { "es": "¿Quién es considerado el conquistador del Istmo de Panamá?", "en": "Who is considered the conqueror of the Isthmus of Panama?" },
+      "correct": { "es": "Pedrarias Dávila", "en": "Pedrarias Dávila" },
+      "wrong": [
+        { "es": "Vasco Núñez de Balboa", "en": "Vasco Núñez de Balboa" },
+        { "es": "Rodrigo Galván de Bastidas", "en": "Rodrigo Galván de Bastidas" },
+        { "es": "Hernán Cortés", "en": "Hernán Cortés" }
+      ]
+    },
+    {
+      "questionId": 43,
+      "prompt": { "es": "¿Cuándo fue fundada la ciudad de Panamá?", "en": "When was Panama City founded?" },
+      "correct": { "es": "El 15 de agosto de 1519", "en": "August 15, 1519" },
+      "wrong": [
+        { "es": "El 25 de septiembre de 1513", "en": "September 25, 1513" },
+        { "es": "En 1510", "en": "In 1510" },
+        { "es": "En enero de 1671", "en": "In January 1671" }
+      ]
+    },
+    {
+      "questionId": 44,
+      "prompt": { "es": "¿Quién es considerado el descubridor del Istmo de Panamá?", "en": "Who is considered the discoverer of the Isthmus of Panama?" },
+      "correct": { "es": "Rodrigo Galván de Bastidas, en 1501", "en": "Rodrigo Galván de Bastidas, in 1501" },
+      "wrong": [
+        { "es": "Cristóbal Colón, en 1502", "en": "Christopher Columbus, in 1502" },
+        { "es": "Vasco Núñez de Balboa, en 1513", "en": "Vasco Núñez de Balboa, in 1513" },
+        { "es": "Pedrarias Dávila, en 1519", "en": "Pedrarias Dávila, in 1519" }
+      ]
+    },
+    {
+      "questionId": 45,
+      "prompt": { "es": "¿Quién descubrió el Mar del Sur (océano Pacífico) y cuándo?", "en": "Who discovered the South Sea (Pacific Ocean), and when?" },
+      "correct": { "es": "Vasco Núñez de Balboa, el 25 de septiembre de 1513", "en": "Vasco Núñez de Balboa, on September 25, 1513" },
+      "wrong": [
+        { "es": "Rodrigo Galván de Bastidas, en 1501", "en": "Rodrigo Galván de Bastidas, in 1501" },
+        { "es": "Pedrarias Dávila, el 15 de agosto de 1519", "en": "Pedrarias Dávila, on August 15, 1519" },
+        { "es": "Cristóbal Colón, en 1502", "en": "Christopher Columbus, in 1502" }
+      ]
+    },
+    {
+      "questionId": 46,
+      "prompt": { "es": "¿Por qué se le llamó al Istmo de Panamá \"Garganta del Perú\"?", "en": "Why was the Isthmus of Panama called the \"Throat of Peru\"?" },
+      "correct": { "es": "Porque por el istmo pasaba el oro y la plata del Perú rumbo a Europa", "en": "Because the gold and silver from Peru passed through the isthmus on the way to Europe" },
+      "wrong": [
+        { "es": "Porque el istmo tiene forma de garganta", "en": "Because the isthmus is shaped like a throat" },
+        { "es": "Porque Panamá fue parte del Perú hasta 1903", "en": "Because Panama was part of Peru until 1903" },
+        { "es": "Porque allí vivían los primeros pobladores peruanos", "en": "Because the first Peruvian settlers lived there" }
+      ]
+    },
+    {
+      "questionId": 47,
+      "prompt": { "es": "¿Cuándo se independizó Panamá de España?", "en": "When did Panama gain independence from Spain?" },
+      "correct": { "es": "El 28 de noviembre de 1821", "en": "November 28, 1821" },
+      "wrong": [
+        { "es": "El 10 de noviembre de 1821", "en": "November 10, 1821" },
+        { "es": "El 15 de septiembre de 1821", "en": "September 15, 1821" },
+        { "es": "El 3 de noviembre de 1903", "en": "November 3, 1903" }
+      ]
+    },
+    {
+      "questionId": 47,
+      "prompt": { "es": "¿Cuántos años estuvo Panamá bajo dominio español?", "en": "How many years was Panama under Spanish rule?" },
+      "correct": { "es": "320 años (1501–1821)", "en": "320 years (1501–1821)" },
+      "wrong": [
+        { "es": "82 años", "en": "82 years" },
+        { "es": "250 años", "en": "250 years" },
+        { "es": "400 años", "en": "400 years" }
+      ]
+    },
+    {
+      "questionId": 48,
+      "prompt": { "es": "¿Cuándo ocurrió el Grito de Independencia de La Villa de Los Santos?", "en": "When did the Cry of Independence of La Villa de Los Santos take place?" },
+      "correct": { "es": "El 10 de noviembre de 1821", "en": "November 10, 1821" },
+      "wrong": [
+        { "es": "El 28 de noviembre de 1821", "en": "November 28, 1821" },
+        { "es": "El 3 de noviembre de 1903", "en": "November 3, 1903" },
+        { "es": "El 5 de noviembre de 1903", "en": "November 5, 1903" }
+      ]
+    },
+    {
+      "questionId": 49,
+      "prompt": { "es": "¿Cuál de estos factores contribuyó a la separación de Panamá de Colombia?", "en": "Which of these factors contributed to Panama's separation from Colombia?" },
+      "correct": { "es": "El rechazo del Tratado Herrán-Hay", "en": "The rejection of the Herrán-Hay Treaty" },
+      "wrong": [
+        { "es": "La firma del Tratado Torrijos-Carter", "en": "The signing of the Torrijos-Carter Treaty" },
+        { "es": "La invasión de Estados Unidos", "en": "The United States invasion" },
+        { "es": "La construcción del puente de Las Américas", "en": "The construction of the Bridge of the Americas" }
+      ]
+    },
+    {
+      "questionId": 50,
+      "prompt": { "es": "¿Cuándo se separó Panamá definitivamente de Colombia?", "en": "When did Panama permanently separate from Colombia?" },
+      "correct": { "es": "El 3 de noviembre de 1903", "en": "November 3, 1903" },
+      "wrong": [
+        { "es": "El 28 de noviembre de 1821", "en": "November 28, 1821" },
+        { "es": "El 18 de noviembre de 1903", "en": "November 18, 1903" },
+        { "es": "El 9 de enero de 1964", "en": "January 9, 1964" }
+      ]
+    },
+    {
+      "questionId": 50,
+      "prompt": { "es": "¿Cuántos años estuvo Panamá unida a la Gran Colombia?", "en": "How many years was Panama united with Gran Colombia?" },
+      "correct": { "es": "82 años", "en": "82 years" },
+      "wrong": [
+        { "es": "50 años", "en": "50 years" },
+        { "es": "100 años", "en": "100 years" },
+        { "es": "320 años", "en": "320 years" }
+      ]
+    },
+    {
+      "questionId": 51,
+      "prompt": { "es": "¿Quiénes conformaron la Junta Provisional de Gobierno de 1903?", "en": "Who formed the Provisional Government Junta of 1903?" },
+      "correct": { "es": "José Agustín Arango, Federico Boyd y Tomás Arias", "en": "José Agustín Arango, Federico Boyd, and Tomás Arias" },
+      "wrong": [
+        { "es": "Manuel Amador Guerrero, Belisario Porras y Justo Arosemena", "en": "Manuel Amador Guerrero, Belisario Porras, and Justo Arosemena" },
+        { "es": "Omar Torrijos, Boris Martínez y Arnulfo Arias", "en": "Omar Torrijos, Boris Martínez, and Arnulfo Arias" },
+        { "es": "Harmodio Arias, Ricardo J. Alfaro y Pablo Arosemena", "en": "Harmodio Arias, Ricardo J. Alfaro, and Pablo Arosemena" }
+      ]
+    },
+    {
+      "questionId": 52,
+      "prompt": { "es": "¿Qué tratado devolvió el Canal a Panamá el 31 de diciembre de 1999?", "en": "Which treaty returned the Canal to Panama on December 31, 1999?" },
+      "correct": { "es": "El Tratado Torrijos-Carter (1977)", "en": "The Torrijos-Carter Treaty (1977)" },
+      "wrong": [
+        { "es": "El Tratado Hay-Bunau Varilla (1903)", "en": "The Hay-Bunau Varilla Treaty (1903)" },
+        { "es": "El Tratado Arias-Roosevelt (1936)", "en": "The Arias-Roosevelt Treaty (1936)" },
+        { "es": "El Tratado Remón-Eisenhower (1955)", "en": "The Remón-Eisenhower Treaty (1955)" }
+      ]
+    },
+    {
+      "questionId": 52,
+      "prompt": { "es": "¿Quiénes iniciaron la construcción del Canal de Panamá en 1880?", "en": "Who began building the Panama Canal in 1880?" },
+      "correct": { "es": "Los franceses", "en": "The French" },
+      "wrong": [
+        { "es": "Los estadounidenses", "en": "The Americans" },
+        { "es": "Los españoles", "en": "The Spanish" },
+        { "es": "Los colombianos", "en": "The Colombians" }
+      ]
+    },
+    {
+      "questionId": 52,
+      "prompt": { "es": "¿Cuánto mide de largo el Canal de Panamá?", "en": "How long is the Panama Canal?" },
+      "correct": { "es": "80 kilómetros", "en": "80 kilometers" },
+      "wrong": [
+        { "es": "50 kilómetros", "en": "50 kilometers" },
+        { "es": "120 kilómetros", "en": "120 kilometers" },
+        { "es": "193 kilómetros", "en": "193 kilometers" }
+      ]
+    },
+    {
+      "questionId": 52,
+      "prompt": { "es": "¿Qué esclusas añadieron un tercer carril para buques neopanamax (2009–2016)?", "en": "Which locks added a third lane for Neopanamax ships (2009–2016)?" },
+      "correct": { "es": "Agua Clara y Cocolí", "en": "Agua Clara and Cocolí" },
+      "wrong": [
+        { "es": "Gatún y Miraflores", "en": "Gatún and Miraflores" },
+        { "es": "Pedro Miguel y Gatún", "en": "Pedro Miguel and Gatún" },
+        { "es": "Miraflores y Pedro Miguel", "en": "Miraflores and Pedro Miguel" }
+      ]
+    },
+    {
+      "questionId": 53,
+      "prompt": { "es": "¿Quién fue el primer presidente de la República de Panamá?", "en": "Who was the first president of the Republic of Panama?" },
+      "correct": { "es": "Manuel Amador Guerrero", "en": "Manuel Amador Guerrero" },
+      "wrong": [
+        { "es": "Belisario Porras", "en": "Belisario Porras" },
+        { "es": "José Agustín Arango", "en": "José Agustín Arango" },
+        { "es": "Justo Arosemena", "en": "Justo Arosemena" }
+      ]
+    },
+    {
+      "questionId": 53,
+      "prompt": { "es": "¿Quién ha sido el único presidente de Panamá asesinado?", "en": "Who is the only Panamanian president to have been assassinated?" },
+      "correct": { "es": "José Antonio Remón Cantera (1955)", "en": "José Antonio Remón Cantera (1955)" },
+      "wrong": [
+        { "es": "Arnulfo Arias Madrid", "en": "Arnulfo Arias Madrid" },
+        { "es": "Belisario Porras", "en": "Belisario Porras" },
+        { "es": "Harmodio Arias", "en": "Harmodio Arias" }
+      ]
+    },
+    {
+      "questionId": 53,
+      "prompt": { "es": "¿Qué líder campesino de la guerra de los Mil Días fue fusilado el 15 de mayo de 1903?", "en": "Which peasant leader of the Thousand Days' War was executed on May 15, 1903?" },
+      "correct": { "es": "Victoriano Lorenzo", "en": "Victoriano Lorenzo" },
+      "wrong": [
+        { "es": "Justo Arosemena", "en": "Justo Arosemena" },
+        { "es": "Pablo Arosemena", "en": "Pablo Arosemena" },
+        { "es": "Boris Martínez", "en": "Boris Martínez" }
+      ]
+    },
+    {
+      "questionId": 53,
+      "prompt": { "es": "¿Bajo qué presidente se fundó la Universidad de Panamá en 1935?", "en": "Under which president was the University of Panama founded in 1935?" },
+      "correct": { "es": "Harmodio Arias", "en": "Harmodio Arias" },
+      "wrong": [
+        { "es": "Arnulfo Arias Madrid", "en": "Arnulfo Arias Madrid" },
+        { "es": "Ricardo J. Alfaro", "en": "Ricardo J. Alfaro" },
+        { "es": "Belisario Porras", "en": "Belisario Porras" }
+      ]
+    },
+    {
+      "questionId": 53,
+      "prompt": { "es": "¿Quién firmó en nombre de Panamá los tratados Torrijos-Carter?", "en": "Who signed the Torrijos-Carter Treaties on behalf of Panama?" },
+      "correct": { "es": "Omar Torrijos Herrera", "en": "Omar Torrijos Herrera" },
+      "wrong": [
+        { "es": "Manuel Antonio Noriega", "en": "Manuel Antonio Noriega" },
+        { "es": "Guillermo Endara Galimany", "en": "Guillermo Endara Galimany" },
+        { "es": "Arnulfo Arias Madrid", "en": "Arnulfo Arias Madrid" }
+      ]
+    },
+    {
+      "questionId": 54,
+      "prompt": { "es": "¿Qué fecha es el Día de los Mártires?", "en": "What date is Martyrs' Day?" },
+      "correct": { "es": "El 9 de enero (1964)", "en": "January 9 (1964)" },
+      "wrong": [
+        { "es": "El 3 de noviembre (1903)", "en": "November 3 (1903)" },
+        { "es": "El 20 de diciembre (1989)", "en": "December 20 (1989)" },
+        { "es": "El 7 de septiembre (1977)", "en": "September 7 (1977)" }
+      ]
+    },
+    {
+      "questionId": 54,
+      "prompt": { "es": "¿Quién destruyó la ciudad de Panamá en enero de 1671?", "en": "Who destroyed Panama City in January 1671?" },
+      "correct": { "es": "El pirata inglés Henry Morgan", "en": "The English pirate Henry Morgan" },
+      "wrong": [
+        { "es": "El pirata inglés Francis Drake", "en": "The English pirate Francis Drake" },
+        { "es": "Pedrarias Dávila", "en": "Pedrarias Dávila" },
+        { "es": "Un terremoto", "en": "An earthquake" }
+      ]
+    },
+    {
+      "questionId": 54,
+      "prompt": { "es": "¿Cuándo se inauguró el Canal de Panamá?", "en": "When was the Panama Canal inaugurated?" },
+      "correct": { "es": "El 15 de agosto de 1914", "en": "August 15, 1914" },
+      "wrong": [
+        { "es": "El 3 de noviembre de 1903", "en": "November 3, 1903" },
+        { "es": "El 12 de octubre de 1962", "en": "October 12, 1962" },
+        { "es": "El 31 de diciembre de 1999", "en": "December 31, 1999" }
+      ]
+    },
+    {
+      "questionId": 55,
+      "prompt": { "es": "¿Cuál fue una de las razones de la invasión de Estados Unidos a Panamá el 20 de diciembre de 1989?", "en": "What was one of the reasons for the U.S. invasion of Panama on December 20, 1989?" },
+      "correct": { "es": "Capturar al general Manuel Antonio Noriega", "en": "To capture General Manuel Antonio Noriega" },
+      "wrong": [
+        { "es": "Construir un nuevo canal", "en": "To build a new canal" },
+        { "es": "Anexar Panamá a Estados Unidos", "en": "To annex Panama to the United States" },
+        { "es": "Defender al gobierno de Noriega", "en": "To defend Noriega's government" }
+      ]
+    }
+  ]
+}

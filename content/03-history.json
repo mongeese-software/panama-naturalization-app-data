@@ -1,0 +1,154 @@
+{
+  "section": {
+    "id": "history",
+    "number": 3,
+    "title": { "es": "Historia", "en": "History" }
+  },
+  "questions": [
+    {
+      "id": 42,
+      "question": { "es": "¿Cuál fue la primera población fundada en el Istmo?", "en": "What was the first town founded on the Isthmus?" },
+      "answer": {
+        "es": "La primera población fundada en el istmo fue Santa María la Antigua del Darién. Fue fundada por Vasco Núñez de Balboa, en el año 1510. Su principal importancia es que en ella se realizó el primer cabildo abierto del continente americano.",
+        "en": "The first town founded on the isthmus was Santa María la Antigua del Darién. It was founded by Vasco Núñez de Balboa in 1510. Its main importance is that the first open town council (cabildo abierto) in the Americas was held there."
+      }
+    },
+    {
+      "id": 43,
+      "question": { "es": "¿Quién es considerado el conquistador del Istmo de Panamá?", "en": "Who is considered the conqueror of the Isthmus of Panama?" },
+      "answer": {
+        "es": "Pedrarias Dávila es considerado el verdadero conquistador del istmo de Panamá, quien fundó la ciudad de Panamá el 15 de agosto de 1519.",
+        "en": "Pedrarias Dávila is considered the true conqueror of the Isthmus of Panama. He founded Panama City on August 15, 1519."
+      }
+    },
+    {
+      "id": 44,
+      "question": { "es": "¿Quién es considerado el descubridor del Istmo de Panamá y qué tierras descubrió?", "en": "Who is considered the discoverer of the Isthmus of Panama, and what lands did he discover?" },
+      "answer": {
+        "es": "Rodrigo Galván de Bastidas es considerado el descubridor del Istmo de Panamá, ya que llegó a estas tierras en el año 1501, antes de Cristóbal Colón.",
+        "en": "Rodrigo Galván de Bastidas is considered the discoverer of the Isthmus of Panama, because he reached these lands in 1501, before Christopher Columbus."
+      }
+    },
+    {
+      "id": 45,
+      "question": { "es": "¿Quién descubrió el Mar del Sur?", "en": "Who discovered the South Sea (Mar del Sur)?" },
+      "answer": {
+        "es": "Vasco Núñez de Balboa descubrió el Mar del Sur, u Océano Pacífico, el 25 de septiembre de 1513.",
+        "en": "Vasco Núñez de Balboa discovered the South Sea, or Pacific Ocean, on September 25, 1513."
+      }
+    },
+    {
+      "id": 46,
+      "question": { "es": "¿Por qué se le llamó al Istmo de Panamá \"Garganta del Perú\"?", "en": "Why was the Isthmus of Panama called the \"Throat of Peru\" (Garganta del Perú)?" },
+      "answer": {
+        "es": "El Istmo de Panamá fue llamado la \"Garganta del Perú\", no solo por su especial condición geográfico-política, sino porque por nuestro territorio pasaba todo el oro y la plata del Perú, rumbo a Europa.",
+        "en": "The Isthmus of Panama was called the \"Throat of Peru\" not only because of its special geographic and political position, but because all the gold and silver from Peru passed through its territory on the way to Europe."
+      }
+    },
+    {
+      "id": 47,
+      "question": { "es": "¿Cuánto tiempo estuvo Panamá bajo dominio español, y cuándo se independizó Panamá de España?", "en": "How long was Panama under Spanish rule, and when did Panama gain independence from Spain?" },
+      "answer": {
+        "es": "Desde 1501, con el descubrimiento del Istmo, hasta el 28 de noviembre de 1821, es decir, 320 años. Y Panamá se independizó de España el 28 de noviembre de 1821.",
+        "en": "From 1501, when the Isthmus was discovered, until November 28, 1821, that is, 320 years. Panama gained independence from Spain on November 28, 1821."
+      }
+    },
+    {
+      "id": 48,
+      "question": { "es": "¿Qué fue el grito de independencia de La Villa de Los Santos y cuándo se celebra?", "en": "What was the Cry of Independence of La Villa de Los Santos, and when is it celebrated?" },
+      "answer": {
+        "es": "Fue la primera expresión de independencia de Panamá de España y ocurrió el 10 de noviembre de 1821.",
+        "en": "It was Panama's first declaration of independence from Spain, and it took place on November 10, 1821."
+      }
+    },
+    {
+      "id": 49,
+      "question": { "es": "¿Qué causas o factores contribuyeron a nuestra separación de la Gran Colombia?", "en": "What causes or factors contributed to Panama's separation from Gran Colombia?" },
+      "answer": {
+        "es": "Panamá tuvo justificadas razones para separarse de Colombia. Algunas de estas causas o factores que contribuyeron a nuestra separación fueron:",
+        "en": "Panama had justified reasons to separate from Colombia. Some of the causes or factors that contributed to the separation were:"
+      },
+      "items": [
+        { "es": "El excesivo centralismo de la capital (Bogotá), que motivó el abandono total de los habitantes del Istmo de Panamá.", "en": "The excessive centralism of the capital (Bogotá), which led to the complete neglect of the inhabitants of the Isthmus of Panama." },
+        { "es": "El lamentable estado que presentaba Panamá en el aspecto económico, político, educativo y de salubridad.", "en": "Panama's poor economic, political, educational, and public-health conditions." },
+        { "es": "Las constantes guerras civiles, que solo dejaron miseria, desolación y luto en los hogares panameños; la guerra de los Mil Días es un ejemplo claro.", "en": "The constant civil wars, which left only poverty, devastation, and mourning in Panamanian homes; the Thousand Days' War is a clear example." },
+        { "es": "El fracaso del Canal Francés, que trajo graves problemas económicos al istmo.", "en": "The failure of the French Canal, which brought serious economic problems to the isthmus." },
+        { "es": "El rechazo del Tratado Herrán-Hay, que llevó a los panameños al convencimiento de que solo la separación inmediata de Colombia salvaría al país de su ruina.", "en": "The rejection of the Herrán-Hay Treaty, which convinced Panamanians that only immediate separation from Colombia would save the country from ruin." }
+      ]
+    },
+    {
+      "id": 50,
+      "question": { "es": "¿Cuánto tiempo estuvo Panamá unida a la Gran Colombia, y cuándo se dio la separación definitiva?", "en": "How long was Panama united with Gran Colombia, and when did the final separation take place?" },
+      "answer": {
+        "es": "Panamá estuvo unida a la Gran Colombia por espacio de ochenta y dos (82) años, y se separó definitivamente el 3 de noviembre de 1903.",
+        "en": "Panama was united with Gran Colombia for eighty-two (82) years, and separated permanently on November 3, 1903."
+      }
+    },
+    {
+      "id": 51,
+      "question": { "es": "¿Quiénes conformaron la Junta Provisional de Gobierno de 1903?", "en": "Who formed the Provisional Government Junta of 1903?" },
+      "answer": {
+        "es": "La Junta Provisional de Gobierno de 1903 estuvo compuesta por José Agustín Arango, Federico Boyd y Tomás Arias.",
+        "en": "The 1903 Provisional Government Junta was made up of José Agustín Arango, Federico Boyd, and Tomás Arias."
+      }
+    },
+    {
+      "id": 52,
+      "question": { "es": "Mencione aspectos sobresalientes del canal de Panamá.", "en": "Describe the key facts about the Panama Canal." },
+      "answer": {
+        "es": "La construcción del Canal de Panamá se inició por los franceses a través de la empresa denominada Compañía Universal del Canal Interoceánico de Panamá, en 1880. No obstante, este proyecto fue un fracaso por la mala administración y falta de conocimiento del territorio eminentemente tropical, que dificultó la construcción.\n\nPosteriormente se firmó el Tratado Hay-Bunau Varilla, entre Panamá y Estados Unidos; se continuó la construcción del canal en mayo de 1904, en una de las partes más angostas del istmo centroamericano. El Canal de Panamá tiene 80 kilómetros de largo. Tiene tres pares de esclusas: en Gatún (provincia de Colón), en Pedro Miguel y en Miraflores (ambas en la provincia de Panamá).\n\nLuego de conocer el texto del tratado firmado por Bunau-Varilla, los panameños no vacilaron en buscar la manera de firmar un nuevo tratado; así, en 1926 se firma un nuevo tratado (Alfaro-Kellogg) que fue rechazado por los panameños, ya que no cambiaba en nada las cláusulas del tratado anterior. El 2 de mayo de 1936 se firma un nuevo tratado (Arias-Roosevelt) que logró eliminar la cláusula uno y dos del tratado de 1903; y en 1954, se llevó a cabo la revisión del tratado conocido como Remón-Eisenhower. De esta revisión se lograron algunas reivindicaciones económicas, y finalmente, se firmó el tratado de 1977, denominado Torrijos-Carter, en virtud del cual, a partir del mediodía del 31 de diciembre de 1999, el Canal de Panamá pasó a control absoluto de la República de Panamá, y a su vez cesaron la existencia de la Zona del Canal y el funcionamiento de los sitios de defensa por parte de los Estados Unidos de América.\n\nEs una vía de gran importancia para el comercio internacional, ya que acorta la distancia entre los océanos y por ende acelera el intercambio de mercadería en todo el mundo.\n\nHay 5 conjuntos de esclusas en el canal de Panamá: Pedro Miguel, Agua Clara, Miraflores, Gatún y Cocolí. Tras un intensivo programa de construcción (2009-2016), las esclusas de Cocolí y Agua Clara añadieron a la operación del Canal de Panamá un tercer carril para el tránsito de buques neopanamax.",
+        "en": "Construction of the Panama Canal was begun by the French, through a company called the Universal Interoceanic Canal Company of Panama, in 1880. However, the project failed due to poor management and lack of knowledge of the tropical terrain, which made construction difficult.\n\nLater, the Hay-Bunau Varilla Treaty was signed between Panama and the United States. Canal construction resumed in May 1904, at one of the narrowest points of the Central American isthmus. The Panama Canal is 80 kilometers long. It has three pairs of locks: at Gatún (Colón province), and at Pedro Miguel and Miraflores (both in Panamá province).\n\nAfter learning the text of the treaty signed by Bunau-Varilla, Panamanians wasted no time seeking a new treaty. In 1926 a new treaty (Alfaro-Kellogg) was signed, but Panamanians rejected it because it changed nothing in the earlier treaty's clauses. On May 2, 1936, a new treaty (Arias-Roosevelt) was signed that eliminated clauses one and two of the 1903 treaty. In 1954 the treaty was revised (the Remón-Eisenhower revision), winning some economic concessions. Finally, the 1977 Torrijos-Carter Treaty was signed, under which, from noon on December 31, 1999, the Panama Canal came under the complete control of the Republic of Panama, and the Canal Zone and the U.S. defense sites ceased to exist.\n\nThe canal is a route of great importance for international trade, because it shortens the distance between the oceans and therefore speeds up the exchange of goods around the world.\n\nThere are 5 sets of locks on the Panama Canal: Pedro Miguel, Agua Clara, Miraflores, Gatún, and Cocolí. After an intensive construction program (2009–2016), the Cocolí and Agua Clara locks added a third lane to the canal for Neopanamax ships."
+      }
+    },
+    {
+      "id": 53,
+      "question": { "es": "Algunos personajes en la historia republicana panameña.", "en": "Some figures in the history of the Panamanian Republic." },
+      "answer": { "es": "Algunos personajes destacados son:", "en": "Some notable figures are:" },
+      "items": [
+        { "es": "Manuel Amador Guerrero: fundador de la República, primer presidente a partir del 20 de febrero de 1904.", "en": "Manuel Amador Guerrero: founder of the Republic and first president, from February 20, 1904." },
+        { "es": "Justo Arosemena: político y jurisconsulto que luchó por la soberanía del Istmo dentro de la Federación de Colombia (1855), creó el Estado Federal de Panamá, que comprendía las provincias de Chiriquí, Panamá, Azuero y Veraguas.", "en": "Justo Arosemena: politician and jurist who fought for the Isthmus's sovereignty within the Colombian Federation (1855). He created the Federal State of Panama, which included the provinces of Chiriquí, Panamá, Azuero, and Veraguas." },
+        { "es": "Pablo Arosemena A.: senador de la república por el Estado Soberano de Panamá, Procurador General, diputado de la Asamblea Nacional y presidente de la Primera Convención Constituyente de 1904.", "en": "Pablo Arosemena A.: senator for the Sovereign State of Panama, Attorney General, deputy of the National Assembly, and president of the First Constituent Convention of 1904." },
+        { "es": "Phillipe Bunau-Varilla: ingeniero francés interesado en recuperar la inversión hecha por el gobierno de su país en la fracasada obra del canal de Panamá; luego de la separación de Panamá de Colombia, fue nombrado Enviado Extraordinario y Ministro Plenipotenciario para negociar el Tratado del canal con el Departamento de Estado Norteamericano, el cual se firmó el 18 de noviembre de 1903, y se conoce usualmente bajo el nombre de Tratado Hay-Bunau Varilla.", "en": "Philippe Bunau-Varilla: French engineer interested in recovering his country's investment in the failed Panama Canal project. After Panama separated from Colombia, he was named Envoy Extraordinary and Minister Plenipotentiary to negotiate the Canal Treaty with the U.S. State Department. It was signed on November 18, 1903, and is usually known as the Hay-Bunau Varilla Treaty." },
+        { "es": "Belisario Porras: caudillo del liberalismo panameño, tres (3) veces presidente de la nación. Fue presidente de Panamá durante la Guerra de Coto sostenida con Costa Rica en 1921.", "en": "Belisario Porras: leader of Panamanian liberalism and three-time (3) president of the nation. He was president during the Coto War with Costa Rica in 1921." },
+        { "es": "Victoriano Lorenzo: era un campesino coclesano que participó activamente en la guerra de los Mil Días, peleó al lado de los liberales en las montañas mediante la guerra de guerrillas, defendía los intereses de las clases pobres y campesinas olvidadas por los gobiernos conservadores. Buscaba la reivindicación de los derechos de los hombres y mujeres de su raza. Fue juzgado por el delito de asalto en cuadrilla de malhechores, a pesar de haberse firmado el Tratado de Paz de Wisconsin; fue fusilado en la Plaza de Francia, el 15 de mayo de 1903.", "en": "Victoriano Lorenzo: a peasant from Coclé who took an active part in the Thousand Days' War, fighting alongside the Liberals in the mountains as a guerrilla. He defended the interests of the poor and rural classes neglected by Conservative governments, and sought to restore the rights of the men and women of his people. He was tried for armed robbery by a gang, even though the Wisconsin Peace Treaty had been signed, and was executed by firing squad in the Plaza de Francia on May 15, 1903." },
+        { "es": "Arnulfo Arias Madrid: tres (3) veces presidente de Panamá (1940, 1951 y 1968); en su último mandato fue derrocado el 11 de octubre de 1968, en un golpe de Estado de la Guardia Nacional. Caudillo político y fundador de la doctrina Panameñista.", "en": "Arnulfo Arias Madrid: three-time (3) president of Panama (1940, 1951, and 1968). In his last term he was overthrown on October 11, 1968, in a coup by the National Guard. Political leader and founder of the Panameñista doctrine." },
+        { "es": "Ricardo J. Alfaro: jurista y diplomático panameño, fue presidente de la República en la década de los treinta.", "en": "Ricardo J. Alfaro: Panamanian jurist and diplomat; president of the Republic in the 1930s." },
+        { "es": "José Antonio Remón Cantera: coronel de la Guardia Nacional y luego presidente de la República, negoció la revisión de los tratados del Canal de Panamá de 1955. Ha sido el único presidente asesinado, el 2 de enero de 1955, en el entonces Hipódromo Juan Franco.", "en": "José Antonio Remón Cantera: colonel of the National Guard and later president of the Republic; he negotiated the 1955 revision of the Panama Canal treaties. He is the only president to have been assassinated, on January 2, 1955, at what was then the Juan Franco Racetrack." },
+        { "es": "Harmodio Arias: presidente de la República, quien logró la firma del primer tratado en el que se modificó el acuerdo del Canal de Panamá de 1903, y bajo su administración se fundó la Universidad de Panamá, en 1935.", "en": "Harmodio Arias: president of the Republic who achieved the first treaty modifying the 1903 Panama Canal agreement. The University of Panama was founded under his administration in 1935." },
+        { "es": "Boris Martínez: militar cabecilla del golpe de Estado de 1968, que derrocó al presidente Arnulfo Arias M.", "en": "Boris Martínez: military officer who led the 1968 coup that overthrew President Arnulfo Arias M." },
+        { "es": "Omar Torrijos Herrera: militar que participó en el golpe de Estado de 1968. Posteriormente, se constituyó en el líder del proceso de gobierno instaurado por los militares en la década de 1970. Bajo su dirección se aprobó la Constitución Política actual, en 1972, designándosele Jefe de Gobierno. Se mantuvo en el poder hasta el año 1981, cuando falleció en un accidente de aviación. Firmó en nombre de la República de Panamá los tratados Torrijos-Carter, el 7 de septiembre de 1977, en virtud de los cuales desaparecieron la Zona del Canal y los sitios de defensa de los Estados Unidos de América, y se devolvió la administración del canal a la República de Panamá, en 1999.", "en": "Omar Torrijos Herrera: military officer who took part in the 1968 coup. He later became the leader of the military government of the 1970s. Under his leadership the current Constitution was approved in 1972, naming him Head of Government. He held power until 1981, when he died in a plane crash. On behalf of Panama he signed the Torrijos-Carter Treaties on September 7, 1977, under which the Canal Zone and U.S. defense sites were eliminated and administration of the canal was returned to Panama in 1999." },
+        { "es": "Manuel Antonio Noriega: militar y político panameño, quien fue líder castrense y gobernante de facto de Panamá desde 1983 hasta 1989. Estableció una dictadura en la que sumió al país en una grave crisis económica, política y social. En 1989 los Estados Unidos invadieron militarmente Panamá provocando numerosas muertes tanto civiles como militares y causando el desmantelamiento de las fuerzas militares panameñas, el caos económico y social en el país y la posterior rendición y arresto de Noriega.", "en": "Manuel Antonio Noriega: Panamanian military officer and politician who was military leader and de facto ruler of Panama from 1983 to 1989. He established a dictatorship that plunged the country into a serious economic, political, and social crisis. In 1989 the United States invaded Panama, causing many civilian and military deaths, the dismantling of Panama's armed forces, economic and social chaos, and Noriega's eventual surrender and arrest." },
+        { "es": "Guillermo Endara Galimany: político y abogado panameño. En las elecciones a la presidencia panameña de 1989 se presentó como primer candidato por la Alianza Democrática de Oposición Civilista. Tras cometerse un fraude electoral en las elecciones celebradas el 7 de mayo de 1989, por parte de los partidarios de Noriega, el 20 de diciembre de 1989 los Estados Unidos intervinieron militarmente en el país y derrocaron a Manuel Antonio Noriega, asumiendo Endara Galimany la presidencia panameña en el Palacio Legislativo de la capital con las tropas norteamericanas controlando el país.", "en": "Guillermo Endara Galimany: Panamanian politician and lawyer. In the 1989 presidential election he was the lead candidate of the Democratic Alliance of Civic Opposition. After Noriega's supporters committed electoral fraud in the May 7, 1989 elections, the United States intervened militarily on December 20, 1989, and overthrew Manuel Antonio Noriega. Endara Galimany assumed the presidency at the Legislative Palace in the capital while U.S. troops controlled the country." }
+      ]
+    },
+    {
+      "id": 54,
+      "question": { "es": "Fechas importantes en la historia panameña.", "en": "Important dates in Panamanian history." },
+      "answer": { "es": "Fechas importantes:", "en": "Important dates:" },
+      "items": [
+        { "es": "Descubrimiento del Istmo de Panamá en el año 1501.", "en": "Discovery of the Isthmus of Panama in 1501." },
+        { "es": "Fundación de la ciudad de Panamá el 15 de agosto de 1519.", "en": "Founding of Panama City on August 15, 1519." },
+        { "es": "Destrucción de la ciudad de Panamá en enero de 1671 por el pirata inglés Henry Morgan; hoy se le conoce como Panamá La Vieja.", "en": "Destruction of Panama City in January 1671 by the English pirate Henry Morgan; today the site is known as Panamá La Vieja." },
+        { "es": "Independencia de Panamá de España el 28 de noviembre de 1821.", "en": "Panama's independence from Spain on November 28, 1821." },
+        { "es": "Separación de Panamá de Colombia el 3 de noviembre de 1903.", "en": "Panama's separation from Colombia on November 3, 1903." },
+        { "es": "Firma del Tratado Hay-Bunau Varilla, el 18 de noviembre de 1903.", "en": "Signing of the Hay-Bunau Varilla Treaty on November 18, 1903." },
+        { "es": "Inauguración del Canal de Panamá, el 15 de agosto de 1914.", "en": "Inauguration of the Panama Canal on August 15, 1914." },
+        { "es": "9 de enero de 1964, Día de los Mártires: gesta histórica en que soldados de los Estados Unidos acantonados en la Zona del Canal de Panamá sometieron a estudiantes y ciudadanos panameños que intentaban, en un gesto patriótico, izar la bandera nacional en el antiguo territorio de la Zona del Canal, en cumplimiento de acuerdos que ordenaban tal acto. En esta gesta murieron veintitrés (23) panameños y cientos resultaron heridos. A raíz de estos acontecimientos, el presidente Roberto F. Chiari decidió romper relaciones con los Estados Unidos. Esta fecha ha sido declarada como Día de la Soberanía.", "en": "January 9, 1964, Martyrs' Day: a historic event in which U.S. soldiers stationed in the Panama Canal Zone attacked Panamanian students and citizens who, in a patriotic act, were trying to raise the national flag in the former Canal Zone, as agreements required. Twenty-three (23) Panamanians died and hundreds were wounded. As a result, President Roberto F. Chiari broke off relations with the United States. This date has been declared Sovereignty Day." },
+        { "es": "7 de septiembre de 1977, fecha en la que se firmó el Tratado Torrijos-Carter, sobre el Canal de Panamá.", "en": "September 7, 1977: signing of the Torrijos-Carter Treaty on the Panama Canal." },
+        { "es": "20 de diciembre de 1989, invasión de los Estados Unidos de América a Panamá.", "en": "December 20, 1989: the United States invasion of Panama." },
+        { "es": "31 de diciembre de 1999, reversión final del Canal de Panamá a control panameño.", "en": "December 31, 1999: final transfer of the Panama Canal to Panamanian control." }
+      ]
+    },
+    {
+      "id": 55,
+      "question": { "es": "¿Cuáles fueron las razones para la invasión de Estados Unidos de América a Panamá, el 20 de diciembre de 1989?", "en": "What were the reasons for the United States invasion of Panama on December 20, 1989?" },
+      "answer": { "es": "Las razones para la invasión fueron las siguientes:", "en": "The reasons for the invasion were:" },
+      "items": [
+        { "es": "Destrucción de las Fuerzas de Defensa y del sistema político instaurado por ellas, luego del golpe de Estado de 1968.", "en": "Destruction of the Defense Forces and of the political system they established after the 1968 coup." },
+        { "es": "Captura del general Manuel Antonio Noriega, y su entrega a las autoridades judiciales norteamericanas.", "en": "Capture of General Manuel Antonio Noriega and his handover to U.S. judicial authorities." },
+        { "es": "Instalación del gobierno elegido en las elecciones del 7 de mayo de 1989.", "en": "Installation of the government elected in the May 7, 1989 elections." },
+        { "es": "Protección de los intereses norteamericanos en Panamá (canal de Panamá y ciudadanos norteamericanos residentes en Panamá).", "en": "Protection of U.S. interests in Panama (the Panama Canal and U.S. citizens living in Panama)." }
+      ]
+    }
+  ]
+}

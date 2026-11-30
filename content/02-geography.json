@@ -1,0 +1,140 @@
+{
+  "section": {
+    "id": "geography",
+    "number": 2,
+    "title": { "es": "Geografía", "en": "Geography" }
+  },
+  "questions": [
+    {
+      "id": 30,
+      "question": { "es": "¿Cuáles son los límites de la República de Panamá?", "en": "What are the borders of the Republic of Panama?" },
+      "answer": { "es": "Los límites de la República de Panamá son:", "en": "The borders of the Republic of Panama are:" },
+      "items": [
+        { "es": "Al norte con el mar Caribe.", "en": "To the north, the Caribbean Sea." },
+        { "es": "Al sur con el océano Pacífico.", "en": "To the south, the Pacific Ocean." },
+        { "es": "Al oeste con la República de Costa Rica.", "en": "To the west, the Republic of Costa Rica." },
+        { "es": "Al este con la República de Colombia.", "en": "To the east, the Republic of Colombia." }
+      ]
+    },
+    {
+      "id": 31,
+      "question": { "es": "¿Cuáles son las provincias, capitales de provincia y comarcas indígenas de la República de Panamá?", "en": "What are the provinces, provincial capitals, and indigenous comarcas of the Republic of Panama?" },
+      "answer": {
+        "es": "Panamá está dividida en diez (10) provincias y seis (6) comarcas. Provincias y sus cabeceras (capitales):",
+        "en": "Panama is divided into ten (10) provinces and six (6) comarcas. Provinces and their capitals:"
+      },
+      "items": [
+        { "es": "Bocas del Toro – Bocas del Toro", "en": "Bocas del Toro – Bocas del Toro" },
+        { "es": "Coclé – Penonomé", "en": "Coclé – Penonomé" },
+        { "es": "Colón – Colón", "en": "Colón – Colón" },
+        { "es": "Chiriquí – David", "en": "Chiriquí – David" },
+        { "es": "Darién – La Palma", "en": "Darién – La Palma" },
+        { "es": "Herrera – Chitré", "en": "Herrera – Chitré" },
+        { "es": "Los Santos – Las Tablas", "en": "Los Santos – Las Tablas" },
+        { "es": "Panamá – Panamá", "en": "Panamá – Panama City" },
+        { "es": "Panamá Oeste – La Chorrera", "en": "Panamá Oeste – La Chorrera" },
+        { "es": "Veraguas – Santiago", "en": "Veraguas – Santiago" },
+        { "es": "Comarca Kuna Yala (conocida anteriormente como comarca de San Blas): se ubica en la costa nororiental del país y su cabecera es El Porvenir.", "en": "Kuna Yala Comarca (formerly known as the San Blas comarca): located on the northeastern coast; its capital is El Porvenir." },
+        { "es": "Comarca Emberá Wounaán: se encuentra ubicada en territorio que pertenecía a la provincia de Darién; su cabecera es Unión Chocó.", "en": "Emberá Wounaán Comarca: located in territory that once belonged to Darién province; its capital is Unión Chocó." },
+        { "es": "Comarca Ngäbe-Buglé: ubicada en la parte occidental del país y ocupa parte de los territorios que pertenecían a las provincias de Bocas del Toro, Chiriquí y Veraguas; su cabecera es Buabidí.", "en": "Ngäbe-Buglé Comarca: located in the western part of the country, on land that once belonged to Bocas del Toro, Chiriquí, and Veraguas provinces; its capital is Buabidí." },
+        { "es": "Comarca Kuna de Madugandí: se encuentra en la cuenca alta del río Bayano. Madugandí es un corregimiento del distrito de Chepo, provincia de Panamá; su cabecera es Akua Yala.", "en": "Kuna de Madugandí Comarca: located in the upper Bayano River basin. Madugandí is a corregimiento of Chepo district, Panamá province; its capital is Akua Yala." },
+        { "es": "Comarca Kuna de Wargandí: se localiza en la provincia de Darién, en el curso superior del río Chucunaque. Políticamente es un corregimiento del distrito de Pinogana.", "en": "Kuna de Wargandí Comarca: located in Darién province, on the upper Chucunaque River. Politically it is a corregimiento of Pinogana district." },
+        { "es": "Comarca Naso Tjër Di: se encuentra segregada del distrito de Changuinola, provincia de Bocas del Toro. Tendrá como cabecera a la comunidad de Sieyic en la ribera del río Teribe, donde es la sede del rey naso y de su pueblo.", "en": "Naso Tjër Di Comarca: separated from Changuinola district, Bocas del Toro province. Its capital is the community of Sieyic on the banks of the Teribe River, seat of the Naso king and his people." }
+      ]
+    },
+    {
+      "id": 32,
+      "question": { "es": "¿Cuál es la forma del Istmo de Panamá y cuánto mide su superficie?", "en": "What is the shape of the Isthmus of Panama, and what is its area?" },
+      "answer": {
+        "es": "El Istmo de Panamá tiene la forma de una \"S\" acostada y su superficie es de 75,517 km². Es importante resaltar que Panamá posee un total de 2,988.3 kilómetros de costas, repartidas entre 1,287.7 kilómetros de costa en el litoral Caribe y 1,700.6 kilómetros de costa amplia y sinuosa en el Pacífico, que es donde se ha concentrado la mayor parte de la población panameña.",
+        "en": "The Isthmus of Panama is shaped like a sideways \"S\", and its area is 75,517 km². Panama has a total of 2,988.3 kilometers of coastline: 1,287.7 km on the Caribbean coast and 1,700.6 km of broad, winding coast on the Pacific, where most of the Panamanian population is concentrated."
+      }
+    },
+    {
+      "id": 33,
+      "question": { "es": "¿Cuál es la altura máxima del istmo de Panamá y dónde está ubicada?", "en": "What is the highest point on the Isthmus of Panama, and where is it located?" },
+      "answer": {
+        "es": "La altura máxima del istmo es el volcán Barú, con una altura de 3,475 metros y está ubicado en la provincia de Chiriquí.",
+        "en": "The highest point on the isthmus is the Barú Volcano, at 3,475 meters, located in Chiriquí province."
+      }
+    },
+    {
+      "id": 34,
+      "question": { "es": "¿Cuáles son los puertos de mayor importancia comercial en Panamá?", "en": "What are the most commercially important ports in Panama?" },
+      "answer": { "es": "Entre los puertos de mayor importancia comercial tenemos:", "en": "The most commercially important ports include:" },
+      "items": [
+        { "es": "En la provincia de Colón: Bahía las Minas, Colón Container Terminal, Colón Port Terminal, Colón 2000, Manzanillo International Terminal y Panamá Ports (Cristóbal).", "en": "Colón province: Bahía las Minas, Colón Container Terminal, Colón Port Terminal, Colón 2000, Manzanillo International Terminal, and Panamá Ports (Cristóbal)." },
+        { "es": "En la provincia de Panamá: Panamá Ports (Balboa).", "en": "Panamá province: Panamá Ports (Balboa)." },
+        { "es": "En la provincia de Panamá Oeste: PSA (Panamá International Terminal) y Vacamonte.", "en": "Panamá Oeste province: PSA (Panamá International Terminal) and Vacamonte." },
+        { "es": "En la provincia de Chiriquí: Armuelles y Pedregal.", "en": "Chiriquí province: Armuelles and Pedregal." },
+        { "es": "En la provincia de Bocas del Toro: Almirante.", "en": "Bocas del Toro province: Almirante." },
+        { "es": "En la provincia de Coclé: Aguadulce.", "en": "Coclé province: Aguadulce." },
+        { "es": "En la provincia de Herrera: Boca Parita.", "en": "Herrera province: Boca Parita." },
+        { "es": "En la provincia de Los Santos: Mensabé.", "en": "Los Santos province: Mensabé." },
+        { "es": "En la provincia de Veraguas: Mutis.", "en": "Veraguas province: Mutis." }
+      ]
+    },
+    {
+      "id": 35,
+      "question": { "es": "¿Cuáles son los cultivos agrícolas más extendidos en Panamá?", "en": "What are the most widely grown crops in Panama?" },
+      "answer": {
+        "es": "Los cultivos agrícolas más extendidos en Panamá son: arroz, maíz, frijol de bejuco, caña de azúcar, café, tabaco, plátano, banano, yuca, zanahoria, papa, tomate, ají, repollo, ñame, otoe, lechuga, remolacha, etc.",
+        "en": "The most widely grown crops in Panama are: rice, corn, vine beans (frijol de bejuco), sugarcane, coffee, tobacco, plantain, banana, cassava (yuca), carrot, potato, tomato, peppers (ají), cabbage, yam (ñame), otoe (taro), lettuce, beet, etc."
+      }
+    },
+    {
+      "id": 36,
+      "question": { "es": "¿Cuáles son las principales maderas en nuestro país?", "en": "What are the main types of wood in Panama?" },
+      "answer": {
+        "es": "Las principales maderas son: cedro, caoba, maría, roble, macano, sigua, espino amarillo, teca.",
+        "en": "The main woods are: cedar (cedro), mahogany (caoba), maría, oak (roble), macano, sigua, espino amarillo, and teak (teca)."
+      }
+    },
+    {
+      "id": 37,
+      "question": { "es": "¿Cuáles son las principales hidroeléctricas de la República de Panamá?", "en": "What are the main hydroelectric plants in the Republic of Panama?" },
+      "answer": {
+        "es": "Las principales hidroeléctricas del país son: Bayano en Panamá; Fortuna, Estí, Estrella y Los Valles, en Chiriquí.",
+        "en": "The country's main hydroelectric plants are: Bayano in Panamá province; and Fortuna, Estí, Estrella, and Los Valles in Chiriquí."
+      }
+    },
+    {
+      "id": 38,
+      "question": { "es": "¿Cuáles son las provincias donde se cría más ganado?", "en": "In which provinces is the most cattle raised?" },
+      "answer": {
+        "es": "En cuanto a la actividad ganadera, las provincias que más ganado crían son: Chiriquí, Los Santos y Veraguas.",
+        "en": "The provinces that raise the most cattle are: Chiriquí, Los Santos, and Veraguas."
+      }
+    },
+    {
+      "id": 39,
+      "question": { "es": "¿Qué elementos etnológicos conforman la población panameña?", "en": "What ethnic groups make up the Panamanian population?" },
+      "answer": {
+        "es": "La población panameña está constituida por las siguientes etnias: indígenas, mestizos, blancos y negros. Debido a nuestra posición geográfica, a nuestro país han llegado y se han radicado muchísimas personas de casi todas las nacionalidades del mundo, entre las más frecuentes figuran los inmigrantes chinos, hindúes, árabes, hebreos, colombianos y centroamericanos.",
+        "en": "The Panamanian population is made up of the following ethnic groups: indigenous peoples, mestizos, whites, and Black people. Because of the country's geographic position, many people of almost every nationality have come and settled here; the most common are Chinese, Indian, Arab, Jewish, Colombian, and Central American immigrants."
+      }
+    },
+    {
+      "id": 40,
+      "question": { "es": "Mencione algunos aspectos sobre el puente de Las Américas.", "en": "Describe some facts about the Bridge of the Americas." },
+      "answer": {
+        "es": "Fue construido por el gobierno de los Estados Unidos de América, como un compromiso de las relaciones entre ambos países, para la unión permanente del interior de la República y la capital; el mismo fue inaugurado el 12 de octubre de 1962. Originalmente se llamó puente Thatcher, y reemplazó el uso del ferry como medio de comunicación entre la ciudad capital y el interior del país. Hasta el año 2005, fue el único vínculo terrestre que unía a la ciudad de Panamá con el interior de la República. En ese año abrió el puente Centenario, que se convirtió en otra vía de comunicación terrestre entre la capital y las provincias.",
+        "en": "It was built by the government of the United States of America, as a commitment in the relations between both countries, to permanently connect the interior of the Republic with the capital. It was inaugurated on October 12, 1962. It was originally called the Thatcher Bridge, and it replaced the ferry as the link between the capital and the interior. Until 2005, it was the only land link between Panama City and the interior of the Republic. That year the Centennial Bridge (puente Centenario) opened, becoming another land route between the capital and the provinces."
+      }
+    },
+    {
+      "id": 41,
+      "question": { "es": "¿Cuáles son los aeropuertos que hay en el país?", "en": "What airports are there in the country?" },
+      "answer": { "es": "Los aeropuertos nacionales que están habilitados son:", "en": "The country's operating airports are:" },
+      "items": [
+        { "es": "El aeropuerto Internacional de Tocumen, en la ciudad de Panamá.", "en": "Tocumen International Airport, in Panama City." },
+        { "es": "El aeropuerto internacional Marcos A. Gelabert, en la ciudad de Panamá (en el sector denominado Albrook).", "en": "Marcos A. Gelabert International Airport, in Panama City (in the area called Albrook)." },
+        { "es": "El aeropuerto internacional Enrique Malek en David, Chiriquí.", "en": "Enrique Malek International Airport in David, Chiriquí." },
+        { "es": "El aeropuerto de Howard (antigua base aérea estadounidense) en el distrito de Arraiján, en Panamá Oeste.", "en": "Howard Airport (former U.S. air base) in Arraiján district, Panamá Oeste." },
+        { "es": "El aeropuerto Capitán Alonso Valderrama en Chitré, en Herrera.", "en": "Capitán Alonso Valderrama Airport in Chitré, Herrera." },
+        { "es": "El aeropuerto Rubén Cantú, en Santiago, provincia de Veraguas.", "en": "Rubén Cantú Airport in Santiago, Veraguas province." },
+        { "es": "Los aeropuertos de Changuinola (Manuel Niño) e internacional de Bocas del Toro (isla Colón), en la provincia de Bocas del Toro.", "en": "Changuinola Airport (Manuel Niño) and Bocas del Toro International Airport (Isla Colón), in Bocas del Toro province." }
+      ]
+    }
+  ]
+}

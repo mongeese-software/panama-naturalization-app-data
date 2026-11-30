@@ -1,0 +1,225 @@
+{
+  "sectionId": "geography",
+  "items": [
+    {
+      "questionId": 30,
+      "prompt": { "es": "¿Con qué país limita Panamá al oeste?", "en": "Which country borders Panama to the west?" },
+      "correct": { "es": "Costa Rica", "en": "Costa Rica" },
+      "wrong": [
+        { "es": "Colombia", "en": "Colombia" },
+        { "es": "Nicaragua", "en": "Nicaragua" },
+        { "es": "Venezuela", "en": "Venezuela" }
+      ]
+    },
+    {
+      "questionId": 30,
+      "prompt": { "es": "¿Qué limita con Panamá al norte?", "en": "What borders Panama to the north?" },
+      "correct": { "es": "El mar Caribe", "en": "The Caribbean Sea" },
+      "wrong": [
+        { "es": "El océano Pacífico", "en": "The Pacific Ocean" },
+        { "es": "La República de Colombia", "en": "The Republic of Colombia" },
+        { "es": "La República de Costa Rica", "en": "The Republic of Costa Rica" }
+      ]
+    },
+    {
+      "questionId": 31,
+      "prompt": { "es": "¿En cuántas provincias y comarcas está dividida Panamá?", "en": "How many provinces and comarcas is Panama divided into?" },
+      "correct": { "es": "10 provincias y 6 comarcas", "en": "10 provinces and 6 comarcas" },
+      "wrong": [
+        { "es": "9 provincias y 5 comarcas", "en": "9 provinces and 5 comarcas" },
+        { "es": "10 provincias y 3 comarcas", "en": "10 provinces and 3 comarcas" },
+        { "es": "12 provincias y 6 comarcas", "en": "12 provinces and 6 comarcas" }
+      ]
+    },
+    {
+      "questionId": 31,
+      "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Chiriquí?", "en": "What is the capital of Chiriquí province?" },
+      "correct": { "es": "David", "en": "David" },
+      "wrong": [
+        { "es": "Santiago", "en": "Santiago" },
+        { "es": "Chitré", "en": "Chitré" },
+        { "es": "Penonomé", "en": "Penonomé" }
+      ]
+    },
+    {
+      "questionId": 31,
+      "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Veraguas?", "en": "What is the capital of Veraguas province?" },
+      "correct": { "es": "Santiago", "en": "Santiago" },
+      "wrong": [
+        { "es": "Las Tablas", "en": "Las Tablas" },
+        { "es": "La Chorrera", "en": "La Chorrera" },
+        { "es": "David", "en": "David" }
+      ]
+    },
+    {
+      "questionId": 31,
+      "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Los Santos?", "en": "What is the capital of Los Santos province?" },
+      "correct": { "es": "Las Tablas", "en": "Las Tablas" },
+      "wrong": [
+        { "es": "Chitré", "en": "Chitré" },
+        { "es": "Penonomé", "en": "Penonomé" },
+        { "es": "La Palma", "en": "La Palma" }
+      ]
+    },
+    {
+      "questionId": 31,
+      "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Coclé?", "en": "What is the capital of Coclé province?" },
+      "correct": { "es": "Penonomé", "en": "Penonomé" },
+      "wrong": [
+        { "es": "Chitré", "en": "Chitré" },
+        { "es": "Santiago", "en": "Santiago" },
+        { "es": "La Chorrera", "en": "La Chorrera" }
+      ]
+    },
+    {
+      "questionId": 31,
+      "prompt": { "es": "¿Con qué nombre se conocía anteriormente la comarca Kuna Yala?", "en": "What was the Kuna Yala comarca formerly called?" },
+      "correct": { "es": "Comarca de San Blas", "en": "San Blas comarca" },
+      "wrong": [
+        { "es": "Comarca del Darién", "en": "Darién comarca" },
+        { "es": "Comarca de Azuero", "en": "Azuero comarca" },
+        { "es": "Comarca de Bocas", "en": "Bocas comarca" }
+      ]
+    },
+    {
+      "questionId": 32,
+      "prompt": { "es": "¿Qué forma tiene el Istmo de Panamá?", "en": "What shape is the Isthmus of Panama?" },
+      "correct": { "es": "Una \"S\" acostada", "en": "A sideways \"S\"" },
+      "wrong": [
+        { "es": "Una \"L\"", "en": "An \"L\"" },
+        { "es": "Una media luna", "en": "A crescent moon" },
+        { "es": "Un triángulo", "en": "A triangle" }
+      ]
+    },
+    {
+      "questionId": 32,
+      "prompt": { "es": "¿Cuánto mide la superficie de Panamá?", "en": "What is Panama's total area?" },
+      "correct": { "es": "75,517 km²", "en": "75,517 km²" },
+      "wrong": [
+        { "es": "51,100 km²", "en": "51,100 km²" },
+        { "es": "112,492 km²", "en": "112,492 km²" },
+        { "es": "130,373 km²", "en": "130,373 km²" }
+      ]
+    },
+    {
+      "questionId": 33,
+      "prompt": { "es": "¿Cuál es la altura máxima del istmo de Panamá?", "en": "What is the highest point on the Isthmus of Panama?" },
+      "correct": { "es": "El volcán Barú (3,475 m), en Chiriquí", "en": "Barú Volcano (3,475 m), in Chiriquí" },
+      "wrong": [
+        { "es": "El cerro Ancón, en Panamá", "en": "Cerro Ancón, in Panamá" },
+        { "es": "El cerro Pirre, en Darién", "en": "Cerro Pirre, in Darién" },
+        { "es": "El cerro Tacarcuna, en Darién", "en": "Cerro Tacarcuna, in Darién" }
+      ]
+    },
+    {
+      "questionId": 34,
+      "prompt": { "es": "¿En qué provincia están los puertos de Manzanillo International Terminal y Cristóbal?", "en": "In which province are the Manzanillo International Terminal and Cristóbal ports?" },
+      "correct": { "es": "Colón", "en": "Colón" },
+      "wrong": [
+        { "es": "Panamá", "en": "Panamá" },
+        { "es": "Chiriquí", "en": "Chiriquí" },
+        { "es": "Bocas del Toro", "en": "Bocas del Toro" }
+      ]
+    },
+    {
+      "questionId": 34,
+      "prompt": { "es": "¿En qué provincia está el puerto de Balboa?", "en": "In which province is the port of Balboa?" },
+      "correct": { "es": "Panamá", "en": "Panamá" },
+      "wrong": [
+        { "es": "Colón", "en": "Colón" },
+        { "es": "Panamá Oeste", "en": "Panamá Oeste" },
+        { "es": "Coclé", "en": "Coclé" }
+      ]
+    },
+    {
+      "questionId": 35,
+      "prompt": { "es": "¿Cuál de estos es uno de los cultivos más extendidos en Panamá?", "en": "Which of these is one of the most widely grown crops in Panama?" },
+      "correct": { "es": "Arroz", "en": "Rice" },
+      "wrong": [
+        { "es": "Trigo", "en": "Wheat" },
+        { "es": "Manzana", "en": "Apple" },
+        { "es": "Aceituna", "en": "Olive" }
+      ]
+    },
+    {
+      "questionId": 36,
+      "prompt": { "es": "¿Cuál de estas es una de las principales maderas de Panamá?", "en": "Which of these is one of Panama's main woods?" },
+      "correct": { "es": "Caoba", "en": "Mahogany (caoba)" },
+      "wrong": [
+        { "es": "Abedul", "en": "Birch" },
+        { "es": "Arce", "en": "Maple" },
+        { "es": "Abeto", "en": "Fir" }
+      ]
+    },
+    {
+      "questionId": 37,
+      "prompt": { "es": "¿Cuáles son dos de las principales hidroeléctricas de Panamá?", "en": "Which are two of Panama's main hydroelectric plants?" },
+      "correct": { "es": "Bayano (Panamá) y Fortuna (Chiriquí)", "en": "Bayano (Panamá) and Fortuna (Chiriquí)" },
+      "wrong": [
+        { "es": "Itaipú y Guri", "en": "Itaipú and Guri" },
+        { "es": "Chixoy y Pueblo Viejo", "en": "Chixoy and Pueblo Viejo" },
+        { "es": "Arenal y Reventazón", "en": "Arenal and Reventazón" }
+      ]
+    },
+    {
+      "questionId": 38,
+      "prompt": { "es": "¿Cuáles son las provincias donde se cría más ganado?", "en": "Which provinces raise the most cattle?" },
+      "correct": { "es": "Chiriquí, Los Santos y Veraguas", "en": "Chiriquí, Los Santos, and Veraguas" },
+      "wrong": [
+        { "es": "Colón, Bocas del Toro y Darién", "en": "Colón, Bocas del Toro, and Darién" },
+        { "es": "Panamá, Colón y Coclé", "en": "Panamá, Colón, and Coclé" },
+        { "es": "Herrera, Darién y Bocas del Toro", "en": "Herrera, Darién, and Bocas del Toro" }
+      ]
+    },
+    {
+      "questionId": 39,
+      "prompt": { "es": "¿Qué etnias constituyen la población panameña?", "en": "Which ethnic groups make up the Panamanian population?" },
+      "correct": { "es": "Indígenas, mestizos, blancos y negros", "en": "Indigenous peoples, mestizos, whites, and Black people" },
+      "wrong": [
+        { "es": "Solo mestizos y blancos", "en": "Only mestizos and whites" },
+        { "es": "Solo indígenas y mestizos", "en": "Only indigenous peoples and mestizos" },
+        { "es": "Solo blancos y negros", "en": "Only whites and Black people" }
+      ]
+    },
+    {
+      "questionId": 40,
+      "prompt": { "es": "¿Cuándo se inauguró el puente de Las Américas?", "en": "When was the Bridge of the Americas inaugurated?" },
+      "correct": { "es": "El 12 de octubre de 1962", "en": "October 12, 1962" },
+      "wrong": [
+        { "es": "El 15 de agosto de 1914", "en": "August 15, 1914" },
+        { "es": "El 31 de diciembre de 1999", "en": "December 31, 1999" },
+        { "es": "El 3 de noviembre de 1953", "en": "November 3, 1953" }
+      ]
+    },
+    {
+      "questionId": 40,
+      "prompt": { "es": "¿Cómo se llamaba originalmente el puente de Las Américas?", "en": "What was the Bridge of the Americas originally called?" },
+      "correct": { "es": "Puente Thatcher", "en": "Thatcher Bridge" },
+      "wrong": [
+        { "es": "Puente Centenario", "en": "Centennial Bridge" },
+        { "es": "Puente Atlántico", "en": "Atlantic Bridge" },
+        { "es": "Puente Balboa", "en": "Balboa Bridge" }
+      ]
+    },
+    {
+      "questionId": 41,
+      "prompt": { "es": "¿Dónde está el aeropuerto Internacional de Tocumen?", "en": "Where is Tocumen International Airport?" },
+      "correct": { "es": "En la ciudad de Panamá", "en": "In Panama City" },
+      "wrong": [
+        { "es": "En David, Chiriquí", "en": "In David, Chiriquí" },
+        { "es": "En Colón", "en": "In Colón" },
+        { "es": "En Santiago, Veraguas", "en": "In Santiago, Veraguas" }
+      ]
+    },
+    {
+      "questionId": 41,
+      "prompt": { "es": "¿Dónde está el aeropuerto internacional Enrique Malek?", "en": "Where is Enrique Malek International Airport?" },
+      "correct": { "es": "En David, Chiriquí", "en": "In David, Chiriquí" },
+      "wrong": [
+        { "es": "En Chitré, Herrera", "en": "In Chitré, Herrera" },
+        { "es": "En Santiago, Veraguas", "en": "In Santiago, Veraguas" },
+        { "es": "En la isla Colón, Bocas del Toro", "en": "On Isla Colón, Bocas del Toro" }
+      ]
+    }
+  ]
+}

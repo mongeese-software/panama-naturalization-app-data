@@ -1,0 +1,375 @@
+{
+  "sectionId": "political",
+  "items": [
+    {
+      "questionId": 1,
+      "prompt": { "es": "¿Qué es la Constitución Política de la República?", "en": "What is the Political Constitution of the Republic?" },
+      "correct": { "es": "El conjunto de normas fundamentales que organizan el Estado panameño", "en": "The set of fundamental rules that organize the Panamanian State" },
+      "wrong": [
+        { "es": "Un decreto del presidente sobre las elecciones", "en": "A presidential decree about elections" },
+        { "es": "El reglamento interno de la Asamblea Nacional", "en": "The internal rules of the National Assembly" },
+        { "es": "Un tratado entre Panamá y Estados Unidos", "en": "A treaty between Panama and the United States" }
+      ]
+    },
+    {
+      "questionId": 1,
+      "prompt": { "es": "¿Con qué otro nombre se conoce a la Constitución?", "en": "What other name is the Constitution known by?" },
+      "correct": { "es": "Carta Magna", "en": "Magna Carta (Carta Magna)" },
+      "wrong": [
+        { "es": "Código Civil", "en": "Civil Code" },
+        { "es": "Gaceta Oficial", "en": "Official Gazette" },
+        { "es": "Acta de Independencia", "en": "Act of Independence" }
+      ]
+    },
+    {
+      "questionId": 2,
+      "prompt": { "es": "¿Cuál es la Constitución vigente de Panamá?", "en": "Which Constitution of Panama is currently in force?" },
+      "correct": { "es": "La de 1972", "en": "The 1972 Constitution" },
+      "wrong": [
+        { "es": "La de 1904", "en": "The 1904 Constitution" },
+        { "es": "La de 1941", "en": "The 1941 Constitution" },
+        { "es": "La de 1946", "en": "The 1946 Constitution" }
+      ]
+    },
+    {
+      "questionId": 2,
+      "prompt": { "es": "¿Cuántas constituciones ha tenido la República de Panamá?", "en": "How many constitutions has the Republic of Panama had?" },
+      "correct": { "es": "Cuatro (1904, 1941, 1946 y 1972)", "en": "Four (1904, 1941, 1946, and 1972)" },
+      "wrong": [
+        { "es": "Dos", "en": "Two" },
+        { "es": "Tres", "en": "Three" },
+        { "es": "Seis", "en": "Six" }
+      ]
+    },
+    {
+      "questionId": 3,
+      "prompt": { "es": "Según la Constitución, el Gobierno panameño es:", "en": "According to the Constitution, the Panamanian Government is:" },
+      "correct": { "es": "Unitario, republicano, democrático y representativo", "en": "Unitary, republican, democratic, and representative" },
+      "wrong": [
+        { "es": "Federal, republicano, democrático y participativo", "en": "Federal, republican, democratic, and participatory" },
+        { "es": "Unitario, monárquico, democrático y representativo", "en": "Unitary, monarchical, democratic, and representative" },
+        { "es": "Federal, presidencial, socialista y representativo", "en": "Federal, presidential, socialist, and representative" }
+      ]
+    },
+    {
+      "questionId": 4,
+      "prompt": { "es": "¿Cuál de estos es uno de los derechos individuales que consagra la Constitución?", "en": "Which of these is one of the individual rights established by the Constitution?" },
+      "correct": { "es": "La inviolabilidad del domicilio", "en": "The inviolability of the home" },
+      "wrong": [
+        { "es": "El derecho a no pagar impuestos", "en": "The right not to pay taxes" },
+        { "es": "El derecho a un empleo en el gobierno", "en": "The right to a government job" },
+        { "es": "El derecho a votar desde los 16 años", "en": "The right to vote from age 16" }
+      ]
+    },
+    {
+      "questionId": 5,
+      "prompt": { "es": "¿Qué es la nacionalidad?", "en": "What is nationality?" },
+      "correct": { "es": "Un vínculo social y político que une a una persona con el Estado", "en": "A social and political bond that joins a person to the State" },
+      "wrong": [
+        { "es": "El lugar donde una persona vive actualmente", "en": "The place where a person currently lives" },
+        { "es": "El idioma que habla una persona", "en": "The language a person speaks" },
+        { "es": "El documento de identidad (cédula)", "en": "The identity card (cédula)" }
+      ]
+    },
+    {
+      "questionId": 6,
+      "prompt": { "es": "¿Cómo se adquiere la nacionalidad panameña?", "en": "How is Panamanian nationality acquired?" },
+      "correct": { "es": "Por nacimiento, por naturalización o por disposición constitucional", "en": "By birth, by naturalization, or by constitutional provision" },
+      "wrong": [
+        { "es": "Solo por nacimiento", "en": "Only by birth" },
+        { "es": "Por nacimiento o automáticamente por matrimonio", "en": "By birth, or automatically through marriage" },
+        { "es": "Por nacimiento o por inversión en propiedades", "en": "By birth, or by investing in property" }
+      ]
+    },
+    {
+      "questionId": 7,
+      "prompt": { "es": "¿Quiénes son panameños por nacimiento?", "en": "Who are Panamanians by birth?" },
+      "correct": { "es": "Los nacidos dentro del territorio nacional", "en": "Those born within the national territory" },
+      "wrong": [
+        { "es": "Solo los hijos de padre y madre panameños", "en": "Only children of a Panamanian father and mother" },
+        { "es": "Los extranjeros con cinco años de residencia", "en": "Foreigners with five years of residence" },
+        { "es": "Los adoptados por panameños antes de los siete años", "en": "Those adopted by Panamanians before age seven" }
+      ]
+    },
+    {
+      "questionId": 8,
+      "prompt": { "es": "¿Cuántos años consecutivos de residencia necesita un extranjero (sin hijos ni cónyuge panameño) para solicitar la naturalización?", "en": "How many consecutive years of residence does a foreigner (without Panamanian children or spouse) need to apply for naturalization?" },
+      "correct": { "es": "Cinco (5) años", "en": "Five (5) years" },
+      "wrong": [
+        { "es": "Tres (3) años", "en": "Three (3) years" },
+        { "es": "Diez (10) años", "en": "Ten (10) years" },
+        { "es": "Quince (15) años", "en": "Fifteen (15) years" }
+      ]
+    },
+    {
+      "questionId": 8,
+      "prompt": { "es": "Un extranjero con cónyuge panameño o con hijos nacidos en Panamá necesita ¿cuántos años consecutivos de residencia?", "en": "A foreigner with a Panamanian spouse or with children born in Panama needs how many consecutive years of residence?" },
+      "correct": { "es": "Tres (3) años", "en": "Three (3) years" },
+      "wrong": [
+        { "es": "Un (1) año", "en": "One (1) year" },
+        { "es": "Cinco (5) años", "en": "Five (5) years" },
+        { "es": "Siete (7) años", "en": "Seven (7) years" }
+      ]
+    },
+    {
+      "questionId": 9,
+      "prompt": { "es": "¿Quiénes son panameños por disposición constitucional?", "en": "Who are Panamanians by constitutional provision?" },
+      "correct": { "es": "Los nacidos en el extranjero y adoptados por panameños antes de cumplir siete años", "en": "Those born abroad and adopted by Panamanians before age seven" },
+      "wrong": [
+        { "es": "Los nacidos en el extranjero y adoptados por panameños antes de cumplir 18 años", "en": "Those born abroad and adopted by Panamanians before age 18" },
+        { "es": "Los extranjeros casados con panameños", "en": "Foreigners married to Panamanians" },
+        { "es": "Los extranjeros que viven en Panamá desde niños", "en": "Foreigners who have lived in Panama since childhood" }
+      ]
+    },
+    {
+      "questionId": 10,
+      "prompt": { "es": "¿Qué se necesita para ejercer el derecho al sufragio?", "en": "What is required to exercise the right to vote?" },
+      "correct": { "es": "Ser ciudadano, aparecer en el Padrón Electoral Final, presentar la cédula y estar en pleno goce de los derechos civiles y políticos", "en": "Be a citizen, appear on the Final Electoral Roll, present your cédula, and be in full enjoyment of civil and political rights" },
+      "wrong": [
+        { "es": "Ser mayor de 21 años y ser dueño de una vivienda", "en": "Be over 21 and own a home" },
+        { "es": "Estar inscrito en un partido político", "en": "Be registered with a political party" },
+        { "es": "Tener pasaporte panameño vigente", "en": "Have a valid Panamanian passport" }
+      ]
+    },
+    {
+      "questionId": 11,
+      "prompt": { "es": "¿Por cuánto tiempo se eligen los cargos de elección popular?", "en": "For how long are popularly elected officials elected?" },
+      "correct": { "es": "Cinco años", "en": "Five years" },
+      "wrong": [
+        { "es": "Cuatro años", "en": "Four years" },
+        { "es": "Seis años", "en": "Six years" },
+        { "es": "Tres años", "en": "Three years" }
+      ]
+    },
+    {
+      "questionId": 11,
+      "prompt": { "es": "¿Qué día inician sus funciones los funcionarios elegidos?", "en": "On what day do elected officials take office?" },
+      "correct": { "es": "El 1 de julio siguiente a la elección", "en": "July 1 following the election" },
+      "wrong": [
+        { "es": "El 1 de enero siguiente a la elección", "en": "January 1 following the election" },
+        { "es": "El 3 de noviembre siguiente a la elección", "en": "November 3 following the election" },
+        { "es": "El 1 de septiembre siguiente a la elección", "en": "September 1 following the election" }
+      ]
+    },
+    {
+      "questionId": 12,
+      "prompt": { "es": "¿Cuáles son los órganos del Estado panameño?", "en": "What are the branches of the Panamanian State?" },
+      "correct": { "es": "Ejecutivo, Legislativo y Judicial", "en": "Executive, Legislative, and Judicial" },
+      "wrong": [
+        { "es": "Ejecutivo, Legislativo y Electoral", "en": "Executive, Legislative, and Electoral" },
+        { "es": "Ejecutivo, Judicial y Municipal", "en": "Executive, Judicial, and Municipal" },
+        { "es": "Presidencial, Legislativo y Militar", "en": "Presidential, Legislative, and Military" }
+      ]
+    },
+    {
+      "questionId": 13,
+      "prompt": { "es": "¿Quiénes componen el Órgano Ejecutivo?", "en": "Who makes up the Executive Branch?" },
+      "correct": { "es": "El presidente, el vicepresidente y los ministros de Estado", "en": "The President, the Vice President, and the Ministers of State" },
+      "wrong": [
+        { "es": "El presidente y los diputados", "en": "The President and the deputies" },
+        { "es": "El presidente, los magistrados y el contralor", "en": "The President, the justices, and the Comptroller" },
+        { "es": "El presidente y los gobernadores de provincia", "en": "The President and the provincial governors" }
+      ]
+    },
+    {
+      "questionId": 14,
+      "prompt": { "es": "¿Qué edad mínima se requiere para ser presidente de la República?", "en": "What is the minimum age to be President of the Republic?" },
+      "correct": { "es": "35 años", "en": "35 years old" },
+      "wrong": [
+        { "es": "25 años", "en": "25 years old" },
+        { "es": "30 años", "en": "30 years old" },
+        { "es": "40 años", "en": "40 years old" }
+      ]
+    },
+    {
+      "questionId": 14,
+      "prompt": { "es": "Para ser presidente o vicepresidente hay que ser:", "en": "To be President or Vice President, you must be:" },
+      "correct": { "es": "Panameño por nacimiento", "en": "Panamanian by birth" },
+      "wrong": [
+        { "es": "Panameño por nacimiento o por naturalización", "en": "Panamanian by birth or by naturalization" },
+        { "es": "Residente en Panamá por al menos 10 años", "en": "A resident of Panama for at least 10 years" },
+        { "es": "Abogado de profesión", "en": "A lawyer by profession" }
+      ]
+    },
+    {
+      "questionId": 15,
+      "prompt": { "es": "¿Cuál de estos es un ministerio de la administración pública panameña?", "en": "Which of these is a ministry of Panama's public administration?" },
+      "correct": { "es": "Ministerio de Seguridad Pública", "en": "Ministry of Public Security" },
+      "wrong": [
+        { "es": "Ministerio de Defensa Nacional", "en": "Ministry of National Defense" },
+        { "es": "Ministerio de Inmigración", "en": "Ministry of Immigration" },
+        { "es": "Ministerio del Petróleo", "en": "Ministry of Petroleum" }
+      ]
+    },
+    {
+      "questionId": 16,
+      "prompt": { "es": "¿Qué es el Consejo de Gabinete?", "en": "What is the Cabinet Council?" },
+      "correct": { "es": "La reunión del presidente con el vicepresidente y los ministros de Estado", "en": "The meeting of the President with the Vice President and the Ministers of State" },
+      "wrong": [
+        { "es": "La reunión de los diputados de la Asamblea Nacional", "en": "The meeting of the deputies of the National Assembly" },
+        { "es": "El grupo de magistrados de la Corte Suprema", "en": "The group of Supreme Court justices" },
+        { "es": "La junta directiva del Tribunal Electoral", "en": "The board of the Electoral Tribunal" }
+      ]
+    },
+    {
+      "questionId": 17,
+      "prompt": { "es": "¿Cuántos diputados integran la Asamblea Nacional?", "en": "How many deputies make up the National Assembly?" },
+      "correct": { "es": "71", "en": "71" },
+      "wrong": [
+        { "es": "51", "en": "51" },
+        { "es": "78", "en": "78" },
+        { "es": "100", "en": "100" }
+      ]
+    },
+    {
+      "questionId": 18,
+      "prompt": { "es": "¿Cuál es la principal función de la Asamblea Nacional?", "en": "What is the main function of the National Assembly?" },
+      "correct": { "es": "Expedir las leyes", "en": "To enact the laws" },
+      "wrong": [
+        { "es": "Administrar justicia", "en": "To administer justice" },
+        { "es": "Organizar las elecciones", "en": "To organize elections" },
+        { "es": "Nombrar a los gobernadores", "en": "To appoint the governors" }
+      ]
+    },
+    {
+      "questionId": 19,
+      "prompt": { "es": "¿Cuál es la función del Órgano Judicial?", "en": "What is the function of the Judicial Branch?" },
+      "correct": { "es": "Administrar justicia de forma gratuita, expedita e ininterrumpida", "en": "To administer justice free of charge, promptly, and without interruption" },
+      "wrong": [
+        { "es": "Expedir las leyes", "en": "To enact the laws" },
+        { "es": "Organizar las elecciones", "en": "To organize elections" },
+        { "es": "Administrar el Canal de Panamá", "en": "To run the Panama Canal" }
+      ]
+    },
+    {
+      "questionId": 20,
+      "prompt": { "es": "¿Cuáles son los dos estamentos del Ministerio Público?", "en": "What are the two offices of the Public Ministry?" },
+      "correct": { "es": "La Procuraduría General de la Nación y la Procuraduría de la Administración", "en": "The Office of the Attorney General of the Nation and the Office of the Attorney of the Administration" },
+      "wrong": [
+        { "es": "La Corte Suprema de Justicia y los Juzgados de Circuito", "en": "The Supreme Court of Justice and the Circuit Courts" },
+        { "es": "La Fiscalía General Electoral y el Tribunal Electoral", "en": "The Electoral Prosecutor's Office and the Electoral Tribunal" },
+        { "es": "La Contraloría General y la Defensoría del Pueblo", "en": "The Comptroller General's Office and the Ombudsman's Office" }
+      ]
+    },
+    {
+      "questionId": 21,
+      "prompt": { "es": "¿Qué es el municipio?", "en": "What is the municipality?" },
+      "correct": { "es": "La organización política autónoma de la comunidad de un distrito, dirigida por el alcalde", "en": "The autonomous political organization of a district's community, led by the mayor" },
+      "wrong": [
+        { "es": "La organización política de una provincia, dirigida por el gobernador", "en": "The political organization of a province, led by the governor" },
+        { "es": "Un corregimiento dirigido por el representante", "en": "A corregimiento led by the representative" },
+        { "es": "Una oficina del Ministerio de Gobierno", "en": "An office of the Ministry of Government" }
+      ]
+    },
+    {
+      "questionId": 22,
+      "prompt": { "es": "¿Cómo es elegido el alcalde?", "en": "How is the mayor chosen?" },
+      "correct": { "es": "Por votación popular directa", "en": "By direct popular vote" },
+      "wrong": [
+        { "es": "Lo nombra el presidente de la República", "en": "Appointed by the President of the Republic" },
+        { "es": "Lo elige la Asamblea Nacional", "en": "Elected by the National Assembly" },
+        { "es": "Lo nombra el gobernador de la provincia", "en": "Appointed by the provincial governor" }
+      ]
+    },
+    {
+      "questionId": 23,
+      "prompt": { "es": "¿Quién nombra al gobernador de una provincia?", "en": "Who appoints a province's governor?" },
+      "correct": { "es": "El Órgano Ejecutivo (el presidente, por conducto del ministro de Gobierno)", "en": "The Executive Branch (the President, through the Minister of Government)" },
+      "wrong": [
+        { "es": "Los votantes de la provincia", "en": "The voters of the province" },
+        { "es": "La Asamblea Nacional", "en": "The National Assembly" },
+        { "es": "El Tribunal Electoral", "en": "The Electoral Tribunal" }
+      ]
+    },
+    {
+      "questionId": 24,
+      "prompt": { "es": "¿Cuántos magistrados integran el Tribunal Electoral y por cuánto tiempo son nombrados?", "en": "How many magistrates make up the Electoral Tribunal, and for how long are they appointed?" },
+      "correct": { "es": "Tres (3) magistrados, por diez (10) años", "en": "Three (3) magistrates, for ten (10) years" },
+      "wrong": [
+        { "es": "Cinco (5) magistrados, por cinco (5) años", "en": "Five (5) magistrates, for five (5) years" },
+        { "es": "Tres (3) magistrados, por cinco (5) años", "en": "Three (3) magistrates, for five (5) years" },
+        { "es": "Nueve (9) magistrados, por diez (10) años", "en": "Nine (9) magistrates, for ten (10) years" }
+      ]
+    },
+    {
+      "questionId": 24,
+      "prompt": { "es": "¿En qué año se creó el Tribunal Electoral?", "en": "In what year was the Electoral Tribunal created?" },
+      "correct": { "es": "1956", "en": "1956" },
+      "wrong": [
+        { "es": "1904", "en": "1904" },
+        { "es": "1972", "en": "1972" },
+        { "es": "1990", "en": "1990" }
+      ]
+    },
+    {
+      "questionId": 25,
+      "prompt": { "es": "¿Cuál de estas es una función del Tribunal Electoral?", "en": "Which of these is a function of the Electoral Tribunal?" },
+      "correct": { "es": "Expedir la cédula de identidad personal", "en": "Issuing the personal identity card (cédula)" },
+      "wrong": [
+        { "es": "Expedir los pasaportes", "en": "Issuing passports" },
+        { "es": "Juzgar los delitos comunes", "en": "Trying ordinary crimes" },
+        { "es": "Aprobar el presupuesto nacional", "en": "Approving the national budget" }
+      ]
+    },
+    {
+      "questionId": 26,
+      "prompt": { "es": "¿Cuáles son las direcciones sustantivas del Tribunal Electoral?", "en": "What are the main directorates of the Electoral Tribunal?" },
+      "correct": { "es": "Registro Civil, Cedulación y Organización Electoral", "en": "Civil Registry, Identity Cards (Cedulación), and Electoral Organization" },
+      "wrong": [
+        { "es": "Migración, Pasaportes y Aduanas", "en": "Immigration, Passports, and Customs" },
+        { "es": "Registro Civil, Migración y Catastro", "en": "Civil Registry, Immigration, and Land Registry" },
+        { "es": "Cedulación, Tránsito y Organización Electoral", "en": "Identity Cards, Traffic, and Electoral Organization" }
+      ]
+    },
+    {
+      "questionId": 27,
+      "prompt": { "es": "¿Qué hace la Fiscalía General Electoral?", "en": "What does the Electoral Prosecutor's Office do?" },
+      "correct": { "es": "Persigue los delitos electorales y salvaguarda los derechos políticos de los ciudadanos", "en": "Prosecutes electoral crimes and safeguards citizens' political rights" },
+      "wrong": [
+        { "es": "Cuenta los votos en las elecciones", "en": "Counts the votes in elections" },
+        { "es": "Expide la cédula de identidad", "en": "Issues the identity card" },
+        { "es": "Nombra a los magistrados del Tribunal Electoral", "en": "Appoints the Electoral Tribunal's magistrates" }
+      ]
+    },
+    {
+      "questionId": 28,
+      "prompt": { "es": "¿Cuántos años de residencia, luego de naturalizarse, se requieren para ser diputado?", "en": "How many years of residence after naturalizing are required to be a deputy?" },
+      "correct": { "es": "Quince (15) años", "en": "Fifteen (15) years" },
+      "wrong": [
+        { "es": "Cinco (5) años", "en": "Five (5) years" },
+        { "es": "Diez (10) años", "en": "Ten (10) years" },
+        { "es": "Veinticinco (25) años", "en": "Twenty-five (25) years" }
+      ]
+    },
+    {
+      "questionId": 28,
+      "prompt": { "es": "Para ser alcalde, representante o concejal, un panameño naturalizado debe tener la nacionalidad desde:", "en": "To be mayor, representative, or councilor, a naturalized Panamanian must have held nationality for:" },
+      "correct": { "es": "Diez (10) años antes de la elección", "en": "Ten (10) years before the election" },
+      "wrong": [
+        { "es": "Dos (2) años antes de la elección", "en": "Two (2) years before the election" },
+        { "es": "Cinco (5) años antes de la elección", "en": "Five (5) years before the election" },
+        { "es": "Quince (15) años antes de la elección", "en": "Fifteen (15) years before the election" }
+      ]
+    },
+    {
+      "questionId": 28,
+      "prompt": { "es": "¿A cuál de estos cargos NO puede aspirar un panameño naturalizado?", "en": "Which of these offices can a naturalized Panamanian NOT run for?" },
+      "correct": { "es": "Presidente de la República", "en": "President of the Republic" },
+      "wrong": [
+        { "es": "Alcalde", "en": "Mayor" },
+        { "es": "Diputado a la Asamblea Nacional", "en": "Deputy to the National Assembly" },
+        { "es": "Concejal", "en": "Councilor" }
+      ]
+    },
+    {
+      "questionId": 29,
+      "prompt": { "es": "¿En qué elecciones puede votar un panameño naturalizado?", "en": "In which elections can a naturalized Panamanian vote?" },
+      "correct": { "es": "En todas las elecciones generales y consultas populares", "en": "In all general elections and popular referendums" },
+      "wrong": [
+        { "es": "Solo en las elecciones municipales", "en": "Only in municipal elections" },
+        { "es": "Solo después de 10 años de naturalizado", "en": "Only after 10 years as a naturalized citizen" },
+        { "es": "Solo en los referendos", "en": "Only in referendums" }
+      ]
+    }
+  ]
+}

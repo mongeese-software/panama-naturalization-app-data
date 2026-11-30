@@ -1,0 +1,170 @@
+{
+  "section": {
+    "id": "other",
+    "number": 4,
+    "title": { "es": "Otros Aspectos", "en": "Other Topics" }
+  },
+  "questions": [
+    {
+      "id": 56,
+      "question": { "es": "¿Cuáles son los símbolos patrios de la República de Panamá?", "en": "What are the national symbols of the Republic of Panama?" },
+      "answer": { "es": "Los símbolos patrios son:", "en": "The national symbols are:" },
+      "items": [
+        { "es": "La Bandera Nacional: fue el primer símbolo de la identidad nacional. Diseñada por Manuel Encarnación Amador y confeccionada por María de la Ossa de Amador y Angélica Bergamota de la Ossa. La bandera panameña es un rectángulo dividido en cuatro cuarteles con dos estrellas. La estrella azul representa la pureza y la honestidad que debe existir en la vida cívica de la patria. La estrella roja representa la autoridad y la ley. El cuadrante de color azul representa al Partido Conservador; y el cuadrante de color rojo representa el Partido Liberal. El color blanco representa el campo de la paz.", "en": "The National Flag: the first symbol of national identity. Designed by Manuel Encarnación Amador and sewn by María de la Ossa de Amador and Angélica Bergamota de la Ossa. The Panamanian flag is a rectangle divided into four quarters with two stars. The blue star represents the purity and honesty that should exist in the nation's civic life. The red star represents authority and law. The blue quarter represents the Conservative Party, and the red quarter represents the Liberal Party. The white represents peace." },
+        { "es": "El Escudo Nacional: fue ideado por don Nicanor Villalaz e interpretado artísticamente por don Max Lemm y pintado por Sebastián Villalaz en su versión final. Nuestro escudo descansa sobre un fondo verde, símbolo de la vegetación. En la parte superior del escudo aparece un águila harpía, emblema nacional de soberanía, posada con las alas extendidas, la cabeza vuelta hacia la izquierda, símbolo de autonomía, y lleva en su pico una cinta de plata, sobre la cual se lee la divisa Pro Mundi Beneficio que significa \"a beneficio del mundo\". Sobre el águila, las estrellas de oro, dispuestas en forma de arco, representan las provincias del país. La faja del centro muestra al istmo con sus mares y su cielo en el cual se destacan el sol que comienza a esconderse por el oeste, y la luna que se eleva por el este, lo que significa la hora solemne de la separación de Panamá de Colombia, el 3 de noviembre de 1903. El jefe o parte superior está partido en dos cantones: en el de la derecha, en campo de plata, se ven un sable y un fusil colgados y cruzados en posición de abandono, para significar el fin de las guerras fratricidas, y en el de la izquierda, en fondo rojo, una pala y un azadón cruzados y relucientes simbolizan el trabajo. La punta del escudo o parte inferior está partida en dos cantones: el de la derecha en fondo azul, muestra una cornucopia de oro rebosante de monedas, emblema de riqueza, y en el de la izquierda, en campo de fondo de plata, una rueda alada de madera con alas de oro, símbolo de progreso.", "en": "The National Coat of Arms: conceived by Nicanor Villalaz, artistically rendered by Max Lemm, and painted in its final version by Sebastián Villalaz. The shield rests on a green background, symbolizing vegetation. At the top is a harpy eagle, the national emblem of sovereignty, perched with wings spread and head turned to the left, a symbol of autonomy. In its beak it carries a silver ribbon reading the motto Pro Mundi Beneficio, meaning \"for the benefit of the world\". Above the eagle, gold stars arranged in an arc represent the country's provinces. The center band shows the isthmus with its seas and sky, with the sun setting in the west and the moon rising in the east, marking the solemn hour of Panama's separation from Colombia on November 3, 1903. The upper part is split into two sections: on the right, on a silver field, a sword and a rifle hang crossed in a position of abandonment, signifying the end of the civil wars; on the left, on a red background, a crossed shovel and hoe symbolize work. The lower part is also split into two: on the right, on a blue background, a gold cornucopia overflowing with coins, the emblem of wealth; on the left, on a silver field, a winged wooden wheel with gold wings, the symbol of progress." },
+        { "es": "El Himno Nacional: es otro de nuestros símbolos de identidad nacional. Su letra hace referencia a las luchas que tuvo que librar nuestro país, para alcanzar la ansiada libertad de los panameños al separarnos de Colombia. La letra del Himno Nacional fue escrita por Jerónimo de la Ossa y la música por Santos Jorge.", "en": "The National Anthem: another symbol of national identity. Its lyrics refer to the struggles the country had to go through to win the longed-for freedom of Panamanians when separating from Colombia. The lyrics were written by Jerónimo de la Ossa and the music by Santos Jorge." }
+      ]
+    },
+    {
+      "id": 57,
+      "question": { "es": "Aprenderse el Himno Nacional (cuatro estrofas y un coro).", "en": "Learn the National Anthem (four verses and a chorus)." },
+      "answer": {
+        "es": "El Himno Nacional se canta en este orden: coro, estrofas 1 y 2, coro, estrofas 3 y 4, coro.",
+        "en": "The National Anthem is sung in this order: chorus, verses 1 and 2, chorus, verses 3 and 4, chorus. The English is an unofficial, literal translation to help with meaning; the anthem is always sung in Spanish."
+      },
+      "items": [
+        { "es": "Coro:\nAlcanzamos por fin la victoria\nen el campo feliz de la unión;\ncon ardientes fulgores de gloria\nse ilumina la nueva nación.", "en": "Chorus:\nAt last we have achieved victory\nin the happy field of union;\nwith blazing flashes of glory\nthe new nation is illuminated." },
+        { "es": "Estrofa 1:\nEs preciso cubrir con un velo\ndel pasado el calvario y la cruz;\ny que adorne el azul de tu cielo\nde concordia la espléndida luz.", "en": "Verse 1:\nWe must cover with a veil\nthe ordeal and the cross of the past;\nand may the splendid light of harmony\nadorn the blue of your sky." },
+        { "es": "Estrofa 2:\nEl progreso acaricia tus lares\nal compás de sublime canción;\nves rugir a tus pies ambos mares\nque dan rumbo a tu noble misión.", "en": "Verse 2:\nProgress caresses your homes\nto the rhythm of a sublime song;\nyou see both seas roar at your feet,\ngiving direction to your noble mission." },
+        { "es": "Estrofa 3:\nEn tu suelo cubierto de flores,\na los besos del tibio terral,\nterminaron guerreros fragores;\nsólo reina el amor fraternal.", "en": "Verse 3:\nOn your soil covered with flowers,\nkissed by the warm land breeze,\nthe clamor of war has ended;\nonly brotherly love reigns." },
+        { "es": "Estrofa 4:\nAdelante la pica y la pala,\nal trabajo sin más dilación;\ny seremos así prez y gala,\nde este mundo feraz de Colón.", "en": "Verse 4:\nForward with the pick and the shovel,\nto work without further delay;\nand thus we shall be the honor and pride\nof this fertile world of Columbus." }
+      ]
+    },
+    {
+      "id": 58,
+      "question": { "es": "¿Quién escribió el poema Patria?", "en": "Who wrote the poem \"Patria\"?" },
+      "answer": {
+        "es": "El poema Patria fue escrito por Ricardo Miró.",
+        "en": "The poem \"Patria\" was written by Ricardo Miró."
+      }
+    },
+    {
+      "id": 59,
+      "question": { "es": "¿Quién es el autor del poema al Cerro Ancón?", "en": "Who wrote the poem to Cerro Ancón (Ancon Hill)?" },
+      "answer": {
+        "es": "Amelia Denis de Icaza es la autora del poema al Cerro Ancón.",
+        "en": "Amelia Denis de Icaza is the author of the poem to Cerro Ancón."
+      }
+    },
+    {
+      "id": 60,
+      "question": { "es": "Mencione algunas personalidades destacadas en la literatura panameña.", "en": "Name some notable figures in Panamanian literature." },
+      "answer": {
+        "es": "Las siguientes son personalidades que se han destacado en la literatura panameña: Rogelio Sinán, Demetrio Korsi, Ricardo Miró, María Olimpia de Obaldía, Amelia Denis de Icaza, Joaquín Beleño, Guillermo Andreve, Elsie Alvarado de Ricord, Ernesto Endara, Rosa María Crespo de Britton, Ramón Fonseca Mora, Juan David Morgan, Manuel Orestes Nieto, entre otros.",
+        "en": "Notable figures in Panamanian literature include: Rogelio Sinán, Demetrio Korsi, Ricardo Miró, María Olimpia de Obaldía, Amelia Denis de Icaza, Joaquín Beleño, Guillermo Andreve, Elsie Alvarado de Ricord, Ernesto Endara, Rosa María Crespo de Britton, Ramón Fonseca Mora, Juan David Morgan, Manuel Orestes Nieto, among others."
+      }
+    },
+    {
+      "id": 61,
+      "question": { "es": "Trajes típicos panameños.", "en": "Traditional Panamanian dress." },
+      "answer": {
+        "es": "Existen diferentes trajes típicos en Panamá; el principal y más lujoso es la pollera de gala, también en versiones menos lujosas existen la montuna santeña, la ocueña y la basquiña.",
+        "en": "Panama has several traditional costumes. The main and most elaborate is the pollera de gala (formal pollera); less elaborate versions include the montuna santeña, the ocueña, and the basquiña."
+      }
+    },
+    {
+      "id": 62,
+      "question": { "es": "Platos típicos panameños.", "en": "Traditional Panamanian dishes." },
+      "answer": {
+        "es": "Sancocho, arroz con pollo, tamal, bollo de maíz nuevo, tortilla changa, bollo preñao, pesada de nance, bienmesabe, manjar blanco, cocada, hojaldre, empanada, torrejita de maíz nuevo, chicheme, mondongo, arroz con guandú.",
+        "en": "Sancocho (chicken soup), arroz con pollo (chicken and rice), tamal, bollo de maíz nuevo (fresh-corn bollo), tortilla changa (sweet-corn tortilla), bollo preñao (stuffed bollo), pesada de nance (nance fruit pudding), bienmesabe, manjar blanco, cocada (coconut sweet), hojaldre (fried dough), empanada, torrejita de maíz nuevo (fresh-corn fritter), chicheme (corn drink), mondongo (tripe stew), arroz con guandú (rice with pigeon peas)."
+      }
+    },
+    {
+      "id": 63,
+      "question": { "es": "Música típica panameña.", "en": "Traditional Panamanian music." },
+      "answer": {
+        "es": "Pindín, el tamborito, el atravesao, la cumbia, el punto, la tamborera y bailes congos.",
+        "en": "Pindín, the tamborito, the atravesao, the cumbia, the punto, the tamborera, and Congo dances (bailes congos)."
+      }
+    },
+    {
+      "id": 64,
+      "question": { "es": "¿Cómo se debe colocar la bandera nacional?", "en": "How should the national flag be displayed?" },
+      "answer": { "es": "La bandera nacional se coloca de dos maneras:", "en": "The national flag is displayed in two ways:" },
+      "items": [
+        { "es": "Horizontal: es colocada de forma horizontal, el cuadrante blanco con la estrella azul queda en su forma original.", "en": "Horizontal: placed horizontally, the white quarter with the blue star stays in its original position." },
+        { "es": "Vertical: se coloca en forma vertical, el cuadrante blanco con la estrella azul a la izquierda del observador y el cuadrante azul hacia la derecha.", "en": "Vertical: placed vertically, with the white quarter with the blue star on the viewer's left and the blue quarter toward the right." }
+      ]
+    },
+    {
+      "id": 65,
+      "question": { "es": "¿Quién fue la primera mujer presidenta de la República de Panamá?", "en": "Who was the first woman president of the Republic of Panama?" },
+      "answer": {
+        "es": "Mireya Moscoso Rodríguez fue la primera mujer elegida para el cargo de presidenta de la República, en el periodo constitucional 1999 a 2004.",
+        "en": "Mireya Moscoso Rodríguez was the first woman elected president of the Republic, for the 1999–2004 constitutional term."
+      }
+    },
+    {
+      "id": 66,
+      "question": { "es": "¿Cuántos partidos políticos existen en la actualidad y cuáles son?", "en": "How many political parties currently exist, and what are they?" },
+      "answer": {
+        "es": "En la actualidad existen cinco (5) partidos políticos legalmente reconocidos, a saber: Partido Revolucionario Democrático, Partido Popular, Partido Panameñista, Movimiento Liberal Republicano Nacionalista, y Cambio Democrático.",
+        "en": "There are currently five (5) legally recognized political parties: the Democratic Revolutionary Party (PRD), the Popular Party, the Panameñista Party, the Nationalist Republican Liberal Movement (MOLIRENA), and Democratic Change (Cambio Democrático)."
+      },
+      "sourceConflict": {
+        "es": "La guía de NaturalizaciónPanamá.com indica 9 partidos: Partido Revolucionario Democrático, Realizando Metas, Cambio Democrático, Panameñista, MOLIRENA, FAD, MOCA, Alianza y Partido Popular.",
+        "en": "The NaturalizaciónPanamá.com guide lists 9 parties: Democratic Revolutionary Party, Realizando Metas, Cambio Democrático, Panameñista, MOLIRENA, FAD, MOCA, Alianza, and Partido Popular."
+      }
+    },
+    {
+      "id": 67,
+      "question": { "es": "Mencione diarios de circulación nacional.", "en": "Name some national newspapers." },
+      "answer": {
+        "es": "Son diarios de circulación nacional: La Prensa, Panamá América, El Siglo, La Estrella de Panamá, Crítica, Mi Diario, Día a Día.",
+        "en": "National newspapers include: La Prensa, Panamá América, El Siglo, La Estrella de Panamá, Crítica, Mi Diario, and Día a Día."
+      }
+    },
+    {
+      "id": 68,
+      "question": { "es": "Mencione nombres de panameños destacados en el arte, deporte y la ciencia.", "en": "Name some Panamanians who have stood out in the arts, sports, and science." },
+      "answer": { "es": "Entre los panameños que se destacan en el arte, deporte y ciencia, podemos señalar:", "en": "Panamanians who have stood out in the arts, sports, and science include:" },
+      "items": [
+        { "es": "Arte: Olga Sinclair (pintura), Osvaldo Ayala (música), Ulpiano Vergara (música), Dorindo Cárdenas (música), Rosa María Crespo de Britton (literatura), Alfredo Sinclair (pintura), Joaquín Beleño (literatura), Aurea Horta (teatro), Jorge Conte Porras (literatura), Omar Alfano (música), Rubén Blades (música), Adriano Herrera Barría (pintura), Guillermo Trujillo (pintura), Ramón Fonseca Mora (literatura), Juan Manuel Cedeño (pintura), Manuel Chong Neto (pintura).", "en": "Arts: Olga Sinclair (painting), Osvaldo Ayala (music), Ulpiano Vergara (music), Dorindo Cárdenas (music), Rosa María Crespo de Britton (literature), Alfredo Sinclair (painting), Joaquín Beleño (literature), Aurea Horta (theater), Jorge Conte Porras (literature), Omar Alfano (music), Rubén Blades (music), Adriano Herrera Barría (painting), Guillermo Trujillo (painting), Ramón Fonseca Mora (literature), Juan Manuel Cedeño (painting), Manuel Chong Neto (painting)." },
+        { "es": "Deporte: Mariano Rivera (béisbol), Carlos Lee (béisbol), Roberto Durán (boxeo), Eileen Coparropa (natación), Julio César Dely Valdés (fútbol), Jorge Luis Dely Valdés (fútbol), Bruce Chen (béisbol), Rubén Rivera (béisbol), Irving Saladino (atletismo), Bayano Kamani (atletismo), Rodney Carew (béisbol), Ildefonso Lee (pesas), Alonso Edwards (atletismo).", "en": "Sports: Mariano Rivera (baseball), Carlos Lee (baseball), Roberto Durán (boxing), Eileen Coparropa (swimming), Julio César Dely Valdés (soccer), Jorge Luis Dely Valdés (soccer), Bruce Chen (baseball), Rubén Rivera (baseball), Irving Saladino (track and field), Bayano Kamani (track and field), Rodney Carew (baseball), Ildefonso Lee (weightlifting), Alonso Edwards (track and field)." },
+        { "es": "Ciencia: Bernardo Lombardo (física nuclear), Novencido Escobar (botánica), Adán Ríos (medicina – cáncer/VIH), Delary Alberto Kan (medicina – oftalmología), Erika Podest Cardoze (ingeniería espacial), Mónica Pertuz (ingeniería espacial).", "en": "Science: Bernardo Lombardo (nuclear physics), Novencido Escobar (botany), Adán Ríos (medicine – cancer/HIV), Delary Alberto Kan (medicine – ophthalmology), Erika Podest Cardoze (space engineering), Mónica Pertuz (space engineering)." }
+      ]
+    },
+    {
+      "id": 69,
+      "question": { "es": "¿Cuándo no debe usarse la Bandera Nacional?", "en": "When should the National Flag NOT be used?" },
+      "answer": {
+        "es": "No se puede usar la Bandera Nacional como anuncio o propaganda comercial u ornamentación de cantinas, clubes nocturnos, salas de bailes, casas de diversión, o en disfraces. Además, la bandera no debe izarse antes de las siete de la mañana (7:00 a.m.), ni estar enarbolada después de las seis de la tarde (6:00 p.m.).",
+        "en": "The National Flag may not be used as a commercial advertisement or promotion, or as decoration in bars, nightclubs, dance halls, or entertainment venues, or in costumes. Also, the flag must not be raised before seven in the morning (7:00 a.m.) or remain flying after six in the evening (6:00 p.m.)."
+      }
+    },
+    {
+      "id": 70,
+      "question": { "es": "¿Cuáles son los días de fiestas y duelo nacional en la República de Panamá?", "en": "What are the national holidays and days of mourning in the Republic of Panama?" },
+      "answer": {
+        "es": "Los días de fiestas y duelo nacional son los siguientes. También se celebra como día de fiesta nacional el 1 de julio, fecha en que toma posesión el presidente de la República.",
+        "en": "The national holidays and days of mourning are listed below. July 1, when the President of the Republic takes office, is also celebrated as a national holiday."
+      },
+      "items": [
+        { "es": "1 de enero (Año Nuevo)", "en": "January 1 (New Year's Day)" },
+        { "es": "9 de enero (Día de los Mártires)", "en": "January 9 (Martyrs' Day)" },
+        { "es": "Martes de Carnaval", "en": "Carnival Tuesday" },
+        { "es": "Viernes Santo", "en": "Good Friday" },
+        { "es": "1 de mayo (Día del Trabajador)", "en": "May 1 (Labor Day)" },
+        { "es": "3 de noviembre (Separación de Panamá de Colombia)", "en": "November 3 (Separation of Panama from Colombia)" },
+        { "es": "5 de noviembre (Reafirmación de la separación, en la ciudad de Colón)", "en": "November 5 (Reaffirmation of the separation, in the city of Colón)" },
+        { "es": "10 de noviembre (Grito de Independencia de La Villa de Los Santos)", "en": "November 10 (Cry of Independence of La Villa de Los Santos)" },
+        { "es": "28 de noviembre (Independencia de Panamá de España)", "en": "November 28 (Panama's Independence from Spain)" },
+        { "es": "8 de diciembre (Día de la Madre)", "en": "December 8 (Mother's Day)" },
+        { "es": "25 de diciembre (Navidad)", "en": "December 25 (Christmas)" }
+      ],
+      "sourceConflict": {
+        "es": "La guía de NaturalizaciónPanamá.com agrega el 20 de diciembre (Duelo Nacional en memoria de las víctimas de la invasión militar de Estados Unidos de 1989).",
+        "en": "The NaturalizaciónPanamá.com guide adds December 20 (National Day of Mourning for the victims of the 1989 U.S. military invasion)."
+      }
+    },
+    {
+      "id": 71,
+      "question": { "es": "El juramento a la Bandera Nacional y su autor.", "en": "The Pledge to the National Flag and its author." },
+      "answer": {
+        "es": "\"Bandera panameña: juro a Dios y a la Patria, amarte, respetarte y defenderte, como símbolo sagrado de nuestra Nación\". Su autora fue Ernestina Sucre Tapia.",
+        "en": "\"Panamanian flag: I swear before God and the Homeland to love you, respect you, and defend you, as the sacred symbol of our Nation.\" Its author was Ernestina Sucre Tapia. (The pledge is said in Spanish; the English is a translation.)"
+      }
+    }
+  ]
+}

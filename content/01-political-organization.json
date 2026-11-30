@@ -1,0 +1,326 @@
+{
+  "section": {
+    "id": "political",
+    "number": 1,
+    "title": { "es": "Organización Política", "en": "Political Organization" }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "question": { "es": "¿Qué es la Constitución Política de la República?", "en": "What is the Political Constitution of the Republic?" },
+      "answer": {
+        "es": "Es el conjunto de normas fundamentales o supremas que organizan el Estado panameño y del cual se derivan y rigen todas las otras normas legales de la nación. También se le conoce como Carta Magna.",
+        "en": "It is the set of fundamental or supreme rules that organize the Panamanian State, from which all the other laws of the nation are derived and by which they are governed. It is also known as the Magna Carta."
+      }
+    },
+    {
+      "id": 2,
+      "question": { "es": "¿Cuáles han sido las constituciones políticas que ha tenido la República de Panamá?", "en": "What political constitutions has the Republic of Panama had?" },
+      "answer": { "es": "Las constituciones políticas que ha tenido la República de Panamá son:", "en": "The political constitutions the Republic of Panama has had are:" },
+      "items": [
+        { "es": "Constitución de 1904", "en": "Constitution of 1904" },
+        { "es": "Constitución de 1941", "en": "Constitution of 1941" },
+        { "es": "Constitución de 1946", "en": "Constitution of 1946" },
+        { "es": "Constitución de 1972 (vigente), la cual ha sido reformada por los Actos Reformatorios de 1978, por el Acto Constitucional de 1983 y los Actos Legislativos de 1993, 1994 y 2004.", "en": "Constitution of 1972 (in force), which has been amended by the Reform Acts of 1978, the Constitutional Act of 1983, and the Legislative Acts of 1993, 1994, and 2004." }
+      ]
+    },
+    {
+      "id": 3,
+      "question": { "es": "¿Qué se entiende por Gobierno y cuáles son las características del Gobierno panameño, según la Constitución Política?", "en": "What is meant by Government, and what are the characteristics of the Panamanian Government according to the Constitution?" },
+      "answer": {
+        "es": "El gobierno es el conjunto de instituciones u organismos administrativos y políticos que dirigen un Estado. De acuerdo a la Constitución Política de Panamá, el Gobierno panameño se caracteriza por ser: unitario, republicano, democrático y representativo.",
+        "en": "Government is the set of administrative and political institutions or bodies that direct a State. According to the Political Constitution of Panama, the Panamanian Government is characterized as: unitary, republican, democratic, and representative."
+      },
+      "items": [
+        { "es": "Unitario: significa que todos los niveles de gobierno están subordinados al poder central, y que en todo el país rigen las mismas leyes.", "en": "Unitary: all levels of government are subordinate to the central power, and the same laws apply throughout the country." },
+        { "es": "Republicano: quiere decir que el gobierno cumple con una serie de principios tales como: el que todo cargo público surge del voto, que el ejercicio de los cargos públicos electivos tiene una duración limitada a cierto periodo de tiempo, que los actos de gobierno deben ser dados a conocer y que el poder del Estado se fracciona en tres poderes: Legislativo, Ejecutivo y Judicial.", "en": "Republican: the government follows a set of principles, such as: every public office arises from the vote; elected offices are held for a limited period of time; acts of government must be made public; and State power is divided into three branches: Legislative, Executive, and Judicial." },
+        { "es": "Democrático: se basa en la igualdad política de los ciudadanos.", "en": "Democratic: it is based on the political equality of citizens." },
+        { "es": "Representativo: significa que, si bien el pueblo es el soberano, el mismo delega en personas elegidas por él, el ejercicio de las funciones del gobierno.", "en": "Representative: although the people are sovereign, they delegate the exercise of government functions to persons they elect." }
+      ]
+    },
+    {
+      "id": 4,
+      "question": { "es": "¿Cuáles son los principales derechos y garantías individuales que consagra la Constitución Política de la República de Panamá?", "en": "What are the main individual rights and guarantees established by the Political Constitution of the Republic of Panama?" },
+      "answer": { "es": "La Constitución consagra los siguientes derechos y garantías individuales:", "en": "The Constitution establishes the following individual rights and guarantees:" },
+      "items": [
+        { "es": "Derecho de igualdad ante la ley.", "en": "Right to equality before the law." },
+        { "es": "Libertad de pensamiento y expresión.", "en": "Freedom of thought and expression." },
+        { "es": "Libertad de reunión y asociación.", "en": "Freedom of assembly and association." },
+        { "es": "Libertad de conciencia, culto y enseñanza.", "en": "Freedom of conscience, worship, and teaching." },
+        { "es": "Libertad de tránsito.", "en": "Freedom of movement." },
+        { "es": "El derecho a la propiedad privada.", "en": "The right to private property." },
+        { "es": "La inviolabilidad del domicilio.", "en": "The inviolability of the home." },
+        { "es": "La inviolabilidad de la correspondencia.", "en": "The inviolability of correspondence." },
+        { "es": "Libertad individual.", "en": "Individual liberty." },
+        { "es": "El derecho de petición.", "en": "The right of petition." },
+        { "es": "Derecho al debido proceso.", "en": "Right to due process." }
+      ]
+    },
+    {
+      "id": 5,
+      "question": { "es": "¿Qué es la nacionalidad?", "en": "What is nationality?" },
+      "answer": {
+        "es": "La nacionalidad es un vínculo social y político que une a una persona con el Estado al que pertenece. Dicho vínculo les da derecho a los nacionales a reclamar protección del Estado, se encuentren estos dentro o fuera del territorio panameño, y los obliga también a cumplir sus leyes.",
+        "en": "Nationality is a social and political bond that joins a person to the State to which they belong. This bond gives nationals the right to claim the State's protection, whether they are inside or outside Panamanian territory, and also obliges them to obey its laws."
+      }
+    },
+    {
+      "id": 6,
+      "question": { "es": "¿Cómo se adquiere la nacionalidad panameña?", "en": "How is Panamanian nationality acquired?" },
+      "answer": {
+        "es": "La nacionalidad panameña se adquiere por nacimiento, por naturalización o por disposición constitucional.",
+        "en": "Panamanian nationality is acquired by birth, by naturalization, or by constitutional provision."
+      }
+    },
+    {
+      "id": 7,
+      "question": { "es": "¿Quiénes son nacionales panameños por nacimiento?", "en": "Who are Panamanian nationals by birth?" },
+      "answer": { "es": "Son panameños por nacimiento:", "en": "Panamanians by birth are:" },
+      "items": [
+        { "es": "Los nacidos dentro del territorio nacional.", "en": "Those born within the national territory." },
+        { "es": "Los hijos de padre o madre panameños por nacimiento, nacidos fuera del territorio de la República, si establecen su domicilio en el territorio nacional.", "en": "Children of a father or mother who is Panamanian by birth, born outside the Republic, if they establish their residence in the national territory." },
+        { "es": "Los hijos de padre o madre panameños por naturalización, nacidos fuera del territorio nacional, si aquellos establecen su domicilio en la República de Panamá y manifiestan libremente su voluntad de acogerse a la nacionalidad panameña, a más tardar un año después de su mayoría de edad.", "en": "Children of a father or mother who is Panamanian by naturalization, born outside the national territory, if they establish their residence in the Republic of Panama and freely declare their wish to take Panamanian nationality, no later than one year after reaching legal adulthood." }
+      ]
+    },
+    {
+      "id": 8,
+      "question": { "es": "¿Quiénes pueden solicitar la nacionalidad panameña por naturalización?", "en": "Who may apply for Panamanian nationality by naturalization?" },
+      "answer": { "es": "Pueden hacerlo las siguientes personas:", "en": "The following people may do so:" },
+      "items": [
+        { "es": "Los extranjeros con cinco (5) años consecutivos de residencia en el territorio de la República, si después de haber alcanzado su mayoría de edad declaran su voluntad de naturalizarse, renuncian expresamente a su nacionalidad de origen o a la que tengan, y comprueban que poseen dominio del idioma español y conocimientos básicos de geografía, historia y organización política panameña.", "en": "Foreigners with five (5) consecutive years of residence in the Republic who, after reaching legal adulthood, declare their wish to naturalize, expressly renounce their nationality of origin or whatever nationality they hold, and prove that they have command of the Spanish language and basic knowledge of Panamanian geography, history, and political organization." },
+        { "es": "Los extranjeros con tres (3) años consecutivos de residencia en el territorio de la República que tengan hijos nacidos en esta, de padre o madre panameños o cónyuge de nacionalidad panameña, si hacen la declaración y presentan la comprobación descrita en el punto anterior.", "en": "Foreigners with three (3) consecutive years of residence in the Republic who have children born here, of a Panamanian father or mother, or who have a spouse of Panamanian nationality, if they make the declaration and provide the proof described in the previous point." },
+        { "es": "Los nacionales por nacimiento, de España o de un estado latinoamericano, si llenan los mismos requisitos que, en su país de origen, se exigen a los panameños para naturalizarse.", "en": "Nationals by birth of Spain or of a Latin American state, if they meet the same requirements that their country of origin imposes on Panamanians who wish to naturalize there." }
+      ]
+    },
+    {
+      "id": 9,
+      "question": { "es": "¿Quiénes son panameños por disposición constitucional?", "en": "Who are Panamanians by constitutional provision?" },
+      "answer": {
+        "es": "Son panameños por disposición constitucional y sin necesidad de carta de naturaleza, los nacidos en el extranjero y adoptados por nacionales panameños antes de cumplir siete años de edad.",
+        "en": "Panamanians by constitutional provision, without needing a naturalization certificate, are those born abroad and adopted by Panamanian nationals before reaching seven years of age."
+      }
+    },
+    {
+      "id": 10,
+      "question": { "es": "¿Qué es el sufragio y qué se requiere para ejercerlo?", "en": "What is suffrage, and what is required to exercise it?" },
+      "answer": {
+        "es": "El sufragio es el derecho y el deber que tiene todo ciudadano de intervenir en la organización y marcha del Estado, por medio de consultas populares (elecciones, referendos, plebiscitos). Lo anterior incluye el derecho de elegir y ser elegido a cargos de elección popular. Para ejercer el derecho al sufragio se necesita:",
+        "en": "Suffrage is the right and the duty of every citizen to take part in the organization and running of the State through popular votes (elections, referendums, plebiscites). This includes the right to elect and to be elected to public office. To exercise the right to vote, you must:"
+      },
+      "items": [
+        { "es": "Ser ciudadano panameño.", "en": "Be a Panamanian citizen." },
+        { "es": "Aparecer en el Padrón Electoral Final.", "en": "Appear on the Final Electoral Roll." },
+        { "es": "Presentar la cédula de identidad personal.", "en": "Present your personal identity card (cédula)." },
+        { "es": "Estar en pleno goce de los derechos civiles y políticos.", "en": "Be in full enjoyment of civil and political rights." }
+      ]
+    },
+    {
+      "id": 11,
+      "question": { "es": "¿Cuáles son los cargos públicos que son elegidos por votación popular y cuál es la duración de su periodo?", "en": "Which public offices are elected by popular vote, and how long is their term?" },
+      "answer": {
+        "es": "En Panamá existen cargos públicos elegidos por votación popular directa, en el mismo día, y por un periodo de cinco años. Inician sus funciones el 1° de julio, siguiente a la elección. Se eligen mediante el voto directo de los ciudadanos, los siguientes cargos:",
+        "en": "In Panama, certain public offices are elected by direct popular vote, on the same day, for a five-year term. Officials take office on July 1 following the election. The following offices are elected by direct vote of the citizens:"
+      },
+      "items": [
+        { "es": "Nivel Nacional: Presidente y vicepresidente; Diputados al Parlamento (Centroamericano).", "en": "National level: President and Vice President; Deputies to the (Central American) Parliament." },
+        { "es": "Nivel Circuital: Diputados a la Asamblea Nacional (1 principal y 1 suplente).", "en": "Circuit level: Deputies to the National Assembly (1 principal and 1 alternate)." },
+        { "es": "Nivel Municipal: Alcaldes (1 principal y 1 suplente por distrito).", "en": "Municipal level: Mayors (1 principal and 1 alternate per district)." },
+        { "es": "Nivel Municipal: Representantes de corregimiento (1 principal y 1 suplente por corregimiento).", "en": "Municipal level: Corregimiento representatives (1 principal and 1 alternate per corregimiento)." },
+        { "es": "Nivel Municipal: Concejales (1 principal y 1 suplente en aquellos distritos con menos de cinco corregimientos: Cémaco, Sambú (comarca Emberá Wounaán) y Taboga en la provincia de Panamá).", "en": "Municipal level: Councilors (1 principal and 1 alternate in districts with fewer than five corregimientos: Cémaco, Sambú (Emberá Wounaán comarca), and Taboga in Panamá province)." }
+      ]
+    },
+    {
+      "id": 12,
+      "question": { "es": "¿Cuáles son los órganos del Estado panameño?", "en": "What are the branches (órganos) of the Panamanian State?" },
+      "answer": { "es": "Los órganos del Estado son:", "en": "The branches of the State are:" },
+      "items": [
+        { "es": "Ejecutivo", "en": "Executive" },
+        { "es": "Legislativo", "en": "Legislative" },
+        { "es": "Judicial", "en": "Judicial" }
+      ]
+    },
+    {
+      "id": 13,
+      "question": { "es": "¿Cómo está compuesto el Órgano Ejecutivo?", "en": "How is the Executive Branch composed?" },
+      "answer": {
+        "es": "El Órgano Ejecutivo está compuesto por el presidente de la República, su vicepresidente y los ministros de Estado, que actualmente son quince (15).",
+        "en": "The Executive Branch is composed of the President of the Republic, the Vice President, and the Ministers of State, who currently number fifteen (15)."
+      },
+      "sourceConflict": {
+        "es": "La guía de NaturalizaciónPanamá.com indica diecisiete (17) ministros.",
+        "en": "The NaturalizaciónPanamá.com guide says seventeen (17) ministers."
+      }
+    },
+    {
+      "id": 14,
+      "question": { "es": "¿Cuáles son los requisitos constitucionales para ser presidente o vicepresidente de la República?", "en": "What are the constitutional requirements to be President or Vice President of the Republic?" },
+      "answer": { "es": "Para ser presidente o vicepresidente de la República se requiere:", "en": "To be President or Vice President of the Republic, you must:" },
+      "items": [
+        { "es": "Ser panameño por nacimiento.", "en": "Be Panamanian by birth." },
+        { "es": "Haber cumplido treinta y cinco años de edad.", "en": "Be at least thirty-five years old." },
+        { "es": "No haber sido condenado por delito doloso con pena privativa de libertad de cinco años o más, mediante sentencia ejecutoriada proferida por un tribunal de justicia.", "en": "Not have been convicted of an intentional crime carrying a prison sentence of five years or more, by a final judgment issued by a court of law." }
+      ]
+    },
+    {
+      "id": 15,
+      "question": { "es": "¿Cuáles son los ministerios que forman la administración pública?", "en": "Which ministries make up the public administration?" },
+      "answer": { "es": "Los ministerios que forman la administración pública de Panamá son:", "en": "The ministries that make up Panama's public administration are:" },
+      "items": [
+        { "es": "Ministerio de la Presidencia", "en": "Ministry of the Presidency" },
+        { "es": "Ministerio de Economía y Finanzas", "en": "Ministry of Economy and Finance" },
+        { "es": "Ministerio de Educación", "en": "Ministry of Education" },
+        { "es": "Ministerio de Obras Públicas", "en": "Ministry of Public Works" },
+        { "es": "Ministerio de Salud", "en": "Ministry of Health" },
+        { "es": "Ministerio de Trabajo y Desarrollo Laboral", "en": "Ministry of Labor and Workforce Development" },
+        { "es": "Ministerio de Comercio e Industria", "en": "Ministry of Commerce and Industry" },
+        { "es": "Ministerio de Vivienda y Ordenamiento Territorial", "en": "Ministry of Housing and Land Planning" },
+        { "es": "Ministerio de Desarrollo Agropecuario", "en": "Ministry of Agricultural Development" },
+        { "es": "Ministerio de Desarrollo Social", "en": "Ministry of Social Development" },
+        { "es": "Ministerio de Seguridad Pública", "en": "Ministry of Public Security" },
+        { "es": "Ministerio para Asunto del Canal de Panamá", "en": "Ministry for Panama Canal Affairs" },
+        { "es": "Ministerio de Cultura", "en": "Ministry of Culture" },
+        { "es": "Ministerio de Gobierno", "en": "Ministry of Government" },
+        { "es": "Ministerio de Relaciones Exteriores", "en": "Ministry of Foreign Affairs" }
+      ],
+      "sourceConflict": {
+        "es": "La guía de NaturalizaciónPanamá.com agrega el Ministerio de Ambiente y el Ministerio de la Mujer (17 en total).",
+        "en": "The NaturalizaciónPanamá.com guide adds the Ministry of the Environment and the Ministry of Women (17 in total)."
+      }
+    },
+    {
+      "id": 16,
+      "question": { "es": "¿Qué es el Consejo de Gabinete?", "en": "What is the Cabinet Council?" },
+      "answer": {
+        "es": "El Consejo de Gabinete es la reunión del presidente de la república, quien lo presidirá, con el encargado de la Presidencia, vicepresidente y los ministros de Estado. Actúa como ministro de Estado con derecho a voz y voto en el Consejo de Gabinete, el presidente de la Junta Directiva del Canal de Panamá, con el cargo de ministro para los Asuntos del Canal.",
+        "en": "The Cabinet Council is the meeting of the President of the Republic, who presides over it, with the person in charge of the Presidency, the Vice President, and the Ministers of State. The chairman of the Panama Canal Board of Directors also acts as a Minister of State with voice and vote in the Cabinet Council, holding the post of Minister for Canal Affairs."
+      }
+    },
+    {
+      "id": 17,
+      "question": { "es": "¿Cómo está constituido el Órgano Legislativo?", "en": "How is the Legislative Branch constituted?" },
+      "answer": {
+        "es": "El Órgano Legislativo está constituido por una corporación denominada Asamblea Nacional, integrada por los diputados, elegidos por votación popular directa, conforme a los circuitos electorales en los que ha sido dividido el país, de conformidad con la Constitución y la Ley. En la actualidad, la Asamblea Nacional está integrada por 71 diputados.",
+        "en": "The Legislative Branch is constituted by a body called the National Assembly, made up of deputies elected by direct popular vote according to the electoral circuits into which the country is divided, in accordance with the Constitution and the Law. Currently, the National Assembly has 71 deputies."
+      }
+    },
+    {
+      "id": 18,
+      "question": { "es": "¿Cuáles son las funciones de la Asamblea Nacional?", "en": "What are the functions of the National Assembly?" },
+      "answer": {
+        "es": "La principal función de la Asamblea Nacional consiste en expedir las leyes necesarias, para el cumplimiento de los fines y el ejercicio de las funciones del Estado. Especialmente las siguientes:",
+        "en": "The main function of the National Assembly is to enact the laws necessary to fulfill the purposes and carry out the functions of the State. In particular:"
+      },
+      "items": [
+        { "es": "Legislativa: Expedir, modificar, reformar o derogar los códigos nacionales.", "en": "Legislative: Enact, modify, amend, or repeal the national codes." },
+        { "es": "Administrativa: Admitir o rechazar la renuncia del presidente y del vicepresidente de la República.", "en": "Administrative: Accept or reject the resignation of the President and Vice President of the Republic." },
+        { "es": "Administrativa: Aprobar o improbar los nombramientos de los magistrados de la Corte Suprema de Justicia, del procurador general de la Nación y del procurador de la Administración.", "en": "Administrative: Approve or reject the appointments of the Supreme Court justices, the Attorney General of the Nation, and the Attorney of the Administration." },
+        { "es": "Administrativa: Nombrar al contralor general y al subcontralor de la República, al defensor del Pueblo, y a un magistrado del Tribunal Electoral y a su respectivo suplente.", "en": "Administrative: Appoint the Comptroller General and Deputy Comptroller of the Republic, the Ombudsman (Defensor del Pueblo), and one magistrate of the Electoral Tribunal and their alternate." }
+      ]
+    },
+    {
+      "id": 19,
+      "question": { "es": "¿Cuál es la función del Órgano Judicial?", "en": "What is the function of the Judicial Branch?" },
+      "answer": {
+        "es": "El Órgano Judicial se encarga de la administración de justicia, lo que hará en forma gratuita, expedita e ininterrumpida.",
+        "en": "The Judicial Branch is responsible for the administration of justice, which it carries out free of charge, promptly, and without interruption."
+      }
+    },
+    {
+      "id": 20,
+      "question": { "es": "¿Qué es el Ministerio Público?", "en": "What is the Public Ministry (Ministerio Público)?" },
+      "answer": {
+        "es": "El Ministerio Público es un organismo que colabora con el Órgano Judicial en la administración de la justicia en la República, y está compuesto por dos (2) estamentos:",
+        "en": "The Public Ministry is a body that works with the Judicial Branch in the administration of justice in the Republic. It is made up of two (2) offices:"
+      },
+      "items": [
+        { "es": "La Procuraduría General de la Nación: compuesta por las Fiscalías Superiores de los Distritos Judiciales, las Fiscalías de Circuito, las Personerías Municipales y los demás funcionarios que determine la Ley, los cuales tienen como principal función la de investigar la comisión de los delitos.", "en": "The Office of the Attorney General of the Nation: made up of the Superior Prosecutor's Offices of the Judicial Districts, the Circuit Prosecutor's Offices, the Municipal Prosecutor's Offices (Personerías), and other officials determined by law. Their main function is to investigate crimes." },
+        { "es": "La Procuraduría de la Administración: sirve de consejero jurídico a los servidores públicos y administrativos que consultaren su parecer respecto a determinada interpretación de la Ley o a los procedimientos que deben seguirse. También representa los intereses nacionales, municipales, de las entidades autónomas y, en general, de la administración pública que se origine en demandas ante la Corte Suprema de Justicia.", "en": "The Office of the Attorney of the Administration: serves as legal adviser to public servants and administrators who consult it on how to interpret the law or which procedures to follow. It also represents national and municipal interests, autonomous entities, and the public administration in general in lawsuits before the Supreme Court of Justice." }
+      ]
+    },
+    {
+      "id": 21,
+      "question": { "es": "¿Qué es el municipio?", "en": "What is the municipality?" },
+      "answer": {
+        "es": "El municipio es la organización política autónoma de la comunidad establecida en un distrito, la cual es dirigida por el alcalde.",
+        "en": "The municipality is the autonomous political organization of the community established in a district, and it is led by the mayor."
+      }
+    },
+    {
+      "id": 22,
+      "question": { "es": "¿Quién es el alcalde y cómo es elegido?", "en": "Who is the mayor, and how is the mayor elected?" },
+      "answer": {
+        "es": "El alcalde es el jefe de la administración municipal. En cada distrito hay un alcalde y un (1) suplente, quienes son elegidos por votación popular directa.",
+        "en": "The mayor is the head of the municipal administration. Each district has a mayor and one (1) alternate, who are elected by direct popular vote."
+      }
+    },
+    {
+      "id": 23,
+      "question": { "es": "¿Quién es el gobernador y quién lo nombra en el cargo?", "en": "Who is the governor, and who appoints the governor?" },
+      "answer": {
+        "es": "El gobernador es el representante del Órgano Ejecutivo en cada provincia. Su nombramiento y remoción, al igual que el de su suplente, estará a cargo del Órgano Ejecutivo, es decir, por el presidente de la República y por conducto del ministro de Gobierno.",
+        "en": "The governor is the representative of the Executive Branch in each province. The governor and their alternate are appointed and removed by the Executive Branch, that is, by the President of the Republic through the Minister of Government."
+      }
+    },
+    {
+      "id": 24,
+      "question": { "es": "¿Cuándo se formó el actual Tribunal Electoral, y por quiénes está integrado?", "en": "When was the current Electoral Tribunal formed, and who makes it up?" },
+      "answer": {
+        "es": "El Tribunal Electoral se creó en 1956, mediante el Acto Legislativo n.° 2. La estructura actual del Tribunal Electoral surge con el Acto Reformatorio de la Constitución Política de 1972, realizado en el año 1978, y de las Reformas Constitucionales de 1983 y 2004. El mismo está integrado por tres (3) magistrados, nombrados por un periodo de diez (10) años, uno por el Órgano Ejecutivo, uno por el Legislativo y el tercero por la Corte Suprema de Justicia.",
+        "en": "The Electoral Tribunal was created in 1956 by Legislative Act No. 2. Its current structure comes from the 1978 Reform Act to the 1972 Constitution and the Constitutional Reforms of 1983 and 2004. It is made up of three (3) magistrates appointed for ten (10) year terms: one by the Executive Branch, one by the Legislative Branch, and the third by the Supreme Court of Justice."
+      }
+    },
+    {
+      "id": 25,
+      "question": { "es": "¿Qué funciones cumple el Tribunal Electoral?", "en": "What functions does the Electoral Tribunal perform?" },
+      "answer": {
+        "es": "El Tribunal Electoral garantiza la libertad, honradez y eficacia del sufragio popular, y para ello se le reconoce autonomía, personalidad jurídica, patrimonio propio y derecho de administrarlo. Las principales funciones del Tribunal Electoral son interpretar y aplicar privativamente la Ley electoral, dirigir, vigilar y fiscalizar la inscripción de hechos vitales, defunciones, naturalizaciones y demás hechos y actos jurídicos relacionados con el estado civil de las personas, expedir la cédula de identidad personal y organizar las fases del proceso electoral. El Tribunal Electoral tiene iniciativa legislativa, es decir, que puede presentar proyectos de ley ante la Asamblea Nacional sobre las materias de su competencia.",
+        "en": "The Electoral Tribunal guarantees the freedom, honesty, and effectiveness of the popular vote. For this purpose it has autonomy, legal personality, its own assets, and the right to manage them. Its main functions are: to exclusively interpret and apply the electoral law; to direct, oversee, and audit the registration of births, deaths, naturalizations, and other legal events and acts related to people's civil status; to issue the personal identity card (cédula); and to organize the phases of the electoral process. The Electoral Tribunal also has legislative initiative, meaning it can present bills to the National Assembly on matters within its competence."
+      }
+    },
+    {
+      "id": 26,
+      "question": { "es": "¿Cuáles son las direcciones sustantivas del Tribunal Electoral?", "en": "What are the main directorates of the Electoral Tribunal?" },
+      "answer": {
+        "es": "Las direcciones sustantivas del Tribunal Electoral son las siguientes. Cada una de estas direcciones está representada en las diferentes provincias, comarcas y áreas especiales de la República, a través de direcciones regionales de Registro Civil, de Cedulación y Organización Electoral.",
+        "en": "The main directorates of the Electoral Tribunal are listed below. Each is represented in the provinces, comarcas, and special areas of the Republic through regional directorates of Civil Registry, Identity Cards, and Electoral Organization."
+      },
+      "items": [
+        { "es": "Dirección Nacional de Registro Civil.", "en": "National Directorate of Civil Registry." },
+        { "es": "Dirección Nacional de Cedulación.", "en": "National Directorate of Identity Cards (Cedulación)." },
+        { "es": "Dirección Nacional de Organización Electoral.", "en": "National Directorate of Electoral Organization." }
+      ]
+    },
+    {
+      "id": 27,
+      "question": { "es": "¿Qué es la Fiscalía General Electoral y cuáles son sus funciones?", "en": "What is the Electoral Prosecutor's Office (Fiscalía General Electoral), and what are its functions?" },
+      "answer": {
+        "es": "La Fiscalía General Electoral es una agencia independiente y coadyuvante del Tribunal Electoral, con mando y jurisdicción en toda la república. Sus funciones principales son las siguientes:",
+        "en": "The Electoral Prosecutor's Office is an independent agency that assists the Electoral Tribunal, with authority and jurisdiction throughout the republic. Its main functions are:"
+      },
+      "items": [
+        { "es": "Salvaguardar los derechos políticos de los ciudadanos.", "en": "Safeguard the political rights of citizens." },
+        { "es": "Vigilar la conducta oficial de los servidores públicos en lo que respecta a los derechos y deberes políticos electorales.", "en": "Monitor the official conduct of public servants with respect to political and electoral rights and duties." },
+        { "es": "Perseguir los delitos y contravenciones electorales.", "en": "Prosecute electoral crimes and violations." }
+      ]
+    },
+    {
+      "id": 28,
+      "question": { "es": "¿Cuáles son los puestos de elección a los que puede aspirar un panameño naturalizado?", "en": "Which elected offices can a naturalized Panamanian run for?" },
+      "answer": { "es": "Los puestos de elección popular a los que puede aspirar un panameño naturalizado son:", "en": "The elected offices a naturalized Panamanian can run for are:" },
+      "items": [
+        { "es": "Diputado a la Asamblea Nacional y al Parlamento Centroamericano (Parlacen): para optar a este cargo se requiere quince años de residencia en el país, luego de nacionalizarse.", "en": "Deputy to the National Assembly and to the Central American Parliament (Parlacen): requires fifteen years of residence in the country after naturalizing." },
+        { "es": "Alcalde: para optar a este cargo deberá haber obtenido la nacionalidad panameña, diez años antes de la fecha de la elección.", "en": "Mayor: must have obtained Panamanian nationality ten years before the election date." },
+        { "es": "Representante de Corregimiento: para optar a este cargo deberá haber obtenido la nacionalidad panameña, diez años antes de la fecha de la elección.", "en": "Corregimiento Representative: must have obtained Panamanian nationality ten years before the election date." },
+        { "es": "Concejal: para optar a este cargo deberá haber obtenido la nacionalidad panameña, diez años antes de la fecha de elección.", "en": "Councilor: must have obtained Panamanian nationality ten years before the election date." }
+      ]
+    },
+    {
+      "id": 29,
+      "question": { "es": "¿En qué tipo de elecciones puede votar un panameño naturalizado?", "en": "In what kinds of elections can a naturalized Panamanian vote?" },
+      "answer": {
+        "es": "Un panameño naturalizado puede participar como elector en todas las elecciones generales y consultas populares que se convoquen en la República de Panamá.",
+        "en": "A naturalized Panamanian can vote in all general elections and popular referendums held in the Republic of Panama."
+      }
+    }
+  ]
+}
