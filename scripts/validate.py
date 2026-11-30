@@ -45,11 +45,13 @@ def validate():
     errors = []
     section_files = sorted(CONTENT.glob("[0-9]*.json"))
     quiz_files = sorted(CONTENT.glob("quiz-*.json"))
+    authorities_file = CONTENT / "authorities.json"
+    other_files = [authorities_file] if authorities_file.exists() else []
     if not section_files:
         errors.append("no section files (content/NN-*.json) found")
 
     # A file that isn't valid JSON makes every other check misleading, so stop there.
-    loaded = {path: load(path, errors) for path in section_files + quiz_files}
+    loaded = {path: load(path, errors) for path in section_files + quiz_files + other_files}
     if errors:
         return errors, "", []
 
@@ -126,7 +128,37 @@ def validate():
         errors.append(f"questions with no quiz item: {unquizzed}")
 
     summary = f"{len(sections)} sections, {len(questions)} questions, {item_count} quiz items"
-    return errors, summary, [p.name for p in section_files + quiz_files]
+    if other_files:
+        summary += ", " + check_authorities(loaded[authorities_file], errors)
+    return errors, summary, [p.name for p in section_files + quiz_files + other_files]
+
+
+def check_authorities(data, errors):
+    """authorities.json: officials for each corregimiento (see build-authorities.py)."""
+    where = "authorities.json"
+    if not str(data.get("president", {}).get("name", "")).strip():
+        errors.append(f"{where}: president name is missing")
+    circuits = data.get("circuits", {})
+    for circuit, deputies in circuits.items():
+        if not deputies or not all(str(d).strip() for d in deputies):
+            errors.append(f"{where}: circuit {circuit} has a missing deputy name")
+    count = 0
+    for area in data.get("areas", []):
+        name = area.get("name") or "(unnamed area)"
+        if not area.get("districts"):
+            errors.append(f"{where}: {name} has no districts")
+        for district in area.get("districts", []):
+            for place in district.get("corregimientos", []):
+                count += 1
+                label = f"{where}: {name} / {district.get('name') or '-'} / {place.get('name')}"
+                if not str(place.get("name", "")).strip() or not str(place.get("representative", "")).strip():
+                    errors.append(f"{label}: missing corregimiento or representative name")
+                if not place.get("circuits"):
+                    errors.append(f"{label}: no electoral circuit")
+                for circuit in place.get("circuits", []):
+                    if circuit not in circuits:
+                        errors.append(f"{label}: circuit {circuit} has no deputies listed")
+    return f"authorities for {count} corregimientos"
 
 
 def content_version():

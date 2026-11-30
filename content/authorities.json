@@ -1,0 +1,5716 @@
+{
+ "asOf": "2026-11-30",
+ "governorsAsOf": "2024-07-03",
+ "president": {
+  "name": "José Raúl Mulino",
+  "term": "2024–2029"
+ },
+ "circuits": {
+  "1.1": [
+   "Yesica Romero",
+   "Benicio Robinson \"El Gato\""
+  ],
+  "2.1": [
+   "Julio de La Guardia",
+   "Nestor \"Tin\" Guardia"
+  ],
+  "2.2": [
+   "Orlando \"El Capi\" Carrasquilla"
+  ],
+  "2.3": [
+   "Dana Castañeda"
+  ],
+  "2.4": [
+   "Jorge Herrera"
+  ],
+  "3.1": [
+   "Víctor de Jesus hijo de Delfia",
+   "Yamireliz Chong",
+   "Jairo \"Bolota\" Salazar",
+   "Rogelio \"Revan\" Revello"
+  ],
+  "3.2": [
+   "Nelson Jackson Palma"
+  ],
+  "4.1": [
+   "Augusto \"Tuto\" Palacios",
+   "Carlos \"Calitin\" Saldaña",
+   "Jamis Acosta"
+  ],
+  "4.2": [
+   "Osman Camilo Gómez"
+  ],
+  "4.3": [
+   "Ricardo Vigil López",
+   "Ariana Coba"
+  ],
+  "4.4": [
+   "Medin Jiménez Pittí"
+  ],
+  "4.5": [
+   "Jhonathan Vega"
+  ],
+  "4.6": [
+   "Eliécer Castrellón"
+  ],
+  "5.1": [
+   "Isaac Mosquera"
+  ],
+  "5.2": [
+   "Jaime Vargas"
+  ],
+  "6.1": [
+   "Manuel Cohen"
+  ],
+  "6.2": [
+   "José \"Popi\" Varela"
+  ],
+  "6.3": [
+   "Marcos Castillero B."
+  ],
+  "7.1": [
+   "Tito Afú"
+  ],
+  "7.2": [
+   "Ronald de Gracia"
+  ],
+  "8.1": [
+   "Joan \"Jony\" Guevara"
+  ],
+  "8.2": [
+   "Eduardo Gaitan",
+   "Alexandra \"Ale\" Brenes",
+   "Luis \"Lucho\" Duke",
+   "Camacho Castro \"El Amigo Fiel\"",
+   "Raul Pineda",
+   "Doctora Yarelis Rodriguez",
+   "Omar Ortega"
+  ],
+  "8.3": [
+   "Dr. Crispiano Adames Navarro",
+   "Sergio \"Chello\" Gálvez",
+   "José Pérez Barboni",
+   "Walkiria Chandler D'Orcy",
+   "Paulette Thomas Horly"
+  ],
+  "8.4": [
+   "Roberto Zuñiga",
+   "Javier \"Paco\" Sucre",
+   "Doctor Ernesto Cedeño",
+   "Jorge Bloise Iglesias",
+   "Grace Hernández"
+  ],
+  "8.5": [
+   "Neftali Zamora",
+   "Jorge Gonzalez",
+   "Ariel Vallarino"
+  ],
+  "8.6": [
+   "Betserai Richards",
+   "Alaín Cedeño",
+   "Manuel Samaniego",
+   "Raphael Buchanan"
+  ],
+  "9.1": [
+   "Janine Prado",
+   "Miguel Angel Campos"
+  ],
+  "9.2": [
+   "Tomas \"Tomy\" Benavides"
+  ],
+  "9.3": [
+   "Francisco \"Panchito\" Brea"
+  ],
+  "9.4": [
+   "Didiano \"didi\" Pinilla"
+  ],
+  "10.1": [
+   "Flor Brenes"
+  ],
+  "10.2": [
+   "Dr. A. Arias"
+  ],
+  "12.1": [
+   "Roberto Archibold \"Chobra\""
+  ],
+  "12.2": [
+   "Nixon Andrade"
+  ],
+  "12.3": [
+   "Gertrudis \"Tule\" Rodriguez"
+  ],
+  "13.1": [
+   "Lenin Alberto Ulate R.",
+   "Shirley Castañedas \"La Licen\"",
+   "Manuel Cheng Peñalba"
+  ],
+  "13.2": [
+   "Eduardo \"Fana\" Vasquez"
+  ],
+  "13.3": [
+   "Edwin Vergara"
+  ],
+  "13.4": [
+   "Yuzaida Marin",
+   "Lilia Batista",
+   "Patsy Lee Renteria"
+  ]
+ },
+ "areas": [
+  {
+   "name": "Bocas del Toro",
+   "kind": "province",
+   "governor": "Eddy Ibarra",
+   "districts": [
+    {
+     "name": "Bocas del Toro",
+     "mayor": "Wilbur \"Waya\" Martínez",
+     "corregimientos": [
+      {
+       "name": "Bocas del Toro (cabecera)",
+       "representative": "Wilbur \"Waya\" Martinez Dixon",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Punta Laurel",
+       "representative": "Melquiades Smith",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Tierra Oscura",
+       "representative": "Antonio Ramìrez",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Boca de drago",
+       "representative": "Diomèdes Abrego",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "San Cristobal",
+       "representative": "Demetrio \"Chilo\" Molina",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Isla de Bastimentos",
+       "representative": "Ashburn S. Dixon Santos",
+       "circuits": [
+        "1.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Changuinola",
+     "mayor": "Yesica Romero",
+     "corregimientos": [
+      {
+       "name": "Changuinola (Cabec)",
+       "representative": "Marizela \"Chela\" Casasola",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Guabito",
+       "representative": "Jennifer Ruiz",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "El Empalme",
+       "representative": "Profesor Emil Castro",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Las Tablas",
+       "representative": "Mariano Ábrego Ábrego \"Lider\"",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Las Delicias",
+       "representative": "Marco \"Möölo Crii\"",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Cochigró",
+       "representative": "Pastor Cedeño",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "La Gloria",
+       "representative": "Bartolomè Abrego",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Finca 60",
+       "representative": "Victoriano Ábrego Jiménez",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Finca 6",
+       "representative": "Kadith \"Lirica\" Binns",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Barriada 4 de Abril",
+       "representative": "Julia Smith",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Finca 30",
+       "representative": "Miliano Kurari",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "El Silencio",
+       "representative": "Julio Cesar Smith Cristi Sebalichy",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Finca 66",
+       "representative": "Yohanett \"La Yuyu\" López",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Finca 12",
+       "representative": "Jose \"Chicharron\" De La Lastra",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Finca 51",
+       "representative": "Danilo Miranda",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Finca 4",
+       "representative": "Elìas Vanhorn",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Barranco adentro",
+       "representative": "Machado Beker",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "La Mesa",
+       "representative": "Valentìn Abrego",
+       "circuits": [
+        "1.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Chiriquí Grande",
+     "mayor": "Ariel Wright",
+     "corregimientos": [
+      {
+       "name": "Chiriquí Grande (Cabec)",
+       "representative": "Zunilca \"La China\"",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Punta Robalo",
+       "representative": "Abelino \"Muñoz\" Muñoz",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Miramar",
+       "representative": "Arcangel De Gracia Jímenez",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Punta Peña",
+       "representative": "Yimi omar del Cid",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Rambala",
+       "representative": "\"Yuni\" Marciano",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Bajo Cedro",
+       "representative": "Eliecer Montezuma",
+       "circuits": [
+        "1.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Almirante",
+     "mayor": "Ameth Zapata",
+     "corregimientos": [
+      {
+       "name": "Almirante",
+       "representative": "Maestro Eloy Rivadeneira",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Nance del Risco",
+       "representative": "Aristides Abrego",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Barriada Guaymì",
+       "representative": "Domingo Beker",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Valle de Agua Arriba",
+       "representative": "Gustavo Palacios",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Barrio Francès",
+       "representative": "Ricardo Queeman",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Valle del Risco",
+       "representative": "Josè Molina Molina",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Cauchero",
+       "representative": "Esteban Abrego",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Miraflores",
+       "representative": "Norberto Baker",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Bajo Culubre",
+       "representative": "German Rodriguez",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Ceiba",
+       "representative": "Ricardo Montezuma",
+       "circuits": [
+        "1.1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Coclé",
+   "kind": "province",
+   "governor": "Irving González",
+   "districts": [
+    {
+     "name": "Aguadulce",
+     "mayor": "Jorge Herrera",
+     "corregimientos": [
+      {
+       "name": "Aguadulce (Cabec)",
+       "representative": "Abdiel \"Evolution\" Rodríguez",
+       "circuits": [
+        "2.4"
+       ]
+      },
+      {
+       "name": "El Cristo",
+       "representative": "David Ortiz De León",
+       "circuits": [
+        "2.4"
+       ]
+      },
+      {
+       "name": "El Roble",
+       "representative": "Alfred Ledezma",
+       "circuits": [
+        "2.4"
+       ]
+      },
+      {
+       "name": "Pocrí",
+       "representative": "Osman Guerra",
+       "circuits": [
+        "2.4"
+       ]
+      },
+      {
+       "name": "Barrios Unidos",
+       "representative": "Francisco Jaen",
+       "circuits": [
+        "2.4"
+       ]
+      },
+      {
+       "name": "Pueblos Unidos",
+       "representative": "José Javier Tuñón Ortiz",
+       "circuits": [
+        "2.4"
+       ]
+      },
+      {
+       "name": "Virgen del Carmen",
+       "representative": "Josimar Guevara",
+       "circuits": [
+        "2.4"
+       ]
+      },
+      {
+       "name": "El Hato de San Juan De Dios",
+       "representative": "Alvis \"Papín\" Valderrama",
+       "circuits": [
+        "2.4"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Antón",
+     "mayor": "Erick Domínguez",
+     "corregimientos": [
+      {
+       "name": "Antón (Cabec)",
+       "representative": "\"Fulo\" Bernal",
+       "circuits": [
+        "2.2"
+       ]
+      },
+      {
+       "name": "Cabuya",
+       "representative": "Joaquín \" Joaco\" Rodríguez",
+       "circuits": [
+        "2.2"
+       ]
+      },
+      {
+       "name": "El Chirú",
+       "representative": "\"Maicol\" Jurado",
+       "circuits": [
+        "2.2"
+       ]
+      },
+      {
+       "name": "El Retiro",
+       "representative": "César Torres",
+       "circuits": [
+        "2.2"
+       ]
+      },
+      {
+       "name": "El Valle",
+       "representative": "Luz Eneida González \"Lucy\"",
+       "circuits": [
+        "2.2"
+       ]
+      },
+      {
+       "name": "Juan Díaz",
+       "representative": "Luis Felipe \"Morales\" Martínez",
+       "circuits": [
+        "2.2"
+       ]
+      },
+      {
+       "name": "Río Hato",
+       "representative": "Abdiel De Los Santos \"Cholo\"",
+       "circuits": [
+        "2.2"
+       ]
+      },
+      {
+       "name": "San Juan de Dios",
+       "representative": "Abraham González \"El Buhonero\"",
+       "circuits": [
+        "2.2"
+       ]
+      },
+      {
+       "name": "Santa Rita",
+       "representative": "Marisin González",
+       "circuits": [
+        "2.2"
+       ]
+      },
+      {
+       "name": "Caballero",
+       "representative": "Rafael Soto",
+       "circuits": [
+        "2.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "La Pintada",
+     "mayor": "Ina Rodríguez",
+     "corregimientos": [
+      {
+       "name": "La Pintada (Cabec)",
+       "representative": "Kirit Bhakta",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "El Harino",
+       "representative": "Fraisser \"Chacha\" Herrera",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "El Potrero",
+       "representative": "Constantino \"Tinito\" Rodríguez",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "Llano Grande",
+       "representative": "\"Pedrito\" Sánchez",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "Piedras Gordas",
+       "representative": "Joel González",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "Las Lomas",
+       "representative": "Maribel Rodríguez",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "Llano Norte",
+       "representative": "Jorge Alday Guardado",
+       "circuits": [
+        "2.3"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Natá",
+     "mayor": "Harry de Jesús Agrazal",
+     "corregimientos": [
+      {
+       "name": "Natá (Cabec)",
+       "representative": "Esilda Solano",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "Capellanía",
+       "representative": "Demecio Meneses",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "El Caño",
+       "representative": "Javier Henríquez",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "Guzmán",
+       "representative": "Xiomara Castillo",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "Las Huacas",
+       "representative": "Mararita González",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "Toza",
+       "representative": "Raúl Calderón G.",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "Villarreal",
+       "representative": "Rodrigo Pérez",
+       "circuits": [
+        "2.3"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Olá",
+     "mayor": "Arcenio Ortíz P.",
+     "corregimientos": [
+      {
+       "name": "Olá (Cabec)",
+       "representative": "Gerardo \"Tocho Peña\"",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "El Copé",
+       "representative": "Dámaso Castrellón C.",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "El Palmar",
+       "representative": "Fulgencio Cruz \"Kique\"",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "El Picacho",
+       "representative": "Alexander Pérez \"Geo\"",
+       "circuits": [
+        "2.3"
+       ]
+      },
+      {
+       "name": "La Pava",
+       "representative": "Aquilino Villarreal",
+       "circuits": [
+        "2.3"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Penonomé",
+     "mayor": "Robin Kam Gallardo",
+     "corregimientos": [
+      {
+       "name": "Penonomé (Cabec)",
+       "representative": "Juan Meléndez",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "Cañaveral",
+       "representative": "Alcides Bermudes",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "Coclé",
+       "representative": "Digna Mercedes Montenegro B.",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "Chiguirí Arriba",
+       "representative": "Alexis Martínez",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "El Coco",
+       "representative": "Manuel Rodríguez",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "Pajonal",
+       "representative": "Alexis Chirú",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "Río Grande",
+       "representative": "Ángel Meneses",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "Río Indio",
+       "representative": "Lázaro Hernández",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "Toabré",
+       "representative": "Félix Mok",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "Tulú",
+       "representative": "Maestro Castillo",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "Boca de Tucué",
+       "representative": "Ezequiel Rangel",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "San miguel",
+       "representative": "Miguel Rodríguez",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "Candelario Ovalle",
+       "representative": "Arcenio Chirú",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "General Victoriano Lorenzo",
+       "representative": "José Flores",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "Riecito",
+       "representative": "José Iván Sánchez",
+       "circuits": [
+        "2.1"
+       ]
+      },
+      {
+       "name": "Las Minas",
+       "representative": "Sergio Valdés",
+       "circuits": [
+        "2.1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Colón",
+   "kind": "province",
+   "governor": "Julio Hernández Gregoire",
+   "districts": [
+    {
+     "name": "Colón",
+     "mayor": "Diógenes Galván",
+     "corregimientos": [
+      {
+       "name": "Barrio Norte",
+       "representative": "Jairo Bolota",
+       "circuits": [
+        "3.1"
+       ]
+      },
+      {
+       "name": "Barrio Sur",
+       "representative": "Pedro \"El Varón\" Santizo",
+       "circuits": [
+        "3.1"
+       ]
+      },
+      {
+       "name": "Buena Vista",
+       "representative": "Carlos Lima",
+       "circuits": [
+        "3.1"
+       ]
+      },
+      {
+       "name": "Cativá",
+       "representative": "Carlos Daley",
+       "circuits": [
+        "3.1"
+       ]
+      },
+      {
+       "name": "Ciricito",
+       "representative": "Luis Castillo",
+       "circuits": [
+        "3.1"
+       ]
+      },
+      {
+       "name": "Cristóbal",
+       "representative": "Ricardo Cerrud",
+       "circuits": [
+        "3.1"
+       ]
+      },
+      {
+       "name": "Escobal",
+       "representative": "Hugo Castro",
+       "circuits": [
+        "3.1"
+       ]
+      },
+      {
+       "name": "Limón",
+       "representative": "Eleuterio Pèrez",
+       "circuits": [
+        "3.1"
+       ]
+      },
+      {
+       "name": "Nueva Providencia",
+       "representative": "William Sanchez",
+       "circuits": [
+        "3.1"
+       ]
+      },
+      {
+       "name": "Puerto Pilón",
+       "representative": "Carlos de la Rosa",
+       "circuits": [
+        "3.1"
+       ]
+      },
+      {
+       "name": "Sabanita",
+       "representative": "Diana Pajaro",
+       "circuits": [
+        "3.1"
+       ]
+      },
+      {
+       "name": "Salamanca",
+       "representative": "Janessy Bonilla",
+       "circuits": [
+        "3.1"
+       ]
+      },
+      {
+       "name": "San Juan",
+       "representative": "Gaby Avila",
+       "circuits": [
+        "3.1"
+       ]
+      },
+      {
+       "name": "Santa Rosa",
+       "representative": "Omar Antioco",
+       "circuits": [
+        "3.1"
+       ]
+      },
+      {
+       "name": "Cristóbal Este",
+       "representative": "Felix Ross",
+       "circuits": [
+        "3.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Chagres",
+     "mayor": "Eugenio Delgado",
+     "corregimientos": [
+      {
+       "name": "Nuevo Chagres (Cabec)",
+       "representative": "Maria Estilzon",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Achiote",
+       "representative": "Baron Borbua",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "El Guabo",
+       "representative": "Ernesto Martinez",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "La Encantada",
+       "representative": "Melvin Soto",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Palmas Bellas",
+       "representative": "Darling Pérez",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Piña",
+       "representative": "Tomas \"tomy\" Mejia",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Salud",
+       "representative": "Eugenio \"geño\" Delgado",
+       "circuits": [
+        "3.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Donoso",
+     "mayor": "Edilberto Medina",
+     "corregimientos": [
+      {
+       "name": "Miguel De La Borda (Cabec)",
+       "representative": "Ismael Gaitan",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Coclé del Norte",
+       "representative": "José \"Fulo\" Ramirez",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "El Guásimo",
+       "representative": "Sara Mariota",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Gobea",
+       "representative": "Angel \"Angee\" Gondola",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Río Indio",
+       "representative": "Fernando Johnson",
+       "circuits": [
+        "3.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Portobelo",
+     "mayor": "Carlos Chavarria",
+     "corregimientos": [
+      {
+       "name": "Portobelo (Cabec)",
+       "representative": "Orestes Jiménez M.",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Cacique",
+       "representative": "Ramón Herrera",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Garrote",
+       "representative": "José A. Madden",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Isla Grande",
+       "representative": "Carlos Ortega \"mello\"",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "María Chiquita",
+       "representative": "Ángel Chávez \"angelito\"",
+       "circuits": [
+        "3.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Santa Isabel",
+     "mayor": "Amed Meza",
+     "corregimientos": [
+      {
+       "name": "Palenque (Cabec)",
+       "representative": "Bredio A. Barrios",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Cuango",
+       "representative": "Tilsio Núñez",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Miramar",
+       "representative": "Rigoberto \"rigo\"",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Nombre de Dios",
+       "representative": "Rafael Martínez Marín",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Palmira",
+       "representative": "Jairo Romero",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Playa Chiquita",
+       "representative": "Adalberto Salazar \"chino\"",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Santa Isabel",
+       "representative": "Siria De Cordoba",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Viento Frío",
+       "representative": "\"Papito la pieza\" Cuadra",
+       "circuits": [
+        "3.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Omar Torrijos Herrera",
+     "mayor": "Eulalio Yangez",
+     "corregimientos": [
+      {
+       "name": "San José del General",
+       "representative": "Leonel Martinez",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "San Juan de Turbe",
+       "representative": "Pacifico Vergara",
+       "circuits": [
+        "3.2"
+       ]
+      },
+      {
+       "name": "Nueva Esperanza",
+       "representative": "Santiago Abrego",
+       "circuits": [
+        "3.2"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chiriquí",
+   "kind": "province",
+   "governor": "Aixa Santamaría Muñoz",
+   "districts": [
+    {
+     "name": "Alanje",
+     "mayor": "Doris Atencio",
+     "corregimientos": [
+      {
+       "name": "Alanje (Cabec)",
+       "representative": "Yanilka Jurado",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Divalá",
+       "representative": "Ricardo Guerra",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "El Tejar",
+       "representative": "Rodolfo Pérez",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Guarumal",
+       "representative": "Edgar S. De Gracia",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Palo Grande",
+       "representative": "Efrain Quintero",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Querévalo",
+       "representative": "Amael Montes",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Santo Tomás",
+       "representative": "Karelis Castrejón",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Canta Gallo",
+       "representative": "Freddy Pozada",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Nuevo México",
+       "representative": "Javier Castillo",
+       "circuits": [
+        "4.4"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Barú",
+     "mayor": "Franklin Valdés",
+     "corregimientos": [
+      {
+       "name": "Puerto Armuelles (Cabec)",
+       "representative": "Yarisell Gaitán",
+       "circuits": [
+        "4.2"
+       ]
+      },
+      {
+       "name": "Limones",
+       "representative": "Jesús Taylor",
+       "circuits": [
+        "4.2"
+       ]
+      },
+      {
+       "name": "Progreso",
+       "representative": "Tomás Guerra",
+       "circuits": [
+        "4.2"
+       ]
+      },
+      {
+       "name": "Baco",
+       "representative": "Victor Rodríguez",
+       "circuits": [
+        "4.2"
+       ]
+      },
+      {
+       "name": "Rodolfo Aguilar Delgado",
+       "representative": "Ana Guerra",
+       "circuits": [
+        "4.2"
+       ]
+      },
+      {
+       "name": "El Palmar",
+       "representative": "José Montenegro",
+       "circuits": [
+        "4.2"
+       ]
+      },
+      {
+       "name": "Manaca",
+       "representative": "Marcelino Correa",
+       "circuits": [
+        "4.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Boquerón",
+     "mayor": "Jesenka Espinoza",
+     "corregimientos": [
+      {
+       "name": "Boquerón (Cabec)",
+       "representative": "Ronald Caballero",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Bágala",
+       "representative": "Yorbi Lezcano",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Cordillera",
+       "representative": "Luis \"Lucho\" Gómez",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Guabal",
+       "representative": "Andy Montenegro",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Guayabal",
+       "representative": "Fredi Villarreal",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Paraíso",
+       "representative": "Alexander Martínez",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Pedregal",
+       "representative": "Leonel Caballero",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Tijeras",
+       "representative": "Alberto \"Beto\" Jurado",
+       "circuits": [
+        "4.4"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Boquete",
+     "mayor": "Eduardo Rodríguez",
+     "corregimientos": [
+      {
+       "name": "Bajo Boquete (Cabec)",
+       "representative": "Esteban González",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Caldera",
+       "representative": "Aidee Miranda",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Palmira",
+       "representative": "Carlos Fabian Kuchler",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Alto Boquete",
+       "representative": "José Manuel González",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Jaramillo",
+       "representative": "\"Chanelito\"",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Los Naranjos",
+       "representative": "Eduardo \"Mello\" Rodríguez",
+       "circuits": [
+        "4.5"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Bugaba",
+     "mayor": "Rafael Tito Quintero",
+     "corregimientos": [
+      {
+       "name": "La Concepción (Cabec)",
+       "representative": "Geovani González \"El Profe\"",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "Aserrío de Gariché",
+       "representative": "Ismael Ibarra",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "Bugaba",
+       "representative": "Cristhian Batista",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "Gómez",
+       "representative": "Faustino Espinosa",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "La Estrella",
+       "representative": "Viviana Espinosa",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "San Andrés",
+       "representative": "Samuel Muñoz",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "Santa Marta",
+       "representative": "Maestro Roger",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "Santa Rosa",
+       "representative": "Olmedo Pimentel",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "Santo Domingo",
+       "representative": "Letia Gonzalez",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "Sortová",
+       "representative": "Victor Morales",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "El Bongo",
+       "representative": "Rene Vega",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "Solano",
+       "representative": "José Morales Dávila",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "San Isidro",
+       "representative": "Juan Viquez",
+       "circuits": [
+        "4.3"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "David",
+     "mayor": "Joaquín De león",
+     "corregimientos": [
+      {
+       "name": "David (Cabec)",
+       "representative": "Jorge Eduardo Montenegro V.",
+       "circuits": [
+        "4.1"
+       ]
+      },
+      {
+       "name": "Bijagual",
+       "representative": "Edmundo Candanedo",
+       "circuits": [
+        "4.1"
+       ]
+      },
+      {
+       "name": "Cochea",
+       "representative": "Osman Samudio",
+       "circuits": [
+        "4.1"
+       ]
+      },
+      {
+       "name": "Chiriquí",
+       "representative": "Enoch Ávila",
+       "circuits": [
+        "4.1"
+       ]
+      },
+      {
+       "name": "Guacá",
+       "representative": "Jairo Rojas",
+       "circuits": [
+        "4.1"
+       ]
+      },
+      {
+       "name": "Las Lomas",
+       "representative": "Francisco Almengor",
+       "circuits": [
+        "4.1"
+       ]
+      },
+      {
+       "name": "Pedregal",
+       "representative": "José Luis \"Chiwi\" Tejeira",
+       "circuits": [
+        "4.1"
+       ]
+      },
+      {
+       "name": "San Carlos",
+       "representative": "Joaquín De León",
+       "circuits": [
+        "4.1"
+       ]
+      },
+      {
+       "name": "San Pablo Nuevo",
+       "representative": "Geovani Pinzón",
+       "circuits": [
+        "4.1"
+       ]
+      },
+      {
+       "name": "San Pablo Viejo",
+       "representative": "Anel Eduardo Caballero",
+       "circuits": [
+        "4.1"
+       ]
+      },
+      {
+       "name": "David Sur",
+       "representative": "Ashley Martínez",
+       "circuits": [
+        "4.1"
+       ]
+      },
+      {
+       "name": "David Este",
+       "representative": "Vanessa Acosta",
+       "circuits": [
+        "4.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Dolega",
+     "mayor": "Miguel Pittí",
+     "corregimientos": [
+      {
+       "name": "Dolega (Cabec)",
+       "representative": "Elena Rojas",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Dos Ríos",
+       "representative": "Seferino Miranda",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Los Anastacios",
+       "representative": "Osman Caballero",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Potrerillos",
+       "representative": "Eduardo \"Pepito\" Santamaria",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Potrerillos Abajo",
+       "representative": "Maryuris Pittí",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Rovira",
+       "representative": "Rolby Zapata",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Tinajas",
+       "representative": "Guillermo \"Memo\" Álvarez",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Los Algarrobos",
+       "representative": "Kervin Patiño",
+       "circuits": [
+        "4.5"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Gualaca",
+     "mayor": "Luis Manuel Estribí",
+     "corregimientos": [
+      {
+       "name": "Gualaca (Cabec)",
+       "representative": "Amilcar Quiroz",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Hornito",
+       "representative": "Jorge Cortéz",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Los Angeles",
+       "representative": "Victor Santiago",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Paja de Sombrero",
+       "representative": "Albinio Del Cid",
+       "circuits": [
+        "4.5"
+       ]
+      },
+      {
+       "name": "Rincón",
+       "representative": "Esteban Madrid",
+       "circuits": [
+        "4.5"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Remedios",
+     "mayor": "Vielka Gálvez",
+     "corregimientos": [
+      {
+       "name": "Remedios (Cabec)",
+       "representative": "Elmer Romero B.",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "El Nancito",
+       "representative": "Carlos Morales Murgas",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "El Porvenir",
+       "representative": "Roger Manuel Camaño J.",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "El Puerto",
+       "representative": "Artemio Terrado",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "Santa Lucía",
+       "representative": "Demecio Bonilla",
+       "circuits": [
+        "4.6"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Renacimiento",
+     "mayor": "Quintin Pittí",
+     "corregimientos": [
+      {
+       "name": "Río Sereno (Cabec)",
+       "representative": "Cheo Nuñez",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Breñon",
+       "representative": "Enrique Cedeño",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Cañas Gordas",
+       "representative": "Titi",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Monte Lirio",
+       "representative": "Ricardo Morales",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Plaza de Caisán",
+       "representative": "Roger Villarreal",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Santa Cruz",
+       "representative": "Carlos Polanco",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Santa Clara",
+       "representative": "Alvaro Vernaza",
+       "circuits": [
+        "4.4"
+       ]
+      },
+      {
+       "name": "Dominical",
+       "representative": "Francisco Pérez",
+       "circuits": [
+        "4.4"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "San Lorenzo",
+     "mayor": "Gustavo Polanco",
+     "corregimientos": [
+      {
+       "name": "Horconcitos (Cabec)",
+       "representative": "Juan Carlos González \"Villio\"",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "Boca Chica",
+       "representative": "Porfirio Villalobos",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "Boca del Monte",
+       "representative": "Gustavo Polanco",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "San Juan",
+       "representative": "Dionicio Rodríguez \"Ratón\"",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "San Lorenzo",
+       "representative": "Layla Araúz Michelle",
+       "circuits": [
+        "4.6"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Tolé",
+     "mayor": "Eliecer Castrellón",
+     "corregimientos": [
+      {
+       "name": "Tolé (Cabec)",
+       "representative": "Jorge \"Chicho\" Arjona",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "Cerro Viejo",
+       "representative": "Ricardo Arenas \"Ricardín\"",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "Lajas de Tolé",
+       "representative": "Ruben Degracia \"Juan Pistola\"",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "Potrero de Caña",
+       "representative": "Israel Pinzón",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "Quebrada de Piedra",
+       "representative": "Cristal Hernández",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "Bella Vista",
+       "representative": "Manuel Otero",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "El Cristo",
+       "representative": "Ceferino Montero",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "Justo Fidel Palacios",
+       "representative": "Neli Pérez",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "Veladero",
+       "representative": "Ruperto Degracia",
+       "circuits": [
+        "4.6"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "San Félix",
+     "mayor": "Alberto Ticas",
+     "corregimientos": [
+      {
+       "name": "Las Lajas (Cabec)",
+       "representative": "Benedicto Guerra Hurtado",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "Juay",
+       "representative": "Darsela Del Cid",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "San Félix",
+       "representative": "Albertito \"tikas\"",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "Lajas Adentro",
+       "representative": "Arturo Ostia",
+       "circuits": [
+        "4.6"
+       ]
+      },
+      {
+       "name": "Santa Cruz",
+       "representative": "Elvis Andrade",
+       "circuits": [
+        "4.6"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Tierras Altas",
+     "mayor": "Alexander Chavarría",
+     "corregimientos": [
+      {
+       "name": "Nueva California",
+       "representative": "Alexander Chavarría",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "Cuesta de Piedra",
+       "representative": "Franklin Espinosa",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "Volcán",
+       "representative": "Erick Serrano",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "Cerro Punta",
+       "representative": "Joel Moreno",
+       "circuits": [
+        "4.3"
+       ]
+      },
+      {
+       "name": "Paso Ancho",
+       "representative": "Elvin Montero",
+       "circuits": [
+        "4.3"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Darién",
+   "kind": "province",
+   "governor": "Arnulfo Díaz de León",
+   "districts": [
+    {
+     "name": "Chepigana",
+     "mayor": "Yenia Julio",
+     "corregimientos": [
+      {
+       "name": "La Palma (Cabec)",
+       "representative": "Angel Peralta \"No Te Rindas\"",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Camogantí",
+       "representative": "Amado Murillo",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Chepigana",
+       "representative": "Nilfa Menguizama \"Nilfa\"",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Garachiné",
+       "representative": "Jacinto Gomez",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Jaqué",
+       "representative": "Maria Perea \"Tocalla\"",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Piña",
+       "representative": "Valeria Baquiaza",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Sambú",
+       "representative": "Algis \"Tío Pali\" Córdoba",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Setegantí",
+       "representative": "Sixto Figueroa",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Taimatì",
+       "representative": "Fidencio Carpio",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Tucutí",
+       "representative": "Javier Lino",
+       "circuits": [
+        "5.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Pinogana",
+     "mayor": "Nadine González",
+     "corregimientos": [
+      {
+       "name": "El Real de Santa María (Cabec)",
+       "representative": "Milka Rodríguez Parra",
+       "circuits": [
+        "5.2"
+       ]
+      },
+      {
+       "name": "Boca de Cupé",
+       "representative": "Manuel Saturio Mosquera",
+       "circuits": [
+        "5.2"
+       ]
+      },
+      {
+       "name": "Paya",
+       "representative": "Roberto Ayala A.",
+       "circuits": [
+        "5.2"
+       ]
+      },
+      {
+       "name": "Pinogana",
+       "representative": "Ito Bristan",
+       "circuits": [
+        "5.2"
+       ]
+      },
+      {
+       "name": "Púcuro",
+       "representative": "Benjamin Tovar",
+       "circuits": [
+        "5.2"
+       ]
+      },
+      {
+       "name": "Yape",
+       "representative": "Yolanda García",
+       "circuits": [
+        "5.2"
+       ]
+      },
+      {
+       "name": "Yaviza",
+       "representative": "Henry \"Fulo\" Maure",
+       "circuits": [
+        "5.2"
+       ]
+      },
+      {
+       "name": "Metetí",
+       "representative": "Maribel Canto P.",
+       "circuits": [
+        "5.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Santa Fé",
+     "mayor": "Yamileth Cruz",
+     "corregimientos": [
+      {
+       "name": "Agua Fria",
+       "representative": "Javier \"Javi\" Acevedo",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Cucunati",
+       "representative": "Cesar Pimentel",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Rìo Congo",
+       "representative": "Marvin Caraquito",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Rìo Congo Arriba",
+       "representative": "Marcelino \"Chelo\" Campos",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Rìo Iglesias",
+       "representative": "Dilia \"Yiya\" Madera",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Santa Fé",
+       "representative": "Celestino Oda Dr.Oda",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Zapallal",
+       "representative": "Bernabe Crúz",
+       "circuits": [
+        "5.1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Herrera",
+   "kind": "province",
+   "governor": "Elías Corro Cano",
+   "districts": [
+    {
+     "name": "Chitré",
+     "mayor": "Juan C. Huerta S.",
+     "corregimientos": [
+      {
+       "name": "Chitré (Cabec)",
+       "representative": "Edwin Marquinez Nieto",
+       "circuits": [
+        "6.1"
+       ]
+      },
+      {
+       "name": "La Arena",
+       "representative": "Manuel \"Pallín\" Calderon",
+       "circuits": [
+        "6.1"
+       ]
+      },
+      {
+       "name": "Monagrillo",
+       "representative": "Jesús \"Guandú\" Hernàndez",
+       "circuits": [
+        "6.1"
+       ]
+      },
+      {
+       "name": "San Juan Bautista",
+       "representative": "Carlitos Rodrìguez",
+       "circuits": [
+        "6.1"
+       ]
+      },
+      {
+       "name": "Llano Bonito",
+       "representative": "Jorge Castillo",
+       "circuits": [
+        "6.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Las Minas",
+     "mayor": "Rubencito Ríos",
+     "corregimientos": [
+      {
+       "name": "Las Minas (Cabec)",
+       "representative": "Luis Pinto",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "Chepo",
+       "representative": "Abilio Cruz Gonzàlez",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "Chumical",
+       "representative": "Domy Avila",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "El Toro",
+       "representative": "Josè Gonzàlez",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "Leones",
+       "representative": "Carlos Ramos Ojo",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "Quebrada del Rosario",
+       "representative": "Generino Barria",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "Quebrada El Ciprián",
+       "representative": "Alexis Bonilla",
+       "circuits": [
+        "6.3"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Los Pozos",
+     "mayor": "Omar Bultrón",
+     "corregimientos": [
+      {
+       "name": "Los Pozos (Cabec)",
+       "representative": "Profe Orlando",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "Capurí",
+       "representative": "Josè Marciaga",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "El Calabacito",
+       "representative": "Josè Gonzàlez",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "El Cedro",
+       "representative": "Rutilio Soliz",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "La Arena",
+       "representative": "Edilberto Frias",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "La Pitaloza",
+       "representative": "Alfredo De Leon",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "Los Cerritos",
+       "representative": "Gustavo Valdès",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "Los Cerros de Paja",
+       "representative": "Bladimir \"Mindo\" Mendoza",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "Las Llanas",
+       "representative": "Lisandro Rìos",
+       "circuits": [
+        "6.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Ocú",
+     "mayor": "Edwin Martínez",
+     "corregimientos": [
+      {
+       "name": "Ocú (Cabec)",
+       "representative": "Maestra Carmen Daritza",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "Cerro Largo",
+       "representative": "Agustìn Ramos",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "Los Llanos",
+       "representative": "Jorge Pinto",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "Llano Grande",
+       "representative": "Hector Arjona",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "Peñas Chatas",
+       "representative": "Leonardo \"Caramelo\" Pimentel",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "El Tijera",
+       "representative": "Hector Rodrìguez",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "Menchaca",
+       "representative": "Maritza Flores",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "Entradero del Castillo",
+       "representative": "Junnier Quintero",
+       "circuits": [
+        "6.3"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Parita",
+     "mayor": "Osman Bernal",
+     "corregimientos": [
+      {
+       "name": "Parita (Cabec)",
+       "representative": "Joaquin De Leòn",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "Cabuya",
+       "representative": "Rigo Fuentes",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "Los Castillos",
+       "representative": "Eira Castillero",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "Llano de la Cruz",
+       "representative": "Josè \"Chabelo\" Bernal",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "Paris",
+       "representative": "Alexander Moreno",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "Portobelillo",
+       "representative": "Luis Gabriel Arauz",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "Potuga",
+       "representative": "Carlos Lobo",
+       "circuits": [
+        "6.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Pesé",
+     "mayor": "Yecenia Alfonso",
+     "corregimientos": [
+      {
+       "name": "Pesé (Cabec)",
+       "representative": "Wilfredo Montilla",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "Las Cabras",
+       "representative": "Melquiadez Mudarra",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "El Pájaro",
+       "representative": "Julio Rodrìguez",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "El Barrero",
+       "representative": "Pedro Duarte",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "El Pedregoso",
+       "representative": "Maximo Bustavino",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "El Ciruelo",
+       "representative": "Guillermo Marciaga",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "Sabana grande",
+       "representative": "Josè \"chito\" Moreno",
+       "circuits": [
+        "6.2"
+       ]
+      },
+      {
+       "name": "Rincón Hondo",
+       "representative": "Juan Chavèz",
+       "circuits": [
+        "6.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Santa María",
+     "mayor": "Iván Eladio De León",
+     "corregimientos": [
+      {
+       "name": "Santa María (Cabec)",
+       "representative": "Carlos Gonzàlez",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "Chupampa",
+       "representative": "Levis Rodrìguez",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "El Rincón",
+       "representative": "Ovidio Pinzòn",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "El Limón",
+       "representative": "Nino Franco",
+       "circuits": [
+        "6.3"
+       ]
+      },
+      {
+       "name": "Los Canelos",
+       "representative": "Marcos Riquelme",
+       "circuits": [
+        "6.3"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Los Santos",
+   "kind": "province",
+   "governor": "Fernando González B.",
+   "districts": [
+    {
+     "name": "Guararé",
+     "mayor": "Amado Franco Bustamante",
+     "corregimientos": [
+      {
+       "name": "Guararé (Cabec)",
+       "representative": "Octavio \"Tavito\" Pérez",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "El Espinal",
+       "representative": "Nilka Morcillo",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "El Macano",
+       "representative": "Bredio Nieto",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Guararé Arriba",
+       "representative": "Salvador Espino",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "La Enea",
+       "representative": "Jiseth Córdoba Cianca",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "La Pasera",
+       "representative": "Bredio Cedeño Rodríguez",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Las Trancas",
+       "representative": "Eustacio Gonzalez Frias",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Llano Abajo",
+       "representative": "Agapito Peralta",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "El Hato",
+       "representative": "Lenis Mudarra",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Perales",
+       "representative": "Osvaldo García",
+       "circuits": [
+        "7.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Las Tablas",
+     "mayor": "Noe Herrera",
+     "corregimientos": [
+      {
+       "name": "Las Tablas (Cabec)",
+       "representative": "Domicio \"Domisín\" Ruiz",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Bajo Corral",
+       "representative": "Alvaro Delgado",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Bayano",
+       "representative": "Darinel Barrios González",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Carate",
+       "representative": "Abdiel Peña Vergara",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "El Cocal",
+       "representative": "Uranis Moreno",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "El Manantial",
+       "representative": "Ofelino \"Niño\" Nieto",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "El Muñoz",
+       "representative": "Ericka González",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "El Pedregoso",
+       "representative": "Segundo Jaén",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Las Lajas",
+       "representative": "Álvaro Medina",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "La Miel",
+       "representative": "David Castillo",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "La Palma",
+       "representative": "Víctor Mudarra",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "La Tiza",
+       "representative": "El Maestro Miguel",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Las Palmitas",
+       "representative": "César Cedeño",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Las Tablas Abajo",
+       "representative": "Rodolfo Solís",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Nuario",
+       "representative": "Raúl Barrios",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Palmira",
+       "representative": "Pablo Juárez D.",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Peña Blanca",
+       "representative": "Carlos Batista",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Río Hondo",
+       "representative": "Celestino Alberto Vargas",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "San José",
+       "representative": "Olmedo Vergara",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "San Miguel",
+       "representative": "Alfredo Cedeño",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Santo Domingo",
+       "representative": "Dimas \"Dimita\" Rivera Córdoba",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "El Sesteadero",
+       "representative": "Leonardo \"Gordito\" Jaén Y.",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Valle Rico",
+       "representative": "Jorge \"Mello\" Acevedo",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Vallerriquito",
+       "representative": "Óscar A. Batista Z.",
+       "circuits": [
+        "7.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Los Santos",
+     "mayor": "Raúl Montenegro",
+     "corregimientos": [
+      {
+       "name": "La Villa de Los Santos (Cabec)",
+       "representative": "Gustavo \"Tavo\" Vega",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "El Guásimo",
+       "representative": "Yenia R. Rodríguez",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "La Colorada",
+       "representative": "\"Min\" Cárdenas",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "La Espigadilla",
+       "representative": "René García",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Las Cruces",
+       "representative": "Ignacio \"Nacho\" Moreno",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Las Guabas",
+       "representative": "Alexander Batista",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Los Angeles",
+       "representative": "Pedro Castillo",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Los Olivos",
+       "representative": "Arcelio Calderón",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Llano Largo",
+       "representative": "Samuel \"Samy\" Mora P.",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Sabanagrande",
+       "representative": "Edwin \"Papocho\" Frías",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Santa Ana",
+       "representative": "Edilberto Peralta",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Tres Quebradas",
+       "representative": "Franklin Moreno",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Villa Lourdes",
+       "representative": "Víctor Raúl Rivera Melgar",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Agua Buena",
+       "representative": "Alvin \"Lucho\" Barrios",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "El Ejido",
+       "representative": "Santiago \"Chago\" Batista",
+       "circuits": [
+        "7.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Macaracas",
+     "mayor": "Eliecer Cortés",
+     "corregimientos": [
+      {
+       "name": "Macaracas (Cabec)",
+       "representative": "Carlos \"El Lijo\" González",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Bahia Honda",
+       "representative": "Alexis Peralta \"Fritura\"",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Bajos de Güera",
+       "representative": "Alexis \"Alex\" Vargas",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Corozal",
+       "representative": "Manuel Gutiérrez",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Chupá",
+       "representative": "Javier Pérez",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "El Cedro",
+       "representative": "José Pedro Melgar Arcia",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Espino Amarillo",
+       "representative": "Kenia I. Vásquez S.",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "La Mesa",
+       "representative": "Ramón \"Monchy\" Rodríguez",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Las Palmas",
+       "representative": "Alberto Vega",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Llano de Piedra",
+       "representative": "Gilberto El Mantena Rodríguez",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Mogollón",
+       "representative": "\"Carmelito\" Peralta",
+       "circuits": [
+        "7.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Pedasí",
+     "mayor": "Miguel Batista",
+     "corregimientos": [
+      {
+       "name": "Pedasí (Cabec)",
+       "representative": "Ricaurte \"Cati\" Barahona",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Los Asientos",
+       "representative": "Asmel \"Neno\" Córdoba",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Mariabe",
+       "representative": "Arcelio \"Chelo\" Ramírez",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Purio",
+       "representative": "Diógenes \"Tuco\" Jiménez O.",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Oria Arriba",
+       "representative": "José Arturo \"Fulo\" González",
+       "circuits": [
+        "7.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Pocrí",
+     "mayor": "Manuel Soriano",
+     "corregimientos": [
+      {
+       "name": "Pocrí (Cabec)",
+       "representative": "Abdiel Cedeño",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "El Cañafístulo",
+       "representative": "Daris Acevedo",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Lajaminas",
+       "representative": "Evaristo Medina \"Baro\"",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Paraíso",
+       "representative": "Ricardo \"Ricki\" Ríos",
+       "circuits": [
+        "7.1"
+       ]
+      },
+      {
+       "name": "Paritilla",
+       "representative": "Darys Soriano",
+       "circuits": [
+        "7.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Tonosí",
+     "mayor": "Anibal Domínguez",
+     "corregimientos": [
+      {
+       "name": "Tonosí (Cabec)",
+       "representative": "Abelio \"Bello\" Rodríguez",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Altos de Güera",
+       "representative": "Brevedín Rodríguez",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Cañas",
+       "representative": "Augusto Castillo",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "El Bebedero",
+       "representative": "Roberto Navarro",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "El Cacao",
+       "representative": "Ubaldino Gutiérrez \"Ubita\"",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "El Cortezo",
+       "representative": "William De Gracia \"Teiro\"",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Flores",
+       "representative": "Andino Frías",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Guánico",
+       "representative": "Roberto Batista",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "La Tronosa",
+       "representative": "Alexander \"Chandi\" Martínez",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Cambutal",
+       "representative": "Eroteides Vargas Rivera",
+       "circuits": [
+        "7.2"
+       ]
+      },
+      {
+       "name": "Isla Cañas",
+       "representative": "Demetrio Ríos \"Mechín\"",
+       "circuits": [
+        "7.2"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Panamá",
+   "kind": "province",
+   "governor": "Omaira \"Mayín\" Correa Delgado",
+   "districts": [
+    {
+     "name": "Balboa",
+     "mayor": "José Lasprilla",
+     "corregimientos": [
+      {
+       "name": "San Miguel (Cabec)",
+       "representative": "Hugo Arosemena",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "La Ensenada",
+       "representative": "Cerafín Dutary",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "La Esmeralda",
+       "representative": "Deivis Santimateo",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "La Guinea",
+       "representative": "Abel Santimateo",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "Pedro González",
+       "representative": "Dilma Pérez",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "Saboga",
+       "representative": "Ismael Argüelles",
+       "circuits": [
+        "8.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Chepo",
+     "mayor": "Juan \"Fito\" Jaramillo",
+     "corregimientos": [
+      {
+       "name": "Chepo (Cabec)",
+       "representative": "Mary Maldonado",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "Cañita",
+       "representative": "Omar Vergara",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "Chepillo",
+       "representative": "\"Minín\" Jiménez",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "El Llano",
+       "representative": "Gladimir Banda",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "Las Margaritas",
+       "representative": "Rogelio Aguilar",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "Santa Cruz de Chinina",
+       "representative": "Jakeline Cortés",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "Tortí",
+       "representative": "Agustín Rodríguez",
+       "circuits": [
+        "8.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Chimán",
+     "mayor": "Olsvaldo González",
+     "corregimientos": [
+      {
+       "name": "Chimán (Cabec)",
+       "representative": "Pascual Mejía",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "Brujas",
+       "representative": "Antonio González",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "Gonzalo Vásquez",
+       "representative": "Anel Martínez",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "Unión Santeña",
+       "representative": "Euclides Pimentel",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "Pásiga",
+       "representative": "Horeste Vega",
+       "circuits": [
+        "8.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Panamá",
+     "mayor": "Mayer Mizrachi",
+     "corregimientos": [
+      {
+       "name": "San Felipe",
+       "representative": "Mario Kennedy",
+       "circuits": [
+        "8.3"
+       ]
+      },
+      {
+       "name": "El Chorrillo",
+       "representative": "Sergio Gálvez",
+       "circuits": [
+        "8.3"
+       ]
+      },
+      {
+       "name": "Santa Ana",
+       "representative": "Kira Ponce",
+       "circuits": [
+        "8.3"
+       ]
+      },
+      {
+       "name": "Calidonia",
+       "representative": "Yatzumaly Worrell",
+       "circuits": [
+        "8.3"
+       ]
+      },
+      {
+       "name": "Curundú",
+       "representative": "Senen Mosquera",
+       "circuits": [
+        "8.3"
+       ]
+      },
+      {
+       "name": "Betania",
+       "representative": "Humberto Echeverria",
+       "circuits": [
+        "8.3"
+       ]
+      },
+      {
+       "name": "Bella Vista",
+       "representative": "César Kiamco",
+       "circuits": [
+        "8.3"
+       ]
+      },
+      {
+       "name": "Pueblo Nuevo",
+       "representative": "Luis Alexander Pérez",
+       "circuits": [
+        "8.3"
+       ]
+      },
+      {
+       "name": "San Francisco",
+       "representative": "Serena Vamvas",
+       "circuits": [
+        "8.4"
+       ]
+      },
+      {
+       "name": "Parque Lefevre",
+       "representative": "\"Rody\" Rodríguez",
+       "circuits": [
+        "8.4"
+       ]
+      },
+      {
+       "name": "Río Abajo",
+       "representative": "Maritza Villarreal",
+       "circuits": [
+        "8.4"
+       ]
+      },
+      {
+       "name": "Juan Díaz",
+       "representative": "David Bernal",
+       "circuits": [
+        "8.4"
+       ]
+      },
+      {
+       "name": "Pedregal",
+       "representative": "Luis \"Papa Cat\" Constante",
+       "circuits": [
+        "8.6"
+       ]
+      },
+      {
+       "name": "Ancón",
+       "representative": "Yamireth Batista",
+       "circuits": [
+        "8.3"
+       ]
+      },
+      {
+       "name": "Chilibre",
+       "representative": "Josimar Camaño",
+       "circuits": [
+        "8.5"
+       ]
+      },
+      {
+       "name": "Las Cumbres",
+       "representative": "Zaidy Quintero",
+       "circuits": [
+        "8.5"
+       ]
+      },
+      {
+       "name": "Pacora",
+       "representative": "Hugo Henríquez Velásquez",
+       "circuits": [
+        "8.6"
+       ]
+      },
+      {
+       "name": "San Martín",
+       "representative": "Elías Vigil",
+       "circuits": [
+        "8.6"
+       ]
+      },
+      {
+       "name": "Tocumen",
+       "representative": "Arielis Joana Barría",
+       "circuits": [
+        "8.6"
+       ]
+      },
+      {
+       "name": "Las Mañanitas",
+       "representative": "Carlos Domínguez Pérez",
+       "circuits": [
+        "8.6"
+       ]
+      },
+      {
+       "name": "24 de Diciembre",
+       "representative": "Dorindo Vega Moreno",
+       "circuits": [
+        "8.6"
+       ]
+      },
+      {
+       "name": "Alcalde Díaz",
+       "representative": "Ricardo Precilla Carrion",
+       "circuits": [
+        "8.5"
+       ]
+      },
+      {
+       "name": "Ernesto Córdoba Campos",
+       "representative": "Ismael Enrique Atencio",
+       "circuits": [
+        "8.5"
+       ]
+      },
+      {
+       "name": "Las Garzas",
+       "representative": "Alaín Cedeño \"El Fren\"",
+       "circuits": [
+        "8.6"
+       ]
+      },
+      {
+       "name": "Don Bosco",
+       "representative": "Pier Janson",
+       "circuits": [
+        "8.4"
+       ]
+      },
+      {
+       "name": "Caimitillo",
+       "representative": "Rodolfo Precilla",
+       "circuits": [
+        "8.5"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "San Miguelito",
+     "mayor": "Irma E. Hernández",
+     "corregimientos": [
+      {
+       "name": "Amelia Denis de Icaza",
+       "representative": "Amed Rojas Lamela",
+       "circuits": [
+        "8.2"
+       ]
+      },
+      {
+       "name": "Belisario Porras",
+       "representative": "Javier Valverde Castro",
+       "circuits": [
+        "8.2"
+       ]
+      },
+      {
+       "name": "José Domingo Espinar",
+       "representative": "Guillermo ¨Guille¨ García",
+       "circuits": [
+        "8.2"
+       ]
+      },
+      {
+       "name": "Mateo Iturralde",
+       "representative": "Juan \"Lolo\" Barsallo",
+       "circuits": [
+        "8.2"
+       ]
+      },
+      {
+       "name": "Victoriano Lorenzo",
+       "representative": "Sheyla Grajales",
+       "circuits": [
+        "8.2"
+       ]
+      },
+      {
+       "name": "Arnulfo Arias",
+       "representative": "Dario Gonzalez",
+       "circuits": [
+        "8.2"
+       ]
+      },
+      {
+       "name": "Belisario Frías",
+       "representative": "Omar Ortega",
+       "circuits": [
+        "8.2"
+       ]
+      },
+      {
+       "name": "Omar Torrijos",
+       "representative": "Oscar Guitierrez",
+       "circuits": [
+        "8.2"
+       ]
+      },
+      {
+       "name": "Rufina Alfaro",
+       "representative": "Ivan Cheribin",
+       "circuits": [
+        "8.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Taboga",
+     "mayor": "Ramón Ramos",
+     "corregimientos": [
+      {
+       "name": "Taboga (Cabec)",
+       "representative": "Marcos Delgado",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "Otoque Occidente",
+       "representative": "Yariela Ortega",
+       "circuits": [
+        "8.1"
+       ]
+      },
+      {
+       "name": "Otoque Oriente",
+       "representative": "Yajaira Labrador \"Yara\"",
+       "circuits": [
+        "8.1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Veraguas",
+   "kind": "province",
+   "governor": "Hildemarta Riera Díaz",
+   "districts": [
+    {
+     "name": "Atalaya",
+     "mayor": "Tomás Robles",
+     "corregimientos": [
+      {
+       "name": "Atalaya (Cab)",
+       "representative": "Leo Hill",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "El Barrito",
+       "representative": "Robin Santos",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "La Montañuela",
+       "representative": "Rigoberto Maure",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "San Antonio",
+       "representative": "Donald Caballero",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "La Carrillo",
+       "representative": "Bladimir Rodríguez",
+       "circuits": [
+        "9.4"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Calobre",
+     "mayor": "Min Saldaña",
+     "corregimientos": [
+      {
+       "name": "Calobre (Cabec)",
+       "representative": "Julio Guevara Saldaña",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "Barnizal",
+       "representative": "Florencio Martinez",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "Chitrá",
+       "representative": "Ivan Urriola",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "El Coclá",
+       "representative": "Ramiro González",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "El Potrero",
+       "representative": "Marcos Rodríguez",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "La Laguna",
+       "representative": "Ediseida Cruz",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "La Raya de Calobre",
+       "representative": "Didimo Rodriguez",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "La Tetilla",
+       "representative": "Carlos \"El mello\" Soto",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "La Yeguada",
+       "representative": "Catalino \"Bolita\" Castillo",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "Las Guías",
+       "representative": "Felipe Quejada",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "Monjarás",
+       "representative": "Hernan \"Chombo\" Bozo",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "San José",
+       "representative": "Felix Toribio",
+       "circuits": [
+        "9.3"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Cañazas",
+     "mayor": "Francisco Brea",
+     "corregimientos": [
+      {
+       "name": "Cañazas (Cabec)",
+       "representative": "Ing. Pastor \"Toto\" Mendez",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "Cerro de Plata",
+       "representative": "Ubaldo Almanza",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "Los Valles",
+       "representative": "Didier Batista",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "San Marcelo",
+       "representative": "Antonio \"Toñoto Fabrega",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "El Picador",
+       "representative": "Tomas Batista P.",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "San José",
+       "representative": "Concepción Camaño",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "El Aromillo",
+       "representative": "Adan De Gracia",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "Las Cruces",
+       "representative": "Jose Issac González",
+       "circuits": [
+        "9.3"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "La Mesa",
+     "mayor": "José \"Chema\" Tristan",
+     "corregimientos": [
+      {
+       "name": "La Mesa (Cabec)",
+       "representative": "Joaquin Botacio",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Bisvalles",
+       "representative": "Jorge Alvares",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Boró",
+       "representative": "Eliecer Abrego",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Llano Grande",
+       "representative": "Anel Terreros",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "San Bartolo",
+       "representative": "Jaime Castillo",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Los Milagros",
+       "representative": "Aladino Rodriguez",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "El Higo",
+       "representative": "Emiliano Santos",
+       "circuits": [
+        "9.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Las Palmas",
+     "mayor": "Ezequiel Rodríguez",
+     "corregimientos": [
+      {
+       "name": "Las Palmas (Cabec)",
+       "representative": "Simon Santos",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Cerro de Casa",
+       "representative": "Raúl Rodríguez",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Corozal",
+       "representative": "Evarito Camaño",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "El María",
+       "representative": "Mario Guerra",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "El Prado",
+       "representative": "José Dopeso",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "El Rincón",
+       "representative": "Eliecer Mendez",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Lolá",
+       "representative": "Romel Pimentel",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Pixvae",
+       "representative": "Concepcion Santos",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Puerto Vidal",
+       "representative": "Juan Sánchez",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Zapotillo",
+       "representative": "José Diaz",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "San Martín de Porres",
+       "representative": "Abner Pineda",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Vigui",
+       "representative": "Damian Pinzón M.",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Manuel E. Amador Terrero",
+       "representative": "Edwin \"Quillo\" Armuelles",
+       "circuits": [
+        "9.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Montijo",
+     "mayor": "Alberto Melamed González",
+     "corregimientos": [
+      {
+       "name": "Montijo (Cabec)",
+       "representative": "Julio Vivies",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "Gobernadora",
+       "representative": "Jose A Castillo",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "La Garceana",
+       "representative": "Higinio Arias",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "Leones",
+       "representative": "Rosario Campos",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "Pilón",
+       "representative": "Samuel Montenegro",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "Unión del Norte",
+       "representative": "Joselin Gonzalez A.",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "Costa Hermosa",
+       "representative": "Jose U. Hernandez",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "Cebaco",
+       "representative": "Nicolás Ríos",
+       "circuits": [
+        "9.4"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Río de Jesús",
+     "mayor": "Humberto Sánchez",
+     "corregimientos": [
+      {
+       "name": "Río de Jesús (Cabec)",
+       "representative": "Armando Cruz",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "Las Huacas",
+       "representative": "Alexis González",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "Los Castillos",
+       "representative": "Abdiel Cedeño",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "Utirá",
+       "representative": "Manuela Nelly Quintero",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "Catorce de Noviembre",
+       "representative": "Carlos Martínez",
+       "circuits": [
+        "9.4"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "San Francisco",
+     "mayor": "Albercio \"Pito\" Ellis",
+     "corregimientos": [
+      {
+       "name": "San Francisco (Cabec)",
+       "representative": "Ramón Nuñez",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "Corral Falso",
+       "representative": "Eliecer Castillo",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "Los Hatillos",
+       "representative": "Pedro Valencia",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "Remance",
+       "representative": "Abel Bradica",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "San Juan",
+       "representative": "Victor Peñalba",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "San José",
+       "representative": "Silvestre Concepcion",
+       "circuits": [
+        "9.3"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Santa Fé",
+     "mayor": "Hortencio Palma",
+     "corregimientos": [
+      {
+       "name": "Santa Fé (Cabec)",
+       "representative": "Jose \" Cheito\" Castrellon",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "Calovébora",
+       "representative": "Santiago Abrego",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "El Alto",
+       "representative": "Yiseika Rios",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "El Cuay",
+       "representative": "José Urriola",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "El Pantano",
+       "representative": "Miguelito Vernaza",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "Gatuncito",
+       "representative": "Vitelio Rodríguez",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "Río Luis",
+       "representative": "Arcenio Miranda",
+       "circuits": [
+        "9.3"
+       ]
+      },
+      {
+       "name": "Rubén Cantú",
+       "representative": "Rubiela Soto",
+       "circuits": [
+        "9.3"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Santiago",
+     "mayor": "Eric Javier Jaén",
+     "corregimientos": [
+      {
+       "name": "Santiago (Cabec)",
+       "representative": "Carlos \"Caly\" Ruíz",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "La Colorada",
+       "representative": "Ariel \"Gringo Mojica",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "La Peña",
+       "representative": "Blas Barría",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "La Raya de Santa María",
+       "representative": "Alexis N. Ramos",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "Ponuga",
+       "representative": "Alex Cambell",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "San Pedro del Espino",
+       "representative": "Arcelio Nuñez",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "Canto del Llano",
+       "representative": "Raúl Abrego A.",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "Los Algarrobos",
+       "representative": "Sergio David Robles",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "Carlos Santana",
+       "representative": "Leonel \"Chombo\" González",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "Edwin Fábrega",
+       "representative": "Eric Ramos",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "San Martín de Porres",
+       "representative": "Miguel De León",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "Urracá",
+       "representative": "Mario Batista",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "Rodrigo Luque",
+       "representative": "Jacinto Serrano",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "Santiago Este",
+       "representative": "Mitzys Olave",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "Nuevo Santiago",
+       "representative": "José Vega",
+       "circuits": [
+        "9.1"
+       ]
+      },
+      {
+       "name": "Santiago Sur",
+       "representative": "Herminio Martínez",
+       "circuits": [
+        "9.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Soná",
+     "mayor": "Salustiano Mójica",
+     "corregimientos": [
+      {
+       "name": "Soná (Cabec)",
+       "representative": "Cesar Robles",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Bahía Honda",
+       "representative": "Maximo Camarena",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Calidonia",
+       "representative": "Ricardo Bonilla",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Cativé",
+       "representative": "Rafael \"Fito\" Sánchez",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "El Marañon",
+       "representative": "Alberto Santamaria",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Guarumal",
+       "representative": "Roger Perez",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "La Soledad",
+       "representative": "Maicol Mojica",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Quebrada de Oro",
+       "representative": "Augelio Vasquez",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Río Grande",
+       "representative": "Mariano Ortiz",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Rodeo Viejo",
+       "representative": "Arturo Rodríguez",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "Hicaco",
+       "representative": "Benito Serrano",
+       "circuits": [
+        "9.2"
+       ]
+      },
+      {
+       "name": "La Trinchera",
+       "representative": "Anibal Alba",
+       "circuits": [
+        "9.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Mariato",
+     "mayor": "Angel Batista Barría",
+     "corregimientos": [
+      {
+       "name": "Llano de Catival",
+       "representative": "Jose Ureña",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "Arena",
+       "representative": "Eidis De León",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "Quebro",
+       "representative": "Yariel De Gracia",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "Tebario",
+       "representative": "Angel \"Nano\" Pimentel",
+       "circuits": [
+        "9.4"
+       ]
+      },
+      {
+       "name": "El Cacao",
+       "representative": "Alixandro Mitre",
+       "circuits": [
+        "9.4"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Comarca Kuna Yala",
+   "kind": "comarca",
+   "governor": "Elizandro Hernández Morales",
+   "districts": [
+    {
+     "name": null,
+     "mayor": null,
+     "corregimientos": [
+      {
+       "name": "Ailigandí",
+       "representative": "Frumencio Smith",
+       "circuits": [
+        "10.1",
+        "10.2"
+       ],
+       "note": {
+        "es": "Ailigandí está dividido entre dos circuitos: Airdirgandí, Irgandí, Playón Chico, Playón Grande y San Ignacio de Tupile votan en el 10.1; el resto, en el 10.2.",
+        "en": "Ailigandí is split between two circuits: Airdirgandí, Irgandí, Playón Chico, Playón Grande and San Ignacio de Tupile vote in 10.1; the rest in 10.2."
+       }
+      },
+      {
+       "name": "Narganá",
+       "representative": "Atilio Patiño",
+       "circuits": [
+        "10.1"
+       ]
+      },
+      {
+       "name": "Puerto Obaldía",
+       "representative": "Jose Barrios",
+       "circuits": [
+        "10.2"
+       ]
+      },
+      {
+       "name": "Tubualá",
+       "representative": "Jimmy Díaz",
+       "circuits": [
+        "10.2"
+       ]
+      }
+     ]
+    }
+   ],
+   "note": {
+    "es": "No tiene distritos ni alcalde.",
+    "en": "It has no districts and no mayor."
+   }
+  },
+  {
+   "name": "Comarca Emberá Wounaán",
+   "kind": "comarca",
+   "governor": "Raquela Carpio Degaiza",
+   "districts": [
+    {
+     "name": "Cémaco",
+     "mayor": "Francisco Agapi Chami",
+     "corregimientos": [
+      {
+       "name": "Cirilo Guaynora (Cabec)",
+       "representative": "Níldo Chanapí",
+       "circuits": [
+        "5.2"
+       ]
+      },
+      {
+       "name": "Lajas Blancas",
+       "representative": "Ubaldino Lino Upigama",
+       "circuits": [
+        "5.2"
+       ]
+      },
+      {
+       "name": "Manuel Ortega",
+       "representative": "Wilfredo Mezua Degaiza Tumbito",
+       "circuits": [
+        "5.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Sambú",
+     "mayor": "Daniel Droma",
+     "corregimientos": [
+      {
+       "name": "Jingurudó",
+       "representative": "Alber Lana",
+       "circuits": [
+        "5.1"
+       ]
+      },
+      {
+       "name": "Río Sabalo (Cab)",
+       "representative": "Beiser Flaco \"Naura\"",
+       "circuits": [
+        "5.1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Comarca Ngäbe-Buglé",
+   "kind": "comarca",
+   "governor": "Ramón Mendoza",
+   "districts": [
+    {
+     "name": "Kankintú",
+     "mayor": "Benito Serrano",
+     "corregimientos": [
+      {
+       "name": "Bisira (Cabec)",
+       "representative": "Efrain Curabo Stil",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Kankintú",
+       "representative": "Ramiro Santos",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Guoroní",
+       "representative": "Laura Moreno",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Mununí",
+       "representative": "Ides Alberto Miranda Miranda",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Piedra Roja",
+       "representative": "Hismagel Abrego Palacios",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Tolote",
+       "representative": "Cornelio Ábrego Morales",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Calante",
+       "representative": "Enrique Machado",
+       "circuits": [
+        "12.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Kusapín",
+     "mayor": "Samuel Archibold",
+     "corregimientos": [
+      {
+       "name": "Kusapín (Cabec)",
+       "representative": "Bernardino Smith",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Bahía Azul",
+       "representative": "Feliciano Baker",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Río Chiriquí",
+       "representative": "Ceferino Abrego Molina",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Tobobe",
+       "representative": "Alcides Williams",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Cañaveral",
+       "representative": "Anastacio \"Tacho\" Tugri",
+       "circuits": [
+        "12.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Besiko",
+     "mayor": "Joaquín Aguirre Montezuma",
+     "corregimientos": [
+      {
+       "name": "Soloy (Cab)",
+       "representative": "Amado Miranda Vejerano",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Boca de Balsa",
+       "representative": "Daniel Cueva",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Cerro Banco",
+       "representative": "Benito Flores O.",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Cerro de Patena",
+       "representative": "Teófilo Montezuma",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Camarón Arriba",
+       "representative": "Abraham Palacio",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Emplanada de Chorcha",
+       "representative": "Eduardo Montezuma",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Namnoni",
+       "representative": "Romi Santos Palacio",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Niba",
+       "representative": "Norberto Moreno B.",
+       "circuits": [
+        "12.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Mirono",
+     "mayor": "Victor De Gracia",
+     "corregimientos": [
+      {
+       "name": "Hato Pilón (Cab)",
+       "representative": "Adolfo Vejerano",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Cascabel",
+       "representative": "Ovidio Araúz",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Hato Corotú",
+       "representative": "Pastor Flores",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Hato Culantro",
+       "representative": "Ruben Amador",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Hato Jobo",
+       "representative": "Israel Montezuma",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Hato Juli",
+       "representative": "Joselyn \"Tanchi\"",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Quebrada de Loro",
+       "representative": "Abraham Vejerano",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Salto Dupí",
+       "representative": "Eloy Rodriguez",
+       "circuits": [
+        "12.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Müna",
+     "mayor": "Fermín Jiménez",
+     "corregimientos": [
+      {
+       "name": "Chichica (Cab)",
+       "representative": "Celestino Zurdo",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Alto Caballero",
+       "representative": "Virgilio Miranda",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Bagama",
+       "representative": "Alvin Perez",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Cerro Caña",
+       "representative": "Eta Ibiarbo",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Cerro Puerco",
+       "representative": "Ovidio Jimenez",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Krua",
+       "representative": "Alberto Barrano",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Maraca",
+       "representative": "Alcide Salina Salinas",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Nibra",
+       "representative": "Uribe Jimenez",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Peña Blanca",
+       "representative": "Eufrasio Miranda",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Rokari",
+       "representative": "Rita Carles M.",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Sitio Prado",
+       "representative": "Amacia Carrera",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Umani",
+       "representative": "Gilberto Talin",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Dikeri",
+       "representative": "Rogelio Cose",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Kikari",
+       "representative": "Debora Jimenez",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Diko",
+       "representative": "Luis Santos",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Mreeni",
+       "representative": "Walter Carpintero",
+       "circuits": [
+        "12.3"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nole Duima",
+     "mayor": "Hipólito Jímenez",
+     "corregimientos": [
+      {
+       "name": "Cerro Iglesias (Cab)",
+       "representative": "Roberto Guerrero Guerra",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Lajero",
+       "representative": "José Ángel Sire Mariano",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Hato Chamí",
+       "representative": "Eliécer Andrade Guerra",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Susama",
+       "representative": "Nicacio Amador",
+       "circuits": [
+        "12.2"
+       ]
+      },
+      {
+       "name": "Jadeberí",
+       "representative": "Olivia Amador",
+       "circuits": [
+        "12.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Ñürün",
+     "mayor": "Pedro Camaño",
+     "corregimientos": [
+      {
+       "name": "Buenos Aires (Cab)",
+       "representative": "Ruben Valdez",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Agua de Salud",
+       "representative": "Martín Juares M.",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Alto de Jesús",
+       "representative": "Basilio Barreneo",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Cerro Pelado",
+       "representative": "José Rodríguez",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "El Bale",
+       "representative": "Marco A Otero",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "El Paredón",
+       "representative": "Pastor Bardones",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "El Piro",
+       "representative": "Calvino Arena",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Guayabito",
+       "representative": "Nivia Carpintero",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "Guibale",
+       "representative": "Merce Garcia",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "El Peñon",
+       "representative": "Fermin Perez M.",
+       "circuits": [
+        "12.3"
+       ]
+      },
+      {
+       "name": "El Piro No. 2",
+       "representative": "Vicente Flores",
+       "circuits": [
+        "12.3"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Jirondai",
+     "mayor": "Emilio Smith",
+     "corregimientos": [
+      {
+       "name": "Samboa",
+       "representative": "Maximo Palacio",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Buri",
+       "representative": "Alcibiades Caballero \"Paco\"",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Gwaribiara",
+       "representative": "Rosendo Jimenez",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Tu Gwai",
+       "representative": "Ceferino Moralez Beker",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Man Creek",
+       "representative": "Rosendo Ellington",
+       "circuits": [
+        "12.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Santa Catalina o Calovébora",
+     "mayor": "Bernabela Virola",
+     "corregimientos": [
+      {
+       "name": "Santa Catalina o Calovébora",
+       "representative": "Ramiro Virola",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Valle Bonito (Dogata)",
+       "representative": "Seferino Santos",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Loma Yuca",
+       "representative": "Ceferino Miranda",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "San Pedrito (Jikui)",
+       "representative": "Ramiro Abrego",
+       "circuits": [
+        "12.1"
+       ]
+      },
+      {
+       "name": "Alto Bilingüe (Gdogueshia)",
+       "representative": "German Virola Santo",
+       "circuits": [
+        "12.1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Panamá Oeste",
+   "kind": "province",
+   "governor": "Marylín Vallarino B. de Sellhorn",
+   "districts": [
+    {
+     "name": "Arraiján",
+     "mayor": "Stefany Peñalba",
+     "corregimientos": [
+      {
+       "name": "Arraiján (Cabec)",
+       "representative": "Noris Pauleth Quintero",
+       "circuits": [
+        "13.1"
+       ]
+      },
+      {
+       "name": "Juan D. Arosemena",
+       "representative": "Raquel Murillo",
+       "circuits": [
+        "13.1"
+       ]
+      },
+      {
+       "name": "Nuevo Emperador",
+       "representative": "Jorge Salgado",
+       "circuits": [
+        "13.1"
+       ]
+      },
+      {
+       "name": "Santa Clara",
+       "representative": "José Ibarra",
+       "circuits": [
+        "13.1"
+       ]
+      },
+      {
+       "name": "Veracruz",
+       "representative": "Micsila Rodriguéz",
+       "circuits": [
+        "13.1"
+       ]
+      },
+      {
+       "name": "Vista Alegre",
+       "representative": "Luz D.Oliver",
+       "circuits": [
+        "13.1"
+       ]
+      },
+      {
+       "name": "Burunga",
+       "representative": "Lohannis Gaitán",
+       "circuits": [
+        "13.1"
+       ]
+      },
+      {
+       "name": "Cerro Silvestre",
+       "representative": "Yohana Saldaña",
+       "circuits": [
+        "13.1"
+       ]
+      },
+      {
+       "name": "Vacamonte",
+       "representative": "José Pérez",
+       "circuits": [
+        "13.1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Capira",
+     "mayor": "Ket Yau",
+     "corregimientos": [
+      {
+       "name": "Capira (Cabec)",
+       "representative": "Héctor \"Hectorcito\" Chang",
+       "circuits": [
+        "13.2"
+       ]
+      },
+      {
+       "name": "Caimito",
+       "representative": "Pedro Moreno Campo",
+       "circuits": [
+        "13.2"
+       ]
+      },
+      {
+       "name": "Campana",
+       "representative": "Gabriel Tuñón",
+       "circuits": [
+        "13.2"
+       ]
+      },
+      {
+       "name": "Cermeño",
+       "representative": "Dixy Nereyda González G.",
+       "circuits": [
+        "13.2"
+       ]
+      },
+      {
+       "name": "Cirí de Los Sotos",
+       "representative": "Isidro \"Isidrín\" Pascual",
+       "circuits": [
+        "13.2"
+       ]
+      },
+      {
+       "name": "Cirí Grande",
+       "representative": "Valentín Velásquez Sánchez",
+       "circuits": [
+        "13.2"
+       ]
+      },
+      {
+       "name": "El Cacao",
+       "representative": "Elvidio \"Villo\" Mariscal Vega",
+       "circuits": [
+        "13.2"
+       ]
+      },
+      {
+       "name": "La Trinidad",
+       "representative": "Edwin Joel Escobalito Mariscal",
+       "circuits": [
+        "13.2"
+       ]
+      },
+      {
+       "name": "Las Ollas Arriba",
+       "representative": "Ariel \"Zuko\" Ortega",
+       "circuits": [
+        "13.2"
+       ]
+      },
+      {
+       "name": "Lídice",
+       "representative": "Roger \"Pucho\" Lorenzo",
+       "circuits": [
+        "13.2"
+       ]
+      },
+      {
+       "name": "Villa Carmen",
+       "representative": "Juan Carlos \"Chivo\" Herrera",
+       "circuits": [
+        "13.2"
+       ]
+      },
+      {
+       "name": "Villa Rosario",
+       "representative": "Daniel Gutiérrez \"Ñelo\"",
+       "circuits": [
+        "13.2"
+       ]
+      },
+      {
+       "name": "Santa Rosa",
+       "representative": "Juquincito \"Pindy\" Rodríguez",
+       "circuits": [
+        "13.2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Chame",
+     "mayor": "Francisco León",
+     "corregimientos": [
+      {
+       "name": "Chame (Cabec)",
+       "representative": "Éric Coparropa Guzmán",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "Bejuco",
+       "representative": "Francisco León",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "Buenos Aires",
+       "representative": "Luis Morales",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "Cabuya",
+       "representative": "Roberto Morán",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "Chicá",
+       "representative": "\"Lili\" Nélida Núñez",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "El Líbano",
+       "representative": "Abraham \"Perico\" Torres",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "Las Lajas",
+       "representative": "Pablo Robles",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "Nueva Gorgona",
+       "representative": "Carlos Julio Reyna Guzmán",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "Punta Chame",
+       "representative": "Zury Guzmán",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "Sajalices",
+       "representative": "Reina \"China\" Hidalgo",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "Sorá",
+       "representative": "Luis \"Lucho\" Molina",
+       "circuits": [
+        "13.3"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "La Chorrera",
+     "mayor": "Eloy Chong",
+     "corregimientos": [
+      {
+       "name": "Barrio Balboa",
+       "representative": "Lachito Barber",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "Barrio Colón",
+       "representative": "Hector Sambrano",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "Amador",
+       "representative": "Hector Castro",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "Arosemena",
+       "representative": "Mario Jaén",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "El Arado",
+       "representative": "Eliécer Zambrano",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "El Coco",
+       "representative": "Pedro González",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "Feuillet",
+       "representative": "Jorge Ávila Escala",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "Guadalupe",
+       "representative": "Yisseyka Rodriguez",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "Herrera",
+       "representative": "Carlos Mendoza",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "Hurtado",
+       "representative": "Yasmina Benavides",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "Iturralde",
+       "representative": "Katherine Morales",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "La Represa",
+       "representative": "Francisco Barrio",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "Los Díaz",
+       "representative": "Oderay Sosa",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "Mendoza",
+       "representative": "Ismael Martinez",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "Obaldía",
+       "representative": "Joel Ureña",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "Playa Leona",
+       "representative": "Edwin Pinto",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "Puerto Caimito",
+       "representative": "Ulise Gonzalez",
+       "circuits": [
+        "13.4"
+       ]
+      },
+      {
+       "name": "Santa Rita",
+       "representative": "Edgar Delgado",
+       "circuits": [
+        "13.4"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "San Carlos",
+     "mayor": "Antonio Pope",
+     "corregimientos": [
+      {
+       "name": "San Carlos (Cabec)",
+       "representative": "María Luisa Bernal \"La Tía\"",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "El Espino",
+       "representative": "Antonio Pope",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "El Higo",
+       "representative": "Luis \"Pucho\" De La Cruz",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "Guayabito",
+       "representative": "Isaías Amores",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "La Ermita",
+       "representative": "Álvaro Sánchez",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "La Laguna",
+       "representative": "Abed \"Titillo\" Martínez",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "Las Uvas",
+       "representative": "Aristides Vásquez",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "Los Llanitos",
+       "representative": "Balbino Hidalgo",
+       "circuits": [
+        "13.3"
+       ]
+      },
+      {
+       "name": "San José",
+       "representative": "Camilo Calderón",
+       "circuits": [
+        "13.3"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Comarca Kuna de Madugandí",
+   "kind": "comarca",
+   "governor": "Omaira \"Mayín\" Correa Delgado",
+   "districts": [
+    {
+     "name": null,
+     "mayor": "Juan \"Fito\" Jaramillo",
+     "corregimientos": [
+      {
+       "name": "Kuna de Madugandí",
+       "representative": "Linares García",
+       "circuits": [
+        "10.1"
+       ]
+      }
+     ]
+    }
+   ],
+   "note": {
+    "es": "Es un corregimiento del distrito de Chepo, provincia de Panamá.",
+    "en": "It is a corregimiento of Chepo district, Panamá province."
+   }
+  },
+  {
+   "name": "Comarca Kuna de Wargandí",
+   "kind": "comarca",
+   "governor": "Arnulfo Díaz de León",
+   "districts": [
+    {
+     "name": null,
+     "mayor": "Nadine González",
+     "corregimientos": [
+      {
+       "name": "Kuna de Wargandí",
+       "representative": "Long Edman",
+       "circuits": [
+        "10.2"
+       ]
+      }
+     ]
+    }
+   ],
+   "note": {
+    "es": "Es un corregimiento del distrito de Pinogana, provincia de Darién.",
+    "en": "It is a corregimiento of Pinogana district, Darién province."
+   }
+  },
+  {
+   "name": "Comarca Naso Tjër Di",
+   "kind": "comarca",
+   "governor": null,
+   "districts": [
+    {
+     "name": null,
+     "mayor": null,
+     "corregimientos": [
+      {
+       "name": "San San Drui",
+       "representative": "Saul Saulo Concepción",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Bonyik",
+       "representative": "\"Chin Chin\"",
+       "circuits": [
+        "1.1"
+       ]
+      },
+      {
+       "name": "Teribe",
+       "representative": "Arnold Quintero",
+       "circuits": [
+        "1.1"
+       ]
+      }
+     ]
+    }
+   ],
+   "note": {
+    "es": "Creada en 2020. No tiene distritos ni gobernador en la lista de 2024.",
+    "en": "Created in 2020. It has no districts and no governor on the 2024 list."
+   }
+  }
+ ],
+ "sources": [
+  "Tribunal Electoral, Elecciones Generales 2024: representantes, alcaldes y diputados proclamados (datosabiertos.gob.pa, CC0). Informe preliminar; no incluye impugnaciones.",
+  "Circuitos electorales: Ley 299 de 2022 (Gaceta Oficial 29530-B), según TVN.",
+  "Gobernadores: designados y juramentados el 3 de julio de 2024 (Telemetro, TVN, La Prensa, La Estrella de Panamá)."
+ ]
+}
