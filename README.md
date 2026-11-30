@@ -15,7 +15,9 @@ after the change is published: the first launch downloads it, the next one uses 
 |---|---|
 | `content/01-…` to `04-…` | The study guide, one file per section. Spanish follows the official guide. |
 | `content/quiz-01-…` to `quiz-04-…` | Multiple-choice items. These are written for the app, not taken from the guide. |
+| `content/authorities.json` | Officials for every corregimiento, for the app's "Mis autoridades" screen. Edited by hand (see below). |
 | `scripts/validate.py` | Checks the content. |
+| `scripts/build-authorities.py` | How `authorities.json` was first built. Don't re-run it (see below). |
 
 Every piece of text has a Spanish (`es`) and English (`en`) version:
 
@@ -39,6 +41,35 @@ the Action's log shows what to fix.
 
 The app checks the content again before using it, so content that is broken in
 some way the script misses is ignored rather than shown.
+
+## Officials (`authorities.json`)
+
+The app's "Mis autoridades" screen shows each user the president, their
+deputies, governor, mayor and corregimiento representative.
+
+**This file is maintained by hand.** When an official changes (a suplente takes
+over, a governor is replaced, a result is overturned), edit the name directly in
+`authorities.json`, update `asOf` (or `governorsAsOf` for governors), run
+`python3 scripts/validate.py`, and push.
+
+It was first built on 2026-11-30 by `scripts/build-authorities.py` from the
+Tribunal Electoral's 2024 results. **Don't re-run that script:** it rebuilds the
+whole file and would erase every hand correction made since. It's kept as a
+record of where the data came from.
+
+Structure:
+
+- `president`: name and term.
+- `circuits`: deputies by electoral circuit, e.g. `"8.3": ["…", "…"]`.
+- `areas`: provinces and comarcas, each with its `governor` and `districts`;
+  each district has its `mayor` and `corregimientos`; each corregimiento has its
+  `representative` and the `circuits` it votes in.
+- `governor` or `mayor` can be `null` where there is none or it's unknown.
+
+Sources: Tribunal Electoral, Elecciones Generales 2024, proclaimed
+representatives, mayors and deputies (datosabiertos.gob.pa, CC0; preliminary,
+excluding challenges); electoral circuits from Ley 299 de 2022; governors as
+appointed on 3 July 2024 (press reports).
 
 ## Format rules
 

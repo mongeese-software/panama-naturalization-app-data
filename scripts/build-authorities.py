@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Builds content/authorities.json: who represents each corregimiento.
 
+DON'T RE-RUN THIS. authorities.json is now maintained by hand (see README):
+this script rebuilds the whole file and would erase every correction made
+since 2026-11-30. It's kept as a record of how the data was first built.
+
 The study guide asks applicants to learn "las autoridades políticas de la
 República en la circunscripción electoral en que reside (presidente, diputado,
 gobernador, alcalde y representante de corregimiento)".
