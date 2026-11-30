@@ -302,6 +302,16 @@
       ]
     },
     {
+      "questionId": 70,
+      "prompt": { "es": "¿Qué se conmemora el 20 de diciembre?", "en": "What is commemorated on December 20?" },
+      "correct": { "es": "Duelo nacional por las víctimas de la invasión de Estados Unidos de 1989", "en": "National mourning for the victims of the 1989 U.S. invasion" },
+      "wrong": [
+        { "es": "El Día de los Mártires", "en": "Martyrs' Day" },
+        { "es": "La Independencia de Panamá de España", "en": "Panama's Independence from Spain" },
+        { "es": "La Separación de Panamá de Colombia", "en": "Panama's Separation from Colombia" }
+      ]
+    },
+    {
       "questionId": 71,
       "prompt": { "es": "¿Quién es la autora del juramento a la Bandera Nacional?", "en": "Who wrote the Pledge to the National Flag?" },
       "correct": { "es": "Ernestina Sucre Tapia", "en": "Ernestina Sucre Tapia" },

@@ -99,12 +99,12 @@
       "id": 66,
       "question": { "es": "¿Cuántos partidos políticos existen en la actualidad y cuáles son?", "en": "How many political parties currently exist, and what are they?" },
       "answer": {
-        "es": "En la actualidad existen cinco (5) partidos políticos legalmente reconocidos, a saber: Partido Revolucionario Democrático, Partido Popular, Partido Panameñista, Movimiento Liberal Republicano Nacionalista, y Cambio Democrático.",
-        "en": "There are currently five (5) legally recognized political parties: the Democratic Revolutionary Party (PRD), the Popular Party, the Panameñista Party, the Nationalist Republican Liberal Movement (MOLIRENA), and Democratic Change (Cambio Democrático)."
+        "es": "En la actualidad existen nueve (9) partidos políticos legalmente constituidos: Partido Revolucionario Democrático (PRD), Realizando Metas (RM), Cambio Democrático (CD), Partido Panameñista, Movimiento Liberal Republicano Nacionalista (MOLIRENA), Frente Amplio por la Democracia (FAD), Movimiento Otro Camino (MOCA), Partido Alianza y Partido Popular (PP).",
+        "en": "There are currently nine (9) legally constituted political parties: the Democratic Revolutionary Party (PRD), Realizando Metas (RM), Democratic Change (CD), the Panameñista Party, the Nationalist Republican Liberal Movement (MOLIRENA), the Broad Front for Democracy (FAD), the Otro Camino Movement (MOCA), the Alianza Party, and the Popular Party (PP)."
       },
       "sourceConflict": {
-        "es": "La guía de NaturalizaciónPanamá.com indica 9 partidos: Partido Revolucionario Democrático, Realizando Metas, Cambio Democrático, Panameñista, MOLIRENA, FAD, MOCA, Alianza y Partido Popular.",
-        "en": "The NaturalizaciónPanamá.com guide lists 9 parties: Democratic Revolutionary Party, Realizando Metas, Cambio Democrático, Panameñista, MOLIRENA, FAD, MOCA, Alianza, and Partido Popular."
+        "es": "El temario oficial, de una edición anterior, dice cinco (5) partidos. Verificado con las cifras del Tribunal Electoral de noviembre de 2026: son 9. El número cambia cuando se forman o se disuelven partidos. Si tu examen se basa en el temario oficial, es posible que esperen esa respuesta.",
+        "en": "The official guide, an older edition, says five (5) parties. Verified with the Tribunal Electoral's November 2026 figures: there are 9. The number changes as parties form or dissolve. If your exam follows the official guide, that answer may be the one expected."
       }
     },
     {
@@ -151,11 +151,12 @@
         { "es": "10 de noviembre (Grito de Independencia de La Villa de Los Santos)", "en": "November 10 (Cry of Independence of La Villa de Los Santos)" },
         { "es": "28 de noviembre (Independencia de Panamá de España)", "en": "November 28 (Panama's Independence from Spain)" },
         { "es": "8 de diciembre (Día de la Madre)", "en": "December 8 (Mother's Day)" },
+        { "es": "20 de diciembre (Duelo Nacional en memoria de las víctimas de la invasión de Estados Unidos de 1989)", "en": "December 20 (National Day of Mourning for the victims of the 1989 U.S. invasion)" },
         { "es": "25 de diciembre (Navidad)", "en": "December 25 (Christmas)" }
       ],
       "sourceConflict": {
-        "es": "La guía de NaturalizaciónPanamá.com agrega el 20 de diciembre (Duelo Nacional en memoria de las víctimas de la invasión militar de Estados Unidos de 1989).",
-        "en": "The NaturalizaciónPanamá.com guide adds December 20 (National Day of Mourning for the victims of the 1989 U.S. military invasion)."
+        "es": "El temario oficial no incluye el 20 de diciembre: la Ley 291 de 2022 lo declaró día de duelo nacional y de descanso obligatorio, después de publicado el temario. Si tu examen se basa en el temario oficial, es posible que esperen esa respuesta.",
+        "en": "The official guide doesn't include December 20: Ley 291 of 2022 made it a national day of mourning and a mandatory day off, after the guide was published. If your exam follows the official guide, that answer may be the one expected."
       }
     },
     {

@@ -143,12 +143,12 @@
       "id": 13,
       "question": { "es": "¿Cómo está compuesto el Órgano Ejecutivo?", "en": "How is the Executive Branch composed?" },
       "answer": {
-        "es": "El Órgano Ejecutivo está compuesto por el presidente de la República, su vicepresidente y los ministros de Estado, que actualmente son quince (15).",
-        "en": "The Executive Branch is composed of the President of the Republic, the Vice President, and the Ministers of State, who currently number fifteen (15)."
+        "es": "El Órgano Ejecutivo está compuesto por el presidente de la República, su vicepresidente y los ministros de Estado, que actualmente son diecisiete (17).",
+        "en": "The Executive Branch is composed of the President of the Republic, the Vice President, and the Ministers of State, who currently number seventeen (17)."
       },
       "sourceConflict": {
-        "es": "La guía de NaturalizaciónPanamá.com indica diecisiete (17) ministros.",
-        "en": "The NaturalizaciónPanamá.com guide says seventeen (17) ministers."
+        "es": "El temario oficial del Tribunal Electoral, de una edición anterior, dice quince (15). Verificado en noviembre de 2026: el gabinete actual tiene 17 ministros. Si tu examen se basa en el temario oficial, es posible que esperen esa respuesta.",
+        "en": "The Tribunal Electoral's official study guide, an older edition, says fifteen (15). Verified November 2026: the current cabinet has 17 ministers. If your exam follows the official guide, that answer may be the one expected."
       }
     },
     {
@@ -180,11 +180,13 @@
         { "es": "Ministerio para Asunto del Canal de Panamá", "en": "Ministry for Panama Canal Affairs" },
         { "es": "Ministerio de Cultura", "en": "Ministry of Culture" },
         { "es": "Ministerio de Gobierno", "en": "Ministry of Government" },
-        { "es": "Ministerio de Relaciones Exteriores", "en": "Ministry of Foreign Affairs" }
+        { "es": "Ministerio de Relaciones Exteriores", "en": "Ministry of Foreign Affairs" },
+        { "es": "Ministerio de Ambiente", "en": "Ministry of the Environment" },
+        { "es": "Ministerio de la Mujer", "en": "Ministry of Women" }
       ],
       "sourceConflict": {
-        "es": "La guía de NaturalizaciónPanamá.com agrega el Ministerio de Ambiente y el Ministerio de la Mujer (17 en total).",
-        "en": "The NaturalizaciónPanamá.com guide adds the Ministry of the Environment and the Ministry of Women (17 in total)."
+        "es": "El temario oficial, de una edición anterior, lista 15: no incluye el Ministerio de Ambiente ni el Ministerio de la Mujer, creados después. Verificado en noviembre de 2026: son 17. Si tu examen se basa en el temario oficial, es posible que esperen esa respuesta.",
+        "en": "The official guide, an older edition, lists 15: it leaves out the Ministry of the Environment and the Ministry of Women, created later. Verified November 2026: there are 17. If your exam follows the official guide, that answer may be the one expected."
       }
     },
     {
