@@ -18,6 +18,7 @@ after the change is published: the first launch downloads it, the next one uses 
 | `content/authorities.json` | Officials for every corregimiento, for the app's "Mis autoridades" screen. Edited by hand (see below). |
 | `scripts/validate.py` | Checks the content. |
 | `scripts/build-authorities.py` | How `authorities.json` was first built. Don't re-run it (see below). |
+| `map/panama-map.json` | The app's province map, published under the ODbL as OpenStreetMap's licence requires. See `map/README.md`. |
 
 Every piece of text has a Spanish (`es`) and English (`en`) version:
 
