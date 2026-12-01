@@ -11,6 +11,7 @@ before pushing. The GitHub Action runs it too and refuses to publish on failure.
 import argparse
 import json
 import pathlib
+import re
 import shutil
 import subprocess
 import sys
@@ -45,11 +46,13 @@ def validate():
     errors = []
     section_files = sorted(CONTENT.glob("[0-9]*.json"))
     quiz_files = sorted(CONTENT.glob("quiz-*.json"))
+    places_file = CONTENT / "places.json"
+    other_files = [places_file] if places_file.exists() else []
     if not section_files:
         errors.append("no section files (content/NN-*.json) found")
 
     # A file that isn't valid JSON makes every other check misleading, so stop there.
-    loaded = {path: load(path, errors) for path in section_files + quiz_files}
+    loaded = {path: load(path, errors) for path in section_files + quiz_files + other_files}
     if errors:
         return errors, "", []
 
@@ -126,7 +129,58 @@ def validate():
         errors.append(f"questions with no quiz item: {unquizzed}")
 
     summary = f"{len(sections)} sections, {len(questions)} questions, {item_count} quiz items"
-    return errors, summary, [p.name for p in section_files + quiz_files]
+    if other_files:
+        summary += ", " + check_places(loaded[places_file], errors)
+    return errors, summary, [p.name for p in section_files + quiz_files + other_files]
+
+
+def check_places(data, errors):
+    """places.json: provinces and comarcas > districts > corregimientos > electoral circuits."""
+    where = "places.json"
+    count = 0
+    area_names = set()
+    for area in data.get("areas", []):
+        name = str(area.get("name", "")).strip()
+        if not name or name in area_names:
+            errors.append(f"{where}: area name missing or repeated: {name!r}")
+        area_names.add(name)
+        if area.get("kind") not in ("province", "comarca"):
+            errors.append(f"{where}: {name}: kind must be \"province\" or \"comarca\"")
+        if "note" in area:
+            check_text(area["note"], f"{where}: {name} note", errors)
+        districts = area.get("districts", [])
+        if not districts:
+            errors.append(f"{where}: {name} has no districts")
+        unnamed = [d for d in districts if not str(d.get("name", "")).strip()]
+        if unnamed and len(districts) > 1:
+            errors.append(f"{where}: {name}: only an area with a single district may leave it unnamed")
+        district_names = set()
+        for district in districts:
+            dname = district.get("name") or "-"
+            if dname in district_names:
+                errors.append(f"{where}: {name}: district {dname} is listed twice")
+            district_names.add(dname)
+            places = district.get("corregimientos", [])
+            if not places:
+                errors.append(f"{where}: {name} / {dname} has no corregimientos")
+            place_names = set()
+            for place in places:
+                count += 1
+                pname = str(place.get("name", "")).strip()
+                label = f"{where}: {name} / {dname} / {pname or '(unnamed)'}"
+                if not pname or pname in place_names:
+                    errors.append(f"{label}: corregimiento name missing or repeated")
+                place_names.add(pname)
+                circuits = place.get("circuits", [])
+                if not circuits or not all(
+                    isinstance(c, str) and re.fullmatch(r"\d+\.\d+", c) for c in circuits
+                ):
+                    errors.append(f"{label}: circuits must be a non-empty list like [\"8.3\"]")
+                if "note" in place:
+                    check_text(place["note"], f"{label} note", errors)
+    if not area_names:
+        errors.append(f"{where}: no areas")
+    return f"{count} corregimientos"
 
 
 def content_version():

@@ -1,0 +1,1250 @@
+{
+  "asOf": "2026-12-01",
+  "sources": [
+    "Corregimientos: Tribunal Electoral, Elecciones Generales 2024 (datosabiertos.gob.pa, CC0).",
+    "Circuitos electorales: Ley 299 de 2022 (Gaceta Oficial 29530-B)."
+  ],
+  "areas": [
+    {
+      "name": "Bocas del Toro",
+      "kind": "province",
+      "districts": [
+        {
+          "name": "Bocas del Toro",
+          "corregimientos": [
+            { "name": "Bocas del Toro (cabecera)", "circuits": ["1.1"] },
+            { "name": "Punta Laurel", "circuits": ["1.1"] },
+            { "name": "Tierra Oscura", "circuits": ["1.1"] },
+            { "name": "Boca de drago", "circuits": ["1.1"] },
+            { "name": "San Cristobal", "circuits": ["1.1"] },
+            { "name": "Isla de Bastimentos", "circuits": ["1.1"] }
+          ]
+        },
+        {
+          "name": "Changuinola",
+          "corregimientos": [
+            { "name": "Changuinola (Cabec)", "circuits": ["1.1"] },
+            { "name": "Guabito", "circuits": ["1.1"] },
+            { "name": "El Empalme", "circuits": ["1.1"] },
+            { "name": "Las Tablas", "circuits": ["1.1"] },
+            { "name": "Las Delicias", "circuits": ["1.1"] },
+            { "name": "Cochigró", "circuits": ["1.1"] },
+            { "name": "La Gloria", "circuits": ["1.1"] },
+            { "name": "Finca 60", "circuits": ["1.1"] },
+            { "name": "Finca 6", "circuits": ["1.1"] },
+            { "name": "Barriada 4 de Abril", "circuits": ["1.1"] },
+            { "name": "Finca 30", "circuits": ["1.1"] },
+            { "name": "El Silencio", "circuits": ["1.1"] },
+            { "name": "Finca 66", "circuits": ["1.1"] },
+            { "name": "Finca 12", "circuits": ["1.1"] },
+            { "name": "Finca 51", "circuits": ["1.1"] },
+            { "name": "Finca 4", "circuits": ["1.1"] },
+            { "name": "Barranco adentro", "circuits": ["1.1"] },
+            { "name": "La Mesa", "circuits": ["1.1"] }
+          ]
+        },
+        {
+          "name": "Chiriquí Grande",
+          "corregimientos": [
+            { "name": "Chiriquí Grande (Cabec)", "circuits": ["1.1"] },
+            { "name": "Punta Robalo", "circuits": ["1.1"] },
+            { "name": "Miramar", "circuits": ["1.1"] },
+            { "name": "Punta Peña", "circuits": ["1.1"] },
+            { "name": "Rambala", "circuits": ["1.1"] },
+            { "name": "Bajo Cedro", "circuits": ["1.1"] }
+          ]
+        },
+        {
+          "name": "Almirante",
+          "corregimientos": [
+            { "name": "Almirante", "circuits": ["1.1"] },
+            { "name": "Nance del Risco", "circuits": ["1.1"] },
+            { "name": "Barriada Guaymì", "circuits": ["1.1"] },
+            { "name": "Valle de Agua Arriba", "circuits": ["1.1"] },
+            { "name": "Barrio Francès", "circuits": ["1.1"] },
+            { "name": "Valle del Risco", "circuits": ["1.1"] },
+            { "name": "Cauchero", "circuits": ["1.1"] },
+            { "name": "Miraflores", "circuits": ["1.1"] },
+            { "name": "Bajo Culubre", "circuits": ["1.1"] },
+            { "name": "Ceiba", "circuits": ["1.1"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Coclé",
+      "kind": "province",
+      "districts": [
+        {
+          "name": "Aguadulce",
+          "corregimientos": [
+            { "name": "Aguadulce (Cabec)", "circuits": ["2.4"] },
+            { "name": "El Cristo", "circuits": ["2.4"] },
+            { "name": "El Roble", "circuits": ["2.4"] },
+            { "name": "Pocrí", "circuits": ["2.4"] },
+            { "name": "Barrios Unidos", "circuits": ["2.4"] },
+            { "name": "Pueblos Unidos", "circuits": ["2.4"] },
+            { "name": "Virgen del Carmen", "circuits": ["2.4"] },
+            { "name": "El Hato de San Juan De Dios", "circuits": ["2.4"] }
+          ]
+        },
+        {
+          "name": "Antón",
+          "corregimientos": [
+            { "name": "Antón (Cabec)", "circuits": ["2.2"] },
+            { "name": "Cabuya", "circuits": ["2.2"] },
+            { "name": "El Chirú", "circuits": ["2.2"] },
+            { "name": "El Retiro", "circuits": ["2.2"] },
+            { "name": "El Valle", "circuits": ["2.2"] },
+            { "name": "Juan Díaz", "circuits": ["2.2"] },
+            { "name": "Río Hato", "circuits": ["2.2"] },
+            { "name": "San Juan de Dios", "circuits": ["2.2"] },
+            { "name": "Santa Rita", "circuits": ["2.2"] },
+            { "name": "Caballero", "circuits": ["2.2"] }
+          ]
+        },
+        {
+          "name": "La Pintada",
+          "corregimientos": [
+            { "name": "La Pintada (Cabec)", "circuits": ["2.3"] },
+            { "name": "El Harino", "circuits": ["2.3"] },
+            { "name": "El Potrero", "circuits": ["2.3"] },
+            { "name": "Llano Grande", "circuits": ["2.3"] },
+            { "name": "Piedras Gordas", "circuits": ["2.3"] },
+            { "name": "Las Lomas", "circuits": ["2.3"] },
+            { "name": "Llano Norte", "circuits": ["2.3"] }
+          ]
+        },
+        {
+          "name": "Natá",
+          "corregimientos": [
+            { "name": "Natá (Cabec)", "circuits": ["2.3"] },
+            { "name": "Capellanía", "circuits": ["2.3"] },
+            { "name": "El Caño", "circuits": ["2.3"] },
+            { "name": "Guzmán", "circuits": ["2.3"] },
+            { "name": "Las Huacas", "circuits": ["2.3"] },
+            { "name": "Toza", "circuits": ["2.3"] },
+            { "name": "Villarreal", "circuits": ["2.3"] }
+          ]
+        },
+        {
+          "name": "Olá",
+          "corregimientos": [
+            { "name": "Olá (Cabec)", "circuits": ["2.3"] },
+            { "name": "El Copé", "circuits": ["2.3"] },
+            { "name": "El Palmar", "circuits": ["2.3"] },
+            { "name": "El Picacho", "circuits": ["2.3"] },
+            { "name": "La Pava", "circuits": ["2.3"] }
+          ]
+        },
+        {
+          "name": "Penonomé",
+          "corregimientos": [
+            { "name": "Penonomé (Cabec)", "circuits": ["2.1"] },
+            { "name": "Cañaveral", "circuits": ["2.1"] },
+            { "name": "Coclé", "circuits": ["2.1"] },
+            { "name": "Chiguirí Arriba", "circuits": ["2.1"] },
+            { "name": "El Coco", "circuits": ["2.1"] },
+            { "name": "Pajonal", "circuits": ["2.1"] },
+            { "name": "Río Grande", "circuits": ["2.1"] },
+            { "name": "Río Indio", "circuits": ["2.1"] },
+            { "name": "Toabré", "circuits": ["2.1"] },
+            { "name": "Tulú", "circuits": ["2.1"] },
+            { "name": "Boca de Tucué", "circuits": ["2.1"] },
+            { "name": "San miguel", "circuits": ["2.1"] },
+            { "name": "Candelario Ovalle", "circuits": ["2.1"] },
+            { "name": "General Victoriano Lorenzo", "circuits": ["2.1"] },
+            { "name": "Riecito", "circuits": ["2.1"] },
+            { "name": "Las Minas", "circuits": ["2.1"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Colón",
+      "kind": "province",
+      "districts": [
+        {
+          "name": "Colón",
+          "corregimientos": [
+            { "name": "Barrio Norte", "circuits": ["3.1"] },
+            { "name": "Barrio Sur", "circuits": ["3.1"] },
+            { "name": "Buena Vista", "circuits": ["3.1"] },
+            { "name": "Cativá", "circuits": ["3.1"] },
+            { "name": "Ciricito", "circuits": ["3.1"] },
+            { "name": "Cristóbal", "circuits": ["3.1"] },
+            { "name": "Escobal", "circuits": ["3.1"] },
+            { "name": "Limón", "circuits": ["3.1"] },
+            { "name": "Nueva Providencia", "circuits": ["3.1"] },
+            { "name": "Puerto Pilón", "circuits": ["3.1"] },
+            { "name": "Sabanita", "circuits": ["3.1"] },
+            { "name": "Salamanca", "circuits": ["3.1"] },
+            { "name": "San Juan", "circuits": ["3.1"] },
+            { "name": "Santa Rosa", "circuits": ["3.1"] },
+            { "name": "Cristóbal Este", "circuits": ["3.1"] }
+          ]
+        },
+        {
+          "name": "Chagres",
+          "corregimientos": [
+            { "name": "Nuevo Chagres (Cabec)", "circuits": ["3.2"] },
+            { "name": "Achiote", "circuits": ["3.2"] },
+            { "name": "El Guabo", "circuits": ["3.2"] },
+            { "name": "La Encantada", "circuits": ["3.2"] },
+            { "name": "Palmas Bellas", "circuits": ["3.2"] },
+            { "name": "Piña", "circuits": ["3.2"] },
+            { "name": "Salud", "circuits": ["3.2"] }
+          ]
+        },
+        {
+          "name": "Donoso",
+          "corregimientos": [
+            { "name": "Miguel De La Borda (Cabec)", "circuits": ["3.2"] },
+            { "name": "Coclé del Norte", "circuits": ["3.2"] },
+            { "name": "El Guásimo", "circuits": ["3.2"] },
+            { "name": "Gobea", "circuits": ["3.2"] },
+            { "name": "Río Indio", "circuits": ["3.2"] }
+          ]
+        },
+        {
+          "name": "Portobelo",
+          "corregimientos": [
+            { "name": "Portobelo (Cabec)", "circuits": ["3.2"] },
+            { "name": "Cacique", "circuits": ["3.2"] },
+            { "name": "Garrote", "circuits": ["3.2"] },
+            { "name": "Isla Grande", "circuits": ["3.2"] },
+            { "name": "María Chiquita", "circuits": ["3.2"] }
+          ]
+        },
+        {
+          "name": "Santa Isabel",
+          "corregimientos": [
+            { "name": "Palenque (Cabec)", "circuits": ["3.2"] },
+            { "name": "Cuango", "circuits": ["3.2"] },
+            { "name": "Miramar", "circuits": ["3.2"] },
+            { "name": "Nombre de Dios", "circuits": ["3.2"] },
+            { "name": "Palmira", "circuits": ["3.2"] },
+            { "name": "Playa Chiquita", "circuits": ["3.2"] },
+            { "name": "Santa Isabel", "circuits": ["3.2"] },
+            { "name": "Viento Frío", "circuits": ["3.2"] }
+          ]
+        },
+        {
+          "name": "Omar Torrijos Herrera",
+          "corregimientos": [
+            { "name": "San José del General", "circuits": ["3.2"] },
+            { "name": "San Juan de Turbe", "circuits": ["3.2"] },
+            { "name": "Nueva Esperanza", "circuits": ["3.2"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chiriquí",
+      "kind": "province",
+      "districts": [
+        {
+          "name": "Alanje",
+          "corregimientos": [
+            { "name": "Alanje (Cabec)", "circuits": ["4.4"] },
+            { "name": "Divalá", "circuits": ["4.4"] },
+            { "name": "El Tejar", "circuits": ["4.4"] },
+            { "name": "Guarumal", "circuits": ["4.4"] },
+            { "name": "Palo Grande", "circuits": ["4.4"] },
+            { "name": "Querévalo", "circuits": ["4.4"] },
+            { "name": "Santo Tomás", "circuits": ["4.4"] },
+            { "name": "Canta Gallo", "circuits": ["4.4"] },
+            { "name": "Nuevo México", "circuits": ["4.4"] }
+          ]
+        },
+        {
+          "name": "Barú",
+          "corregimientos": [
+            { "name": "Puerto Armuelles (Cabec)", "circuits": ["4.2"] },
+            { "name": "Limones", "circuits": ["4.2"] },
+            { "name": "Progreso", "circuits": ["4.2"] },
+            { "name": "Baco", "circuits": ["4.2"] },
+            { "name": "Rodolfo Aguilar Delgado", "circuits": ["4.2"] },
+            { "name": "El Palmar", "circuits": ["4.2"] },
+            { "name": "Manaca", "circuits": ["4.2"] }
+          ]
+        },
+        {
+          "name": "Boquerón",
+          "corregimientos": [
+            { "name": "Boquerón (Cabec)", "circuits": ["4.4"] },
+            { "name": "Bágala", "circuits": ["4.4"] },
+            { "name": "Cordillera", "circuits": ["4.4"] },
+            { "name": "Guabal", "circuits": ["4.4"] },
+            { "name": "Guayabal", "circuits": ["4.4"] },
+            { "name": "Paraíso", "circuits": ["4.4"] },
+            { "name": "Pedregal", "circuits": ["4.4"] },
+            { "name": "Tijeras", "circuits": ["4.4"] }
+          ]
+        },
+        {
+          "name": "Boquete",
+          "corregimientos": [
+            { "name": "Bajo Boquete (Cabec)", "circuits": ["4.5"] },
+            { "name": "Caldera", "circuits": ["4.5"] },
+            { "name": "Palmira", "circuits": ["4.5"] },
+            { "name": "Alto Boquete", "circuits": ["4.5"] },
+            { "name": "Jaramillo", "circuits": ["4.5"] },
+            { "name": "Los Naranjos", "circuits": ["4.5"] }
+          ]
+        },
+        {
+          "name": "Bugaba",
+          "corregimientos": [
+            { "name": "La Concepción (Cabec)", "circuits": ["4.3"] },
+            { "name": "Aserrío de Gariché", "circuits": ["4.3"] },
+            { "name": "Bugaba", "circuits": ["4.3"] },
+            { "name": "Gómez", "circuits": ["4.3"] },
+            { "name": "La Estrella", "circuits": ["4.3"] },
+            { "name": "San Andrés", "circuits": ["4.3"] },
+            { "name": "Santa Marta", "circuits": ["4.3"] },
+            { "name": "Santa Rosa", "circuits": ["4.3"] },
+            { "name": "Santo Domingo", "circuits": ["4.3"] },
+            { "name": "Sortová", "circuits": ["4.3"] },
+            { "name": "El Bongo", "circuits": ["4.3"] },
+            { "name": "Solano", "circuits": ["4.3"] },
+            { "name": "San Isidro", "circuits": ["4.3"] }
+          ]
+        },
+        {
+          "name": "David",
+          "corregimientos": [
+            { "name": "David (Cabec)", "circuits": ["4.1"] },
+            { "name": "Bijagual", "circuits": ["4.1"] },
+            { "name": "Cochea", "circuits": ["4.1"] },
+            { "name": "Chiriquí", "circuits": ["4.1"] },
+            { "name": "Guacá", "circuits": ["4.1"] },
+            { "name": "Las Lomas", "circuits": ["4.1"] },
+            { "name": "Pedregal", "circuits": ["4.1"] },
+            { "name": "San Carlos", "circuits": ["4.1"] },
+            { "name": "San Pablo Nuevo", "circuits": ["4.1"] },
+            { "name": "San Pablo Viejo", "circuits": ["4.1"] },
+            { "name": "David Sur", "circuits": ["4.1"] },
+            { "name": "David Este", "circuits": ["4.1"] }
+          ]
+        },
+        {
+          "name": "Dolega",
+          "corregimientos": [
+            { "name": "Dolega (Cabec)", "circuits": ["4.5"] },
+            { "name": "Dos Ríos", "circuits": ["4.5"] },
+            { "name": "Los Anastacios", "circuits": ["4.5"] },
+            { "name": "Potrerillos", "circuits": ["4.5"] },
+            { "name": "Potrerillos Abajo", "circuits": ["4.5"] },
+            { "name": "Rovira", "circuits": ["4.5"] },
+            { "name": "Tinajas", "circuits": ["4.5"] },
+            { "name": "Los Algarrobos", "circuits": ["4.5"] }
+          ]
+        },
+        {
+          "name": "Gualaca",
+          "corregimientos": [
+            { "name": "Gualaca (Cabec)", "circuits": ["4.5"] },
+            { "name": "Hornito", "circuits": ["4.5"] },
+            { "name": "Los Angeles", "circuits": ["4.5"] },
+            { "name": "Paja de Sombrero", "circuits": ["4.5"] },
+            { "name": "Rincón", "circuits": ["4.5"] }
+          ]
+        },
+        {
+          "name": "Remedios",
+          "corregimientos": [
+            { "name": "Remedios (Cabec)", "circuits": ["4.6"] },
+            { "name": "El Nancito", "circuits": ["4.6"] },
+            { "name": "El Porvenir", "circuits": ["4.6"] },
+            { "name": "El Puerto", "circuits": ["4.6"] },
+            { "name": "Santa Lucía", "circuits": ["4.6"] }
+          ]
+        },
+        {
+          "name": "Renacimiento",
+          "corregimientos": [
+            { "name": "Río Sereno (Cabec)", "circuits": ["4.4"] },
+            { "name": "Breñon", "circuits": ["4.4"] },
+            { "name": "Cañas Gordas", "circuits": ["4.4"] },
+            { "name": "Monte Lirio", "circuits": ["4.4"] },
+            { "name": "Plaza de Caisán", "circuits": ["4.4"] },
+            { "name": "Santa Cruz", "circuits": ["4.4"] },
+            { "name": "Santa Clara", "circuits": ["4.4"] },
+            { "name": "Dominical", "circuits": ["4.4"] }
+          ]
+        },
+        {
+          "name": "San Lorenzo",
+          "corregimientos": [
+            { "name": "Horconcitos (Cabec)", "circuits": ["4.6"] },
+            { "name": "Boca Chica", "circuits": ["4.6"] },
+            { "name": "Boca del Monte", "circuits": ["4.6"] },
+            { "name": "San Juan", "circuits": ["4.6"] },
+            { "name": "San Lorenzo", "circuits": ["4.6"] }
+          ]
+        },
+        {
+          "name": "Tolé",
+          "corregimientos": [
+            { "name": "Tolé (Cabec)", "circuits": ["4.6"] },
+            { "name": "Cerro Viejo", "circuits": ["4.6"] },
+            { "name": "Lajas de Tolé", "circuits": ["4.6"] },
+            { "name": "Potrero de Caña", "circuits": ["4.6"] },
+            { "name": "Quebrada de Piedra", "circuits": ["4.6"] },
+            { "name": "Bella Vista", "circuits": ["4.6"] },
+            { "name": "El Cristo", "circuits": ["4.6"] },
+            { "name": "Justo Fidel Palacios", "circuits": ["4.6"] },
+            { "name": "Veladero", "circuits": ["4.6"] }
+          ]
+        },
+        {
+          "name": "San Félix",
+          "corregimientos": [
+            { "name": "Las Lajas (Cabec)", "circuits": ["4.6"] },
+            { "name": "Juay", "circuits": ["4.6"] },
+            { "name": "San Félix", "circuits": ["4.6"] },
+            { "name": "Lajas Adentro", "circuits": ["4.6"] },
+            { "name": "Santa Cruz", "circuits": ["4.6"] }
+          ]
+        },
+        {
+          "name": "Tierras Altas",
+          "corregimientos": [
+            { "name": "Nueva California", "circuits": ["4.3"] },
+            { "name": "Cuesta de Piedra", "circuits": ["4.3"] },
+            { "name": "Volcán", "circuits": ["4.3"] },
+            { "name": "Cerro Punta", "circuits": ["4.3"] },
+            { "name": "Paso Ancho", "circuits": ["4.3"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Darién",
+      "kind": "province",
+      "districts": [
+        {
+          "name": "Chepigana",
+          "corregimientos": [
+            { "name": "La Palma (Cabec)", "circuits": ["5.1"] },
+            { "name": "Camogantí", "circuits": ["5.1"] },
+            { "name": "Chepigana", "circuits": ["5.1"] },
+            { "name": "Garachiné", "circuits": ["5.1"] },
+            { "name": "Jaqué", "circuits": ["5.1"] },
+            { "name": "Piña", "circuits": ["5.1"] },
+            { "name": "Sambú", "circuits": ["5.1"] },
+            { "name": "Setegantí", "circuits": ["5.1"] },
+            { "name": "Taimatì", "circuits": ["5.1"] },
+            { "name": "Tucutí", "circuits": ["5.1"] }
+          ]
+        },
+        {
+          "name": "Pinogana",
+          "corregimientos": [
+            { "name": "El Real de Santa María (Cabec)", "circuits": ["5.2"] },
+            { "name": "Boca de Cupé", "circuits": ["5.2"] },
+            { "name": "Paya", "circuits": ["5.2"] },
+            { "name": "Pinogana", "circuits": ["5.2"] },
+            { "name": "Púcuro", "circuits": ["5.2"] },
+            { "name": "Yape", "circuits": ["5.2"] },
+            { "name": "Yaviza", "circuits": ["5.2"] },
+            { "name": "Metetí", "circuits": ["5.2"] }
+          ]
+        },
+        {
+          "name": "Santa Fé",
+          "corregimientos": [
+            { "name": "Agua Fria", "circuits": ["5.1"] },
+            { "name": "Cucunati", "circuits": ["5.1"] },
+            { "name": "Rìo Congo", "circuits": ["5.1"] },
+            { "name": "Rìo Congo Arriba", "circuits": ["5.1"] },
+            { "name": "Rìo Iglesias", "circuits": ["5.1"] },
+            { "name": "Santa Fé", "circuits": ["5.1"] },
+            { "name": "Zapallal", "circuits": ["5.1"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Herrera",
+      "kind": "province",
+      "districts": [
+        {
+          "name": "Chitré",
+          "corregimientos": [
+            { "name": "Chitré (Cabec)", "circuits": ["6.1"] },
+            { "name": "La Arena", "circuits": ["6.1"] },
+            { "name": "Monagrillo", "circuits": ["6.1"] },
+            { "name": "San Juan Bautista", "circuits": ["6.1"] },
+            { "name": "Llano Bonito", "circuits": ["6.1"] }
+          ]
+        },
+        {
+          "name": "Las Minas",
+          "corregimientos": [
+            { "name": "Las Minas (Cabec)", "circuits": ["6.3"] },
+            { "name": "Chepo", "circuits": ["6.3"] },
+            { "name": "Chumical", "circuits": ["6.3"] },
+            { "name": "El Toro", "circuits": ["6.3"] },
+            { "name": "Leones", "circuits": ["6.3"] },
+            { "name": "Quebrada del Rosario", "circuits": ["6.3"] },
+            { "name": "Quebrada El Ciprián", "circuits": ["6.3"] }
+          ]
+        },
+        {
+          "name": "Los Pozos",
+          "corregimientos": [
+            { "name": "Los Pozos (Cabec)", "circuits": ["6.2"] },
+            { "name": "Capurí", "circuits": ["6.2"] },
+            { "name": "El Calabacito", "circuits": ["6.2"] },
+            { "name": "El Cedro", "circuits": ["6.2"] },
+            { "name": "La Arena", "circuits": ["6.2"] },
+            { "name": "La Pitaloza", "circuits": ["6.2"] },
+            { "name": "Los Cerritos", "circuits": ["6.2"] },
+            { "name": "Los Cerros de Paja", "circuits": ["6.2"] },
+            { "name": "Las Llanas", "circuits": ["6.2"] }
+          ]
+        },
+        {
+          "name": "Ocú",
+          "corregimientos": [
+            { "name": "Ocú (Cabec)", "circuits": ["6.3"] },
+            { "name": "Cerro Largo", "circuits": ["6.3"] },
+            { "name": "Los Llanos", "circuits": ["6.3"] },
+            { "name": "Llano Grande", "circuits": ["6.3"] },
+            { "name": "Peñas Chatas", "circuits": ["6.3"] },
+            { "name": "El Tijera", "circuits": ["6.3"] },
+            { "name": "Menchaca", "circuits": ["6.3"] },
+            { "name": "Entradero del Castillo", "circuits": ["6.3"] }
+          ]
+        },
+        {
+          "name": "Parita",
+          "corregimientos": [
+            { "name": "Parita (Cabec)", "circuits": ["6.2"] },
+            { "name": "Cabuya", "circuits": ["6.2"] },
+            { "name": "Los Castillos", "circuits": ["6.2"] },
+            { "name": "Llano de la Cruz", "circuits": ["6.2"] },
+            { "name": "Paris", "circuits": ["6.2"] },
+            { "name": "Portobelillo", "circuits": ["6.2"] },
+            { "name": "Potuga", "circuits": ["6.2"] }
+          ]
+        },
+        {
+          "name": "Pesé",
+          "corregimientos": [
+            { "name": "Pesé (Cabec)", "circuits": ["6.2"] },
+            { "name": "Las Cabras", "circuits": ["6.2"] },
+            { "name": "El Pájaro", "circuits": ["6.2"] },
+            { "name": "El Barrero", "circuits": ["6.2"] },
+            { "name": "El Pedregoso", "circuits": ["6.2"] },
+            { "name": "El Ciruelo", "circuits": ["6.2"] },
+            { "name": "Sabana grande", "circuits": ["6.2"] },
+            { "name": "Rincón Hondo", "circuits": ["6.2"] }
+          ]
+        },
+        {
+          "name": "Santa María",
+          "corregimientos": [
+            { "name": "Santa María (Cabec)", "circuits": ["6.3"] },
+            { "name": "Chupampa", "circuits": ["6.3"] },
+            { "name": "El Rincón", "circuits": ["6.3"] },
+            { "name": "El Limón", "circuits": ["6.3"] },
+            { "name": "Los Canelos", "circuits": ["6.3"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Los Santos",
+      "kind": "province",
+      "districts": [
+        {
+          "name": "Guararé",
+          "corregimientos": [
+            { "name": "Guararé (Cabec)", "circuits": ["7.1"] },
+            { "name": "El Espinal", "circuits": ["7.1"] },
+            { "name": "El Macano", "circuits": ["7.1"] },
+            { "name": "Guararé Arriba", "circuits": ["7.1"] },
+            { "name": "La Enea", "circuits": ["7.1"] },
+            { "name": "La Pasera", "circuits": ["7.1"] },
+            { "name": "Las Trancas", "circuits": ["7.1"] },
+            { "name": "Llano Abajo", "circuits": ["7.1"] },
+            { "name": "El Hato", "circuits": ["7.1"] },
+            { "name": "Perales", "circuits": ["7.1"] }
+          ]
+        },
+        {
+          "name": "Las Tablas",
+          "corregimientos": [
+            { "name": "Las Tablas (Cabec)", "circuits": ["7.1"] },
+            { "name": "Bajo Corral", "circuits": ["7.1"] },
+            { "name": "Bayano", "circuits": ["7.1"] },
+            { "name": "Carate", "circuits": ["7.1"] },
+            { "name": "El Cocal", "circuits": ["7.1"] },
+            { "name": "El Manantial", "circuits": ["7.1"] },
+            { "name": "El Muñoz", "circuits": ["7.1"] },
+            { "name": "El Pedregoso", "circuits": ["7.1"] },
+            { "name": "Las Lajas", "circuits": ["7.1"] },
+            { "name": "La Miel", "circuits": ["7.1"] },
+            { "name": "La Palma", "circuits": ["7.1"] },
+            { "name": "La Tiza", "circuits": ["7.1"] },
+            { "name": "Las Palmitas", "circuits": ["7.1"] },
+            { "name": "Las Tablas Abajo", "circuits": ["7.1"] },
+            { "name": "Nuario", "circuits": ["7.1"] },
+            { "name": "Palmira", "circuits": ["7.1"] },
+            { "name": "Peña Blanca", "circuits": ["7.1"] },
+            { "name": "Río Hondo", "circuits": ["7.1"] },
+            { "name": "San José", "circuits": ["7.1"] },
+            { "name": "San Miguel", "circuits": ["7.1"] },
+            { "name": "Santo Domingo", "circuits": ["7.1"] },
+            { "name": "El Sesteadero", "circuits": ["7.1"] },
+            { "name": "Valle Rico", "circuits": ["7.1"] },
+            { "name": "Vallerriquito", "circuits": ["7.1"] }
+          ]
+        },
+        {
+          "name": "Los Santos",
+          "corregimientos": [
+            { "name": "La Villa de Los Santos (Cabec)", "circuits": ["7.2"] },
+            { "name": "El Guásimo", "circuits": ["7.2"] },
+            { "name": "La Colorada", "circuits": ["7.2"] },
+            { "name": "La Espigadilla", "circuits": ["7.2"] },
+            { "name": "Las Cruces", "circuits": ["7.2"] },
+            { "name": "Las Guabas", "circuits": ["7.2"] },
+            { "name": "Los Angeles", "circuits": ["7.2"] },
+            { "name": "Los Olivos", "circuits": ["7.2"] },
+            { "name": "Llano Largo", "circuits": ["7.2"] },
+            { "name": "Sabanagrande", "circuits": ["7.2"] },
+            { "name": "Santa Ana", "circuits": ["7.2"] },
+            { "name": "Tres Quebradas", "circuits": ["7.2"] },
+            { "name": "Villa Lourdes", "circuits": ["7.2"] },
+            { "name": "Agua Buena", "circuits": ["7.2"] },
+            { "name": "El Ejido", "circuits": ["7.2"] }
+          ]
+        },
+        {
+          "name": "Macaracas",
+          "corregimientos": [
+            { "name": "Macaracas (Cabec)", "circuits": ["7.2"] },
+            { "name": "Bahia Honda", "circuits": ["7.2"] },
+            { "name": "Bajos de Güera", "circuits": ["7.2"] },
+            { "name": "Corozal", "circuits": ["7.2"] },
+            { "name": "Chupá", "circuits": ["7.2"] },
+            { "name": "El Cedro", "circuits": ["7.2"] },
+            { "name": "Espino Amarillo", "circuits": ["7.2"] },
+            { "name": "La Mesa", "circuits": ["7.2"] },
+            { "name": "Las Palmas", "circuits": ["7.2"] },
+            { "name": "Llano de Piedra", "circuits": ["7.2"] },
+            { "name": "Mogollón", "circuits": ["7.2"] }
+          ]
+        },
+        {
+          "name": "Pedasí",
+          "corregimientos": [
+            { "name": "Pedasí (Cabec)", "circuits": ["7.1"] },
+            { "name": "Los Asientos", "circuits": ["7.1"] },
+            { "name": "Mariabe", "circuits": ["7.1"] },
+            { "name": "Purio", "circuits": ["7.1"] },
+            { "name": "Oria Arriba", "circuits": ["7.1"] }
+          ]
+        },
+        {
+          "name": "Pocrí",
+          "corregimientos": [
+            { "name": "Pocrí (Cabec)", "circuits": ["7.1"] },
+            { "name": "El Cañafístulo", "circuits": ["7.1"] },
+            { "name": "Lajaminas", "circuits": ["7.1"] },
+            { "name": "Paraíso", "circuits": ["7.1"] },
+            { "name": "Paritilla", "circuits": ["7.1"] }
+          ]
+        },
+        {
+          "name": "Tonosí",
+          "corregimientos": [
+            { "name": "Tonosí (Cabec)", "circuits": ["7.2"] },
+            { "name": "Altos de Güera", "circuits": ["7.2"] },
+            { "name": "Cañas", "circuits": ["7.2"] },
+            { "name": "El Bebedero", "circuits": ["7.2"] },
+            { "name": "El Cacao", "circuits": ["7.2"] },
+            { "name": "El Cortezo", "circuits": ["7.2"] },
+            { "name": "Flores", "circuits": ["7.2"] },
+            { "name": "Guánico", "circuits": ["7.2"] },
+            { "name": "La Tronosa", "circuits": ["7.2"] },
+            { "name": "Cambutal", "circuits": ["7.2"] },
+            { "name": "Isla Cañas", "circuits": ["7.2"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Panamá",
+      "kind": "province",
+      "districts": [
+        {
+          "name": "Balboa",
+          "corregimientos": [
+            { "name": "San Miguel (Cabec)", "circuits": ["8.1"] },
+            { "name": "La Ensenada", "circuits": ["8.1"] },
+            { "name": "La Esmeralda", "circuits": ["8.1"] },
+            { "name": "La Guinea", "circuits": ["8.1"] },
+            { "name": "Pedro González", "circuits": ["8.1"] },
+            { "name": "Saboga", "circuits": ["8.1"] }
+          ]
+        },
+        {
+          "name": "Chepo",
+          "corregimientos": [
+            { "name": "Chepo (Cabec)", "circuits": ["8.1"] },
+            { "name": "Cañita", "circuits": ["8.1"] },
+            { "name": "Chepillo", "circuits": ["8.1"] },
+            { "name": "El Llano", "circuits": ["8.1"] },
+            { "name": "Las Margaritas", "circuits": ["8.1"] },
+            { "name": "Santa Cruz de Chinina", "circuits": ["8.1"] },
+            { "name": "Tortí", "circuits": ["8.1"] }
+          ]
+        },
+        {
+          "name": "Chimán",
+          "corregimientos": [
+            { "name": "Chimán (Cabec)", "circuits": ["8.1"] },
+            { "name": "Brujas", "circuits": ["8.1"] },
+            { "name": "Gonzalo Vásquez", "circuits": ["8.1"] },
+            { "name": "Unión Santeña", "circuits": ["8.1"] },
+            { "name": "Pásiga", "circuits": ["8.1"] }
+          ]
+        },
+        {
+          "name": "Panamá",
+          "corregimientos": [
+            { "name": "San Felipe", "circuits": ["8.3"] },
+            { "name": "El Chorrillo", "circuits": ["8.3"] },
+            { "name": "Santa Ana", "circuits": ["8.3"] },
+            { "name": "Calidonia", "circuits": ["8.3"] },
+            { "name": "Curundú", "circuits": ["8.3"] },
+            { "name": "Betania", "circuits": ["8.3"] },
+            { "name": "Bella Vista", "circuits": ["8.3"] },
+            { "name": "Pueblo Nuevo", "circuits": ["8.3"] },
+            { "name": "San Francisco", "circuits": ["8.4"] },
+            { "name": "Parque Lefevre", "circuits": ["8.4"] },
+            { "name": "Río Abajo", "circuits": ["8.4"] },
+            { "name": "Juan Díaz", "circuits": ["8.4"] },
+            { "name": "Pedregal", "circuits": ["8.6"] },
+            { "name": "Ancón", "circuits": ["8.3"] },
+            { "name": "Chilibre", "circuits": ["8.5"] },
+            { "name": "Las Cumbres", "circuits": ["8.5"] },
+            { "name": "Pacora", "circuits": ["8.6"] },
+            { "name": "San Martín", "circuits": ["8.6"] },
+            { "name": "Tocumen", "circuits": ["8.6"] },
+            { "name": "Las Mañanitas", "circuits": ["8.6"] },
+            { "name": "24 de Diciembre", "circuits": ["8.6"] },
+            { "name": "Alcalde Díaz", "circuits": ["8.5"] },
+            { "name": "Ernesto Córdoba Campos", "circuits": ["8.5"] },
+            { "name": "Las Garzas", "circuits": ["8.6"] },
+            { "name": "Don Bosco", "circuits": ["8.4"] },
+            { "name": "Caimitillo", "circuits": ["8.5"] }
+          ]
+        },
+        {
+          "name": "San Miguelito",
+          "corregimientos": [
+            { "name": "Amelia Denis de Icaza", "circuits": ["8.2"] },
+            { "name": "Belisario Porras", "circuits": ["8.2"] },
+            { "name": "José Domingo Espinar", "circuits": ["8.2"] },
+            { "name": "Mateo Iturralde", "circuits": ["8.2"] },
+            { "name": "Victoriano Lorenzo", "circuits": ["8.2"] },
+            { "name": "Arnulfo Arias", "circuits": ["8.2"] },
+            { "name": "Belisario Frías", "circuits": ["8.2"] },
+            { "name": "Omar Torrijos", "circuits": ["8.2"] },
+            { "name": "Rufina Alfaro", "circuits": ["8.2"] }
+          ]
+        },
+        {
+          "name": "Taboga",
+          "corregimientos": [
+            { "name": "Taboga (Cabec)", "circuits": ["8.1"] },
+            { "name": "Otoque Occidente", "circuits": ["8.1"] },
+            { "name": "Otoque Oriente", "circuits": ["8.1"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Veraguas",
+      "kind": "province",
+      "districts": [
+        {
+          "name": "Atalaya",
+          "corregimientos": [
+            { "name": "Atalaya (Cab)", "circuits": ["9.4"] },
+            { "name": "El Barrito", "circuits": ["9.4"] },
+            { "name": "La Montañuela", "circuits": ["9.4"] },
+            { "name": "San Antonio", "circuits": ["9.4"] },
+            { "name": "La Carrillo", "circuits": ["9.4"] }
+          ]
+        },
+        {
+          "name": "Calobre",
+          "corregimientos": [
+            { "name": "Calobre (Cabec)", "circuits": ["9.3"] },
+            { "name": "Barnizal", "circuits": ["9.3"] },
+            { "name": "Chitrá", "circuits": ["9.3"] },
+            { "name": "El Coclá", "circuits": ["9.3"] },
+            { "name": "El Potrero", "circuits": ["9.3"] },
+            { "name": "La Laguna", "circuits": ["9.3"] },
+            { "name": "La Raya de Calobre", "circuits": ["9.3"] },
+            { "name": "La Tetilla", "circuits": ["9.3"] },
+            { "name": "La Yeguada", "circuits": ["9.3"] },
+            { "name": "Las Guías", "circuits": ["9.3"] },
+            { "name": "Monjarás", "circuits": ["9.3"] },
+            { "name": "San José", "circuits": ["9.3"] }
+          ]
+        },
+        {
+          "name": "Cañazas",
+          "corregimientos": [
+            { "name": "Cañazas (Cabec)", "circuits": ["9.3"] },
+            { "name": "Cerro de Plata", "circuits": ["9.3"] },
+            { "name": "Los Valles", "circuits": ["9.3"] },
+            { "name": "San Marcelo", "circuits": ["9.3"] },
+            { "name": "El Picador", "circuits": ["9.3"] },
+            { "name": "San José", "circuits": ["9.3"] },
+            { "name": "El Aromillo", "circuits": ["9.3"] },
+            { "name": "Las Cruces", "circuits": ["9.3"] }
+          ]
+        },
+        {
+          "name": "La Mesa",
+          "corregimientos": [
+            { "name": "La Mesa (Cabec)", "circuits": ["9.2"] },
+            { "name": "Bisvalles", "circuits": ["9.2"] },
+            { "name": "Boró", "circuits": ["9.2"] },
+            { "name": "Llano Grande", "circuits": ["9.2"] },
+            { "name": "San Bartolo", "circuits": ["9.2"] },
+            { "name": "Los Milagros", "circuits": ["9.2"] },
+            { "name": "El Higo", "circuits": ["9.2"] }
+          ]
+        },
+        {
+          "name": "Las Palmas",
+          "corregimientos": [
+            { "name": "Las Palmas (Cabec)", "circuits": ["9.2"] },
+            { "name": "Cerro de Casa", "circuits": ["9.2"] },
+            { "name": "Corozal", "circuits": ["9.2"] },
+            { "name": "El María", "circuits": ["9.2"] },
+            { "name": "El Prado", "circuits": ["9.2"] },
+            { "name": "El Rincón", "circuits": ["9.2"] },
+            { "name": "Lolá", "circuits": ["9.2"] },
+            { "name": "Pixvae", "circuits": ["9.2"] },
+            { "name": "Puerto Vidal", "circuits": ["9.2"] },
+            { "name": "Zapotillo", "circuits": ["9.2"] },
+            { "name": "San Martín de Porres", "circuits": ["9.2"] },
+            { "name": "Vigui", "circuits": ["9.2"] },
+            { "name": "Manuel E. Amador Terrero", "circuits": ["9.2"] }
+          ]
+        },
+        {
+          "name": "Montijo",
+          "corregimientos": [
+            { "name": "Montijo (Cabec)", "circuits": ["9.4"] },
+            { "name": "Gobernadora", "circuits": ["9.4"] },
+            { "name": "La Garceana", "circuits": ["9.4"] },
+            { "name": "Leones", "circuits": ["9.4"] },
+            { "name": "Pilón", "circuits": ["9.4"] },
+            { "name": "Unión del Norte", "circuits": ["9.4"] },
+            { "name": "Costa Hermosa", "circuits": ["9.4"] },
+            { "name": "Cebaco", "circuits": ["9.4"] }
+          ]
+        },
+        {
+          "name": "Río de Jesús",
+          "corregimientos": [
+            { "name": "Río de Jesús (Cabec)", "circuits": ["9.4"] },
+            { "name": "Las Huacas", "circuits": ["9.4"] },
+            { "name": "Los Castillos", "circuits": ["9.4"] },
+            { "name": "Utirá", "circuits": ["9.4"] },
+            { "name": "Catorce de Noviembre", "circuits": ["9.4"] }
+          ]
+        },
+        {
+          "name": "San Francisco",
+          "corregimientos": [
+            { "name": "San Francisco (Cabec)", "circuits": ["9.3"] },
+            { "name": "Corral Falso", "circuits": ["9.3"] },
+            { "name": "Los Hatillos", "circuits": ["9.3"] },
+            { "name": "Remance", "circuits": ["9.3"] },
+            { "name": "San Juan", "circuits": ["9.3"] },
+            { "name": "San José", "circuits": ["9.3"] }
+          ]
+        },
+        {
+          "name": "Santa Fé",
+          "corregimientos": [
+            { "name": "Santa Fé (Cabec)", "circuits": ["9.3"] },
+            { "name": "Calovébora", "circuits": ["9.3"] },
+            { "name": "El Alto", "circuits": ["9.3"] },
+            { "name": "El Cuay", "circuits": ["9.3"] },
+            { "name": "El Pantano", "circuits": ["9.3"] },
+            { "name": "Gatuncito", "circuits": ["9.3"] },
+            { "name": "Río Luis", "circuits": ["9.3"] },
+            { "name": "Rubén Cantú", "circuits": ["9.3"] }
+          ]
+        },
+        {
+          "name": "Santiago",
+          "corregimientos": [
+            { "name": "Santiago (Cabec)", "circuits": ["9.1"] },
+            { "name": "La Colorada", "circuits": ["9.1"] },
+            { "name": "La Peña", "circuits": ["9.1"] },
+            { "name": "La Raya de Santa María", "circuits": ["9.1"] },
+            { "name": "Ponuga", "circuits": ["9.1"] },
+            { "name": "San Pedro del Espino", "circuits": ["9.1"] },
+            { "name": "Canto del Llano", "circuits": ["9.1"] },
+            { "name": "Los Algarrobos", "circuits": ["9.1"] },
+            { "name": "Carlos Santana", "circuits": ["9.1"] },
+            { "name": "Edwin Fábrega", "circuits": ["9.1"] },
+            { "name": "San Martín de Porres", "circuits": ["9.1"] },
+            { "name": "Urracá", "circuits": ["9.1"] },
+            { "name": "Rodrigo Luque", "circuits": ["9.1"] },
+            { "name": "Santiago Este", "circuits": ["9.1"] },
+            { "name": "Nuevo Santiago", "circuits": ["9.1"] },
+            { "name": "Santiago Sur", "circuits": ["9.1"] }
+          ]
+        },
+        {
+          "name": "Soná",
+          "corregimientos": [
+            { "name": "Soná (Cabec)", "circuits": ["9.2"] },
+            { "name": "Bahía Honda", "circuits": ["9.2"] },
+            { "name": "Calidonia", "circuits": ["9.2"] },
+            { "name": "Cativé", "circuits": ["9.2"] },
+            { "name": "El Marañon", "circuits": ["9.2"] },
+            { "name": "Guarumal", "circuits": ["9.2"] },
+            { "name": "La Soledad", "circuits": ["9.2"] },
+            { "name": "Quebrada de Oro", "circuits": ["9.2"] },
+            { "name": "Río Grande", "circuits": ["9.2"] },
+            { "name": "Rodeo Viejo", "circuits": ["9.2"] },
+            { "name": "Hicaco", "circuits": ["9.2"] },
+            { "name": "La Trinchera", "circuits": ["9.2"] }
+          ]
+        },
+        {
+          "name": "Mariato",
+          "corregimientos": [
+            { "name": "Llano de Catival", "circuits": ["9.4"] },
+            { "name": "Arena", "circuits": ["9.4"] },
+            { "name": "Quebro", "circuits": ["9.4"] },
+            { "name": "Tebario", "circuits": ["9.4"] },
+            { "name": "El Cacao", "circuits": ["9.4"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Comarca Kuna Yala",
+      "kind": "comarca",
+      "note": {
+        "es": "No tiene distritos ni alcalde.",
+        "en": "It has no districts and no mayor."
+      },
+      "districts": [
+        {
+          "corregimientos": [
+            {
+              "name": "Ailigandí",
+              "circuits": ["10.1", "10.2"],
+              "note": {
+                "es": "Ailigandí está dividido entre dos circuitos: Airdirgandí, Irgandí, Playón Chico, Playón Grande y San Ignacio de Tupile votan en el 10.1; el resto, en el 10.2.",
+                "en": "Ailigandí is split between two circuits: Airdirgandí, Irgandí, Playón Chico, Playón Grande and San Ignacio de Tupile vote in 10.1; the rest in 10.2."
+              }
+            },
+            { "name": "Narganá", "circuits": ["10.1"] },
+            { "name": "Puerto Obaldía", "circuits": ["10.2"] },
+            { "name": "Tubualá", "circuits": ["10.2"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Comarca Emberá Wounaán",
+      "kind": "comarca",
+      "districts": [
+        {
+          "name": "Cémaco",
+          "corregimientos": [
+            { "name": "Cirilo Guaynora (Cabec)", "circuits": ["5.2"] },
+            { "name": "Lajas Blancas", "circuits": ["5.2"] },
+            { "name": "Manuel Ortega", "circuits": ["5.2"] }
+          ]
+        },
+        {
+          "name": "Sambú",
+          "corregimientos": [
+            { "name": "Jingurudó", "circuits": ["5.1"] },
+            { "name": "Río Sabalo (Cab)", "circuits": ["5.1"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Comarca Ngäbe-Buglé",
+      "kind": "comarca",
+      "districts": [
+        {
+          "name": "Kankintú",
+          "corregimientos": [
+            { "name": "Bisira (Cabec)", "circuits": ["12.1"] },
+            { "name": "Kankintú", "circuits": ["12.1"] },
+            { "name": "Guoroní", "circuits": ["12.1"] },
+            { "name": "Mununí", "circuits": ["12.1"] },
+            { "name": "Piedra Roja", "circuits": ["12.1"] },
+            { "name": "Tolote", "circuits": ["12.1"] },
+            { "name": "Calante", "circuits": ["12.1"] }
+          ]
+        },
+        {
+          "name": "Kusapín",
+          "corregimientos": [
+            { "name": "Kusapín (Cabec)", "circuits": ["12.1"] },
+            { "name": "Bahía Azul", "circuits": ["12.1"] },
+            { "name": "Río Chiriquí", "circuits": ["12.1"] },
+            { "name": "Tobobe", "circuits": ["12.1"] },
+            { "name": "Cañaveral", "circuits": ["12.1"] }
+          ]
+        },
+        {
+          "name": "Besiko",
+          "corregimientos": [
+            { "name": "Soloy (Cab)", "circuits": ["12.2"] },
+            { "name": "Boca de Balsa", "circuits": ["12.2"] },
+            { "name": "Cerro Banco", "circuits": ["12.2"] },
+            { "name": "Cerro de Patena", "circuits": ["12.2"] },
+            { "name": "Camarón Arriba", "circuits": ["12.2"] },
+            { "name": "Emplanada de Chorcha", "circuits": ["12.2"] },
+            { "name": "Namnoni", "circuits": ["12.2"] },
+            { "name": "Niba", "circuits": ["12.2"] }
+          ]
+        },
+        {
+          "name": "Mirono",
+          "corregimientos": [
+            { "name": "Hato Pilón (Cab)", "circuits": ["12.2"] },
+            { "name": "Cascabel", "circuits": ["12.2"] },
+            { "name": "Hato Corotú", "circuits": ["12.2"] },
+            { "name": "Hato Culantro", "circuits": ["12.2"] },
+            { "name": "Hato Jobo", "circuits": ["12.2"] },
+            { "name": "Hato Juli", "circuits": ["12.2"] },
+            { "name": "Quebrada de Loro", "circuits": ["12.2"] },
+            { "name": "Salto Dupí", "circuits": ["12.2"] }
+          ]
+        },
+        {
+          "name": "Müna",
+          "corregimientos": [
+            { "name": "Chichica (Cab)", "circuits": ["12.3"] },
+            { "name": "Alto Caballero", "circuits": ["12.3"] },
+            { "name": "Bagama", "circuits": ["12.3"] },
+            { "name": "Cerro Caña", "circuits": ["12.3"] },
+            { "name": "Cerro Puerco", "circuits": ["12.3"] },
+            { "name": "Krua", "circuits": ["12.3"] },
+            { "name": "Maraca", "circuits": ["12.3"] },
+            { "name": "Nibra", "circuits": ["12.3"] },
+            { "name": "Peña Blanca", "circuits": ["12.3"] },
+            { "name": "Rokari", "circuits": ["12.3"] },
+            { "name": "Sitio Prado", "circuits": ["12.3"] },
+            { "name": "Umani", "circuits": ["12.3"] },
+            { "name": "Dikeri", "circuits": ["12.3"] },
+            { "name": "Kikari", "circuits": ["12.3"] },
+            { "name": "Diko", "circuits": ["12.3"] },
+            { "name": "Mreeni", "circuits": ["12.3"] }
+          ]
+        },
+        {
+          "name": "Nole Duima",
+          "corregimientos": [
+            { "name": "Cerro Iglesias (Cab)", "circuits": ["12.2"] },
+            { "name": "Lajero", "circuits": ["12.2"] },
+            { "name": "Hato Chamí", "circuits": ["12.2"] },
+            { "name": "Susama", "circuits": ["12.2"] },
+            { "name": "Jadeberí", "circuits": ["12.2"] }
+          ]
+        },
+        {
+          "name": "Ñürün",
+          "corregimientos": [
+            { "name": "Buenos Aires (Cab)", "circuits": ["12.3"] },
+            { "name": "Agua de Salud", "circuits": ["12.3"] },
+            { "name": "Alto de Jesús", "circuits": ["12.3"] },
+            { "name": "Cerro Pelado", "circuits": ["12.3"] },
+            { "name": "El Bale", "circuits": ["12.3"] },
+            { "name": "El Paredón", "circuits": ["12.3"] },
+            { "name": "El Piro", "circuits": ["12.3"] },
+            { "name": "Guayabito", "circuits": ["12.3"] },
+            { "name": "Guibale", "circuits": ["12.3"] },
+            { "name": "El Peñon", "circuits": ["12.3"] },
+            { "name": "El Piro No. 2", "circuits": ["12.3"] }
+          ]
+        },
+        {
+          "name": "Jirondai",
+          "corregimientos": [
+            { "name": "Samboa", "circuits": ["12.1"] },
+            { "name": "Buri", "circuits": ["12.1"] },
+            { "name": "Gwaribiara", "circuits": ["12.1"] },
+            { "name": "Tu Gwai", "circuits": ["12.1"] },
+            { "name": "Man Creek", "circuits": ["12.1"] }
+          ]
+        },
+        {
+          "name": "Santa Catalina o Calovébora",
+          "corregimientos": [
+            { "name": "Santa Catalina o Calovébora", "circuits": ["12.1"] },
+            { "name": "Valle Bonito (Dogata)", "circuits": ["12.1"] },
+            { "name": "Loma Yuca", "circuits": ["12.1"] },
+            { "name": "San Pedrito (Jikui)", "circuits": ["12.1"] },
+            { "name": "Alto Bilingüe (Gdogueshia)", "circuits": ["12.1"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Panamá Oeste",
+      "kind": "province",
+      "districts": [
+        {
+          "name": "Arraiján",
+          "corregimientos": [
+            { "name": "Arraiján (Cabec)", "circuits": ["13.1"] },
+            { "name": "Juan D. Arosemena", "circuits": ["13.1"] },
+            { "name": "Nuevo Emperador", "circuits": ["13.1"] },
+            { "name": "Santa Clara", "circuits": ["13.1"] },
+            { "name": "Veracruz", "circuits": ["13.1"] },
+            { "name": "Vista Alegre", "circuits": ["13.1"] },
+            { "name": "Burunga", "circuits": ["13.1"] },
+            { "name": "Cerro Silvestre", "circuits": ["13.1"] },
+            { "name": "Vacamonte", "circuits": ["13.1"] }
+          ]
+        },
+        {
+          "name": "Capira",
+          "corregimientos": [
+            { "name": "Capira (Cabec)", "circuits": ["13.2"] },
+            { "name": "Caimito", "circuits": ["13.2"] },
+            { "name": "Campana", "circuits": ["13.2"] },
+            { "name": "Cermeño", "circuits": ["13.2"] },
+            { "name": "Cirí de Los Sotos", "circuits": ["13.2"] },
+            { "name": "Cirí Grande", "circuits": ["13.2"] },
+            { "name": "El Cacao", "circuits": ["13.2"] },
+            { "name": "La Trinidad", "circuits": ["13.2"] },
+            { "name": "Las Ollas Arriba", "circuits": ["13.2"] },
+            { "name": "Lídice", "circuits": ["13.2"] },
+            { "name": "Villa Carmen", "circuits": ["13.2"] },
+            { "name": "Villa Rosario", "circuits": ["13.2"] },
+            { "name": "Santa Rosa", "circuits": ["13.2"] }
+          ]
+        },
+        {
+          "name": "Chame",
+          "corregimientos": [
+            { "name": "Chame (Cabec)", "circuits": ["13.3"] },
+            { "name": "Bejuco", "circuits": ["13.3"] },
+            { "name": "Buenos Aires", "circuits": ["13.3"] },
+            { "name": "Cabuya", "circuits": ["13.3"] },
+            { "name": "Chicá", "circuits": ["13.3"] },
+            { "name": "El Líbano", "circuits": ["13.3"] },
+            { "name": "Las Lajas", "circuits": ["13.3"] },
+            { "name": "Nueva Gorgona", "circuits": ["13.3"] },
+            { "name": "Punta Chame", "circuits": ["13.3"] },
+            { "name": "Sajalices", "circuits": ["13.3"] },
+            { "name": "Sorá", "circuits": ["13.3"] }
+          ]
+        },
+        {
+          "name": "La Chorrera",
+          "corregimientos": [
+            { "name": "Barrio Balboa", "circuits": ["13.4"] },
+            { "name": "Barrio Colón", "circuits": ["13.4"] },
+            { "name": "Amador", "circuits": ["13.4"] },
+            { "name": "Arosemena", "circuits": ["13.4"] },
+            { "name": "El Arado", "circuits": ["13.4"] },
+            { "name": "El Coco", "circuits": ["13.4"] },
+            { "name": "Feuillet", "circuits": ["13.4"] },
+            { "name": "Guadalupe", "circuits": ["13.4"] },
+            { "name": "Herrera", "circuits": ["13.4"] },
+            { "name": "Hurtado", "circuits": ["13.4"] },
+            { "name": "Iturralde", "circuits": ["13.4"] },
+            { "name": "La Represa", "circuits": ["13.4"] },
+            { "name": "Los Díaz", "circuits": ["13.4"] },
+            { "name": "Mendoza", "circuits": ["13.4"] },
+            { "name": "Obaldía", "circuits": ["13.4"] },
+            { "name": "Playa Leona", "circuits": ["13.4"] },
+            { "name": "Puerto Caimito", "circuits": ["13.4"] },
+            { "name": "Santa Rita", "circuits": ["13.4"] }
+          ]
+        },
+        {
+          "name": "San Carlos",
+          "corregimientos": [
+            { "name": "San Carlos (Cabec)", "circuits": ["13.3"] },
+            { "name": "El Espino", "circuits": ["13.3"] },
+            { "name": "El Higo", "circuits": ["13.3"] },
+            { "name": "Guayabito", "circuits": ["13.3"] },
+            { "name": "La Ermita", "circuits": ["13.3"] },
+            { "name": "La Laguna", "circuits": ["13.3"] },
+            { "name": "Las Uvas", "circuits": ["13.3"] },
+            { "name": "Los Llanitos", "circuits": ["13.3"] },
+            { "name": "San José", "circuits": ["13.3"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Comarca Kuna de Madugandí",
+      "kind": "comarca",
+      "note": {
+        "es": "Es un corregimiento del distrito de Chepo, provincia de Panamá.",
+        "en": "It is a corregimiento of Chepo district, Panamá province."
+      },
+      "districts": [
+        {
+          "corregimientos": [
+            { "name": "Kuna de Madugandí", "circuits": ["10.1"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Comarca Kuna de Wargandí",
+      "kind": "comarca",
+      "note": {
+        "es": "Es un corregimiento del distrito de Pinogana, provincia de Darién.",
+        "en": "It is a corregimiento of Pinogana district, Darién province."
+      },
+      "districts": [
+        {
+          "corregimientos": [
+            { "name": "Kuna de Wargandí", "circuits": ["10.2"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Comarca Naso Tjër Di",
+      "kind": "comarca",
+      "note": {
+        "es": "Creada en 2020. No tiene distritos.",
+        "en": "Created in 2020. It has no districts."
+      },
+      "districts": [
+        {
+          "corregimientos": [
+            { "name": "San San Drui", "circuits": ["1.1"] },
+            { "name": "Bonyik", "circuits": ["1.1"] },
+            { "name": "Teribe", "circuits": ["1.1"] }
+          ]
+        }
+      ]
+    }
+  ]
+}

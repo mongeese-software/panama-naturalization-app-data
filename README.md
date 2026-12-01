@@ -15,6 +15,7 @@ after the change is published: the first launch downloads it, the next one uses 
 |---|---|
 | `content/01-…` to `04-…` | The study guide, one file per section. Spanish follows the official guide. |
 | `content/quiz-01-…` to `quiz-04-…` | Multiple-choice items. These are written for the app, not taken from the guide. |
+| `content/places.json` | Provinces and comarcas, their districts, corregimientos and electoral circuits, for the app's "Mis autoridades" pickers (see below). |
 | `scripts/validate.py` | Checks the content. |
 | `map/panama-map.json` | The app's province map, published under the ODbL as OpenStreetMap's licence requires. See `map/README.md`. |
 
@@ -40,6 +41,27 @@ the Action's log shows what to fix.
 
 The app checks the content again before using it, so content that is broken in
 some way the script misses is ignored rather than shown.
+
+## Places (`places.json`)
+
+The app's "Mis autoridades" screen lets users pick where they live: province or
+comarca, then district, then corregimiento. The electoral circuit follows from
+the corregimiento. Users look up and type in their officials themselves, so this
+file holds **places only, no names of officials**.
+
+Places rarely change (a new corregimiento or comarca, or a redrawn circuit). When
+one does, edit the file by hand, update `asOf`, run `python3 scripts/validate.py`,
+and push.
+
+- `areas`: provinces and comarcas (`kind`), each with `districts`. An area
+  without districts (Kuna Yala, Naso Tjër Di, Madugandí, Wargandí) has a single
+  district with no `name`, and the app skips the district picker.
+- Each corregimiento lists the `circuits` it votes in, usually one. Where it's
+  split between two (Ailigandí), both are listed and a `note` explains.
+- `note` (optional, on an area or a corregimiento) is shown under the pickers.
+
+Sources: corregimientos from the Tribunal Electoral's 2024 election results
+(datosabiertos.gob.pa, CC0); electoral circuits from Ley 299 de 2022.
 
 ## Format rules
 
