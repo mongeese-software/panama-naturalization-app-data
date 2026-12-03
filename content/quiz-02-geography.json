@@ -3,42 +3,17 @@
   "items": [
     {
       "questionId": 30,
-      "prompt": { "es": "¿Con qué país limita Panamá al oeste?", "en": "Which country borders Panama to the west?" },
-      "correct": { "es": "Costa Rica", "en": "Costa Rica" },
-      "wrong": [
-        { "es": "Colombia", "en": "Colombia" },
-        { "es": "Nicaragua", "en": "Nicaragua" },
-        { "es": "Venezuela", "en": "Venezuela" }
-      ]
-    },
-    {
-      "questionId": 30,
       "prompt": { "es": "¿Qué limita con Panamá al norte?", "en": "What borders Panama to the north?" },
       "correct": { "es": "El mar Caribe", "en": "The Caribbean Sea" },
       "wrong": [
         { "es": "El océano Pacífico", "en": "The Pacific Ocean" },
         { "es": "La República de Colombia", "en": "The Republic of Colombia" },
         { "es": "La República de Costa Rica", "en": "The Republic of Costa Rica" }
-      ]
-    },
-    {
-      "questionId": 30,
-      "prompt": { "es": "¿Qué limita con Panamá al sur?", "en": "What borders Panama to the south?" },
-      "correct": { "es": "El océano Pacífico", "en": "The Pacific Ocean" },
-      "wrong": [
-        { "es": "El mar Caribe", "en": "The Caribbean Sea" },
-        { "es": "La República de Colombia", "en": "The Republic of Colombia" },
-        { "es": "La República de Costa Rica", "en": "The Republic of Costa Rica" }
-      ]
-    },
-    {
-      "questionId": 30,
-      "prompt": { "es": "¿Qué limita con Panamá al este?", "en": "What borders Panama to the east?" },
-      "correct": { "es": "La República de Colombia", "en": "The Republic of Colombia" },
-      "wrong": [
-        { "es": "El mar Caribe", "en": "The Caribbean Sea" },
-        { "es": "El océano Pacífico", "en": "The Pacific Ocean" },
-        { "es": "La República de Costa Rica", "en": "The Republic of Costa Rica" }
+      ],
+      "variants": [
+        { "prompt": { "es": "¿Qué limita con Panamá al sur?", "en": "What borders Panama to the south?" }, "correct": { "es": "El océano Pacífico", "en": "The Pacific Ocean" } },
+        { "prompt": { "es": "¿Qué limita con Panamá al este?", "en": "What borders Panama to the east?" }, "correct": { "es": "La República de Colombia", "en": "The Republic of Colombia" } },
+        { "prompt": { "es": "¿Qué limita con Panamá al oeste?", "en": "What borders Panama to the west?" }, "correct": { "es": "La República de Costa Rica", "en": "The Republic of Costa Rica" } }
       ]
     },
     {
