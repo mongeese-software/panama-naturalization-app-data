@@ -19,16 +19,15 @@
         { "es": "La autoridad y la ley", "en": "Authority and law" },
         { "es": "El Partido Liberal", "en": "The Liberal Party" },
         { "es": "El mar Caribe", "en": "The Caribbean Sea" }
-      ]
-    },
-    {
-      "questionId": 56,
-      "prompt": { "es": "¿Qué representa la estrella roja de la bandera?", "en": "What does the red star on the flag represent?" },
-      "correct": { "es": "La autoridad y la ley", "en": "Authority and law" },
-      "wrong": [
-        { "es": "La pureza y la honestidad", "en": "Purity and honesty" },
-        { "es": "La sangre de los mártires", "en": "The blood of the martyrs" },
-        { "es": "El Partido Conservador", "en": "The Conservative Party" }
+      ],
+      "variants": [
+        { "prompt": { "es": "¿Qué representa la estrella roja de la bandera?", "en": "What does the red star on the flag represent?" }, "correct": { "es": "La autoridad y la ley", "en": "Authority and law" } },
+        { "prompt": { "es": "¿Qué representa el cuadrante azul de la bandera?", "en": "What does the blue quarter of the flag represent?" }, "correct": { "es": "El Partido Conservador", "en": "The Conservative Party" } },
+        { "prompt": { "es": "¿Qué representa el cuadrante rojo de la bandera?", "en": "What does the red quarter of the flag represent?" }, "correct": { "es": "El Partido Liberal", "en": "The Liberal Party" } },
+        { "prompt": { "es": "¿Qué representa el color blanco de la bandera?", "en": "What does the white of the flag represent?" }, "correct": { "es": "La paz", "en": "Peace" } }
+      ],
+      "moreWrong": [
+        { "es": "La sangre de los mártires", "en": "The blood of the martyrs" }
       ]
     },
     {
@@ -39,6 +38,16 @@
         { "es": "Nicanor Villalaz", "en": "Nicanor Villalaz" },
         { "es": "Manuel Amador Guerrero", "en": "Manuel Amador Guerrero" },
         { "es": "Jerónimo de la Ossa", "en": "Jerónimo de la Ossa" }
+      ],
+      "variants": [
+        { "prompt": { "es": "¿Quién escribió la letra del Himno Nacional?", "en": "Who wrote the lyrics of the National Anthem?" }, "correct": { "es": "Jerónimo de la Ossa", "en": "Jerónimo de la Ossa" } },
+        { "prompt": { "es": "¿Quién compuso la música del Himno Nacional?", "en": "Who composed the music of the National Anthem?" }, "correct": { "es": "Santos Jorge", "en": "Santos Jorge" } },
+        { "prompt": { "es": "¿Quién ideó el Escudo Nacional?", "en": "Who conceived the National Coat of Arms?" }, "correct": { "es": "Nicanor Villalaz", "en": "Nicanor Villalaz" } },
+        { "prompt": { "es": "¿Quiénes confeccionaron la primera Bandera Nacional?", "en": "Who sewed the first National Flag?" }, "correct": { "es": "María de la Ossa de Amador y Angélica Bergamota de la Ossa", "en": "María de la Ossa de Amador and Angélica Bergamota de la Ossa" } }
+      ],
+      "moreWrong": [
+        { "es": "Ricardo Miró", "en": "Ricardo Miró" },
+        { "es": "Amelia Denis de Icaza", "en": "Amelia Denis de Icaza" }
       ]
     },
     {
@@ -59,26 +68,6 @@
         { "es": "Libertad y Orden", "en": "Libertad y Orden (Liberty and Order)" },
         { "es": "Dios, Patria y Libertad", "en": "Dios, Patria y Libertad (God, Homeland, and Liberty)" },
         { "es": "Unión y Progreso", "en": "Unión y Progreso (Union and Progress)" }
-      ]
-    },
-    {
-      "questionId": 56,
-      "prompt": { "es": "¿Quién escribió la letra del Himno Nacional?", "en": "Who wrote the lyrics of the National Anthem?" },
-      "correct": { "es": "Jerónimo de la Ossa", "en": "Jerónimo de la Ossa" },
-      "wrong": [
-        { "es": "Santos Jorge", "en": "Santos Jorge" },
-        { "es": "Ricardo Miró", "en": "Ricardo Miró" },
-        { "es": "Amelia Denis de Icaza", "en": "Amelia Denis de Icaza" }
-      ]
-    },
-    {
-      "questionId": 56,
-      "prompt": { "es": "¿Quién compuso la música del Himno Nacional?", "en": "Who composed the music of the National Anthem?" },
-      "correct": { "es": "Santos Jorge", "en": "Santos Jorge" },
-      "wrong": [
-        { "es": "Jerónimo de la Ossa", "en": "Jerónimo de la Ossa" },
-        { "es": "Max Lemm", "en": "Max Lemm" },
-        { "es": "Rubén Blades", "en": "Rubén Blades" }
       ]
     },
     {
