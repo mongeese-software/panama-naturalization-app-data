@@ -232,6 +232,21 @@
         { "es": "Itaipú y Guri", "en": "Itaipú and Guri" },
         { "es": "Chixoy y Pueblo Viejo", "en": "Chixoy and Pueblo Viejo" },
         { "es": "Arenal y Reventazón", "en": "Arenal and Reventazón" }
+      ],
+      "moreCorrect": [
+        { "es": "Bayano y Estí", "en": "Bayano and Estí" },
+        { "es": "Bayano y Estrella", "en": "Bayano and Estrella" },
+        { "es": "Bayano y Los Valles", "en": "Bayano and Los Valles" },
+        { "es": "Fortuna y Estí", "en": "Fortuna and Estí" },
+        { "es": "Fortuna y Estrella", "en": "Fortuna and Estrella" },
+        { "es": "Fortuna y Los Valles", "en": "Fortuna and Los Valles" },
+        { "es": "Estí y Estrella", "en": "Estí and Estrella" },
+        { "es": "Estí y Los Valles", "en": "Estí and Los Valles" },
+        { "es": "Estrella y Los Valles", "en": "Estrella and Los Valles" }
+      ],
+      "moreWrong": [
+        { "es": "Guri y El Cajón", "en": "Guri and El Cajón" },
+        { "es": "Itaipú y Chixoy", "en": "Itaipú and Chixoy" }
       ]
     },
     {
@@ -253,6 +268,26 @@
         { "es": "Arenal", "en": "Arenal" },
         { "es": "Reventazón", "en": "Reventazón" },
         { "es": "El Cajón", "en": "El Cajón" }
+      ]
+    },
+    {
+      "questionId": 37,
+      "prompt": { "es": "¿En qué provincia está la hidroeléctrica Bayano?", "en": "In which province is the Bayano hydroelectric plant?" },
+      "correct": { "es": "Panamá", "en": "Panamá" },
+      "wrong": [
+        { "es": "Chiriquí", "en": "Chiriquí" },
+        { "es": "Veraguas", "en": "Veraguas" },
+        { "es": "Coclé", "en": "Coclé" }
+      ],
+      "moreWrong": [
+        { "es": "Bocas del Toro", "en": "Bocas del Toro" },
+        { "es": "Colón", "en": "Colón" }
+      ],
+      "variants": [
+        { "prompt": { "es": "¿En qué provincia está la hidroeléctrica Fortuna?", "en": "In which province is the Fortuna hydroelectric plant?" }, "correct": { "es": "Chiriquí", "en": "Chiriquí" } },
+        { "prompt": { "es": "¿En qué provincia está la hidroeléctrica Estí?", "en": "In which province is the Estí hydroelectric plant?" }, "correct": { "es": "Chiriquí", "en": "Chiriquí" } },
+        { "prompt": { "es": "¿En qué provincia está la hidroeléctrica Estrella?", "en": "In which province is the Estrella hydroelectric plant?" }, "correct": { "es": "Chiriquí", "en": "Chiriquí" } },
+        { "prompt": { "es": "¿En qué provincia está la hidroeléctrica Los Valles?", "en": "In which province is the Los Valles hydroelectric plant?" }, "correct": { "es": "Chiriquí", "en": "Chiriquí" } }
       ]
     },
     {
