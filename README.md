@@ -68,6 +68,13 @@ Sources: corregimientos from the Tribunal Electoral's 2024 election results
 - **Question ids** run 1, 2, 3… with no gaps, and are unique across all sections.
 - **Quiz items** have a `prompt`, one `correct` answer and exactly 3 `wrong`
   options. Every question needs at least one quiz item.
+- **Answer pools** (optional) are for questions with many right answers, like
+  "which of these is a Panamanian wood?". Add `moreCorrect` (other answers that are
+  also right) and/or `moreWrong` (other answers that are clearly wrong). Each time
+  the question comes up, the app shows one right answer from `correct` +
+  `moreCorrect` and 3 wrong ones from `wrong` + `moreWrong`. Every option in an item
+  must be different, and every `moreCorrect` answer must be right for the prompt as
+  worded. Older app versions ignore the pools and use `correct` and `wrong`.
 - **`sourceConflict`** (optional) notes where the unofficial
   NaturalizaciónPanamá.com guide disagrees with the official one.
 - Changing the *structure* of the JSON (renaming or removing fields) can break

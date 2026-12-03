@@ -22,6 +22,26 @@
       ]
     },
     {
+      "questionId": 30,
+      "prompt": { "es": "¿Qué limita con Panamá al sur?", "en": "What borders Panama to the south?" },
+      "correct": { "es": "El océano Pacífico", "en": "The Pacific Ocean" },
+      "wrong": [
+        { "es": "El mar Caribe", "en": "The Caribbean Sea" },
+        { "es": "La República de Colombia", "en": "The Republic of Colombia" },
+        { "es": "La República de Costa Rica", "en": "The Republic of Costa Rica" }
+      ]
+    },
+    {
+      "questionId": 30,
+      "prompt": { "es": "¿Qué limita con Panamá al este?", "en": "What borders Panama to the east?" },
+      "correct": { "es": "La República de Colombia", "en": "The Republic of Colombia" },
+      "wrong": [
+        { "es": "El mar Caribe", "en": "The Caribbean Sea" },
+        { "es": "El océano Pacífico", "en": "The Pacific Ocean" },
+        { "es": "La República de Costa Rica", "en": "The Republic of Costa Rica" }
+      ]
+    },
+    {
       "questionId": 31,
       "prompt": { "es": "¿En cuántas provincias y comarcas está dividida Panamá?", "en": "How many provinces and comarcas is Panama divided into?" },
       "correct": { "es": "10 provincias y 6 comarcas", "en": "10 provinces and 6 comarcas" },
@@ -132,6 +152,31 @@
       ]
     },
     {
+      "questionId": 34,
+      "prompt": { "es": "¿Cuál de estos es un puerto de Panamá?", "en": "Which of these is a port in Panama?" },
+      "correct": { "es": "Balboa", "en": "Balboa" },
+      "wrong": [
+        { "es": "Buenaventura", "en": "Buenaventura" },
+        { "es": "Limón", "en": "Limón" },
+        { "es": "Corinto", "en": "Corinto" }
+      ],
+      "moreCorrect": [
+        { "es": "Cristóbal", "en": "Cristóbal" },
+        { "es": "Manzanillo International Terminal", "en": "Manzanillo International Terminal" },
+        { "es": "Colón Container Terminal", "en": "Colón Container Terminal" },
+        { "es": "Bahía las Minas", "en": "Bahía las Minas" },
+        { "es": "Vacamonte", "en": "Vacamonte" },
+        { "es": "Almirante", "en": "Almirante" },
+        { "es": "Pedregal", "en": "Pedregal" },
+        { "es": "Aguadulce", "en": "Aguadulce" },
+        { "es": "Mutis", "en": "Mutis" }
+      ],
+      "moreWrong": [
+        { "es": "Cartagena", "en": "Cartagena" },
+        { "es": "Callao", "en": "Callao" }
+      ]
+    },
+    {
       "questionId": 35,
       "prompt": { "es": "¿Cuál de estos es uno de los cultivos más extendidos en Panamá?", "en": "Which of these is one of the most widely grown crops in Panama?" },
       "correct": { "es": "Arroz", "en": "Rice" },
@@ -139,6 +184,31 @@
         { "es": "Trigo", "en": "Wheat" },
         { "es": "Manzana", "en": "Apple" },
         { "es": "Aceituna", "en": "Olive" }
+      ],
+      "moreCorrect": [
+        { "es": "Maíz", "en": "Corn" },
+        { "es": "Frijol de bejuco", "en": "Vine beans (frijol de bejuco)" },
+        { "es": "Caña de azúcar", "en": "Sugarcane" },
+        { "es": "Café", "en": "Coffee" },
+        { "es": "Tabaco", "en": "Tobacco" },
+        { "es": "Plátano", "en": "Plantain" },
+        { "es": "Banano", "en": "Banana" },
+        { "es": "Yuca", "en": "Cassava (yuca)" },
+        { "es": "Zanahoria", "en": "Carrot" },
+        { "es": "Papa", "en": "Potato" },
+        { "es": "Tomate", "en": "Tomato" },
+        { "es": "Ají", "en": "Peppers (ají)" },
+        { "es": "Repollo", "en": "Cabbage" },
+        { "es": "Ñame", "en": "Yam (ñame)" },
+        { "es": "Otoe", "en": "Taro (otoe)" },
+        { "es": "Lechuga", "en": "Lettuce" },
+        { "es": "Remolacha", "en": "Beet" }
+      ],
+      "moreWrong": [
+        { "es": "Avena", "en": "Oats" },
+        { "es": "Cebada", "en": "Barley" },
+        { "es": "Pera", "en": "Pear" },
+        { "es": "Centeno", "en": "Rye" }
       ]
     },
     {
@@ -149,6 +219,21 @@
         { "es": "Abedul", "en": "Birch" },
         { "es": "Arce", "en": "Maple" },
         { "es": "Abeto", "en": "Fir" }
+      ],
+      "moreCorrect": [
+        { "es": "Cedro", "en": "Cedar (cedro)" },
+        { "es": "María", "en": "María" },
+        { "es": "Roble", "en": "Oak (roble)" },
+        { "es": "Macano", "en": "Macano" },
+        { "es": "Sigua", "en": "Sigua" },
+        { "es": "Espino amarillo", "en": "Espino amarillo" },
+        { "es": "Teca", "en": "Teak" }
+      ],
+      "moreWrong": [
+        { "es": "Haya", "en": "Beech" },
+        { "es": "Álamo", "en": "Poplar" },
+        { "es": "Olmo", "en": "Elm" },
+        { "es": "Secuoya", "en": "Redwood" }
       ]
     },
     {
@@ -159,6 +244,27 @@
         { "es": "Itaipú y Guri", "en": "Itaipú and Guri" },
         { "es": "Chixoy y Pueblo Viejo", "en": "Chixoy and Pueblo Viejo" },
         { "es": "Arenal y Reventazón", "en": "Arenal and Reventazón" }
+      ]
+    },
+    {
+      "questionId": 37,
+      "prompt": { "es": "¿Cuál de estas es una de las principales hidroeléctricas de Panamá?", "en": "Which of these is one of Panama's main hydroelectric plants?" },
+      "correct": { "es": "Bayano", "en": "Bayano" },
+      "wrong": [
+        { "es": "Itaipú", "en": "Itaipú" },
+        { "es": "Guri", "en": "Guri" },
+        { "es": "Chixoy", "en": "Chixoy" }
+      ],
+      "moreCorrect": [
+        { "es": "Fortuna", "en": "Fortuna" },
+        { "es": "Estí", "en": "Estí" },
+        { "es": "Estrella", "en": "Estrella" },
+        { "es": "Los Valles", "en": "Los Valles" }
+      ],
+      "moreWrong": [
+        { "es": "Arenal", "en": "Arenal" },
+        { "es": "Reventazón", "en": "Reventazón" },
+        { "es": "El Cajón", "en": "El Cajón" }
       ]
     },
     {
@@ -219,6 +325,28 @@
         { "es": "En Chitré, Herrera", "en": "In Chitré, Herrera" },
         { "es": "En Santiago, Veraguas", "en": "In Santiago, Veraguas" },
         { "es": "En la isla Colón, Bocas del Toro", "en": "On Isla Colón, Bocas del Toro" }
+      ]
+    },
+    {
+      "questionId": 41,
+      "prompt": { "es": "¿Cuál de estos es un aeropuerto de Panamá?", "en": "Which of these is an airport in Panama?" },
+      "correct": { "es": "Tocumen", "en": "Tocumen" },
+      "wrong": [
+        { "es": "El Dorado", "en": "El Dorado" },
+        { "es": "Juan Santamaría", "en": "Juan Santamaría" },
+        { "es": "Augusto C. Sandino", "en": "Augusto C. Sandino" }
+      ],
+      "moreCorrect": [
+        { "es": "Marcos A. Gelabert (Albrook)", "en": "Marcos A. Gelabert (Albrook)" },
+        { "es": "Enrique Malek", "en": "Enrique Malek" },
+        { "es": "Howard", "en": "Howard" },
+        { "es": "Capitán Alonso Valderrama", "en": "Capitán Alonso Valderrama" },
+        { "es": "Rubén Cantú", "en": "Rubén Cantú" },
+        { "es": "Manuel Niño (Changuinola)", "en": "Manuel Niño (Changuinola)" }
+      ],
+      "moreWrong": [
+        { "es": "La Aurora", "en": "La Aurora" },
+        { "es": "Benito Juárez", "en": "Benito Juárez" }
       ]
     }
   ]

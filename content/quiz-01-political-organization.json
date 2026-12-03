@@ -59,6 +59,22 @@
         { "es": "El derecho a no pagar impuestos", "en": "The right not to pay taxes" },
         { "es": "El derecho a un empleo en el gobierno", "en": "The right to a government job" },
         { "es": "El derecho a votar desde los 16 años", "en": "The right to vote from age 16" }
+      ],
+      "moreCorrect": [
+        { "es": "La igualdad ante la ley", "en": "Equality before the law" },
+        { "es": "La libertad de pensamiento y expresión", "en": "Freedom of thought and expression" },
+        { "es": "La libertad de reunión y asociación", "en": "Freedom of assembly and association" },
+        { "es": "La libertad de conciencia, culto y enseñanza", "en": "Freedom of conscience, worship and teaching" },
+        { "es": "La libertad de tránsito", "en": "Freedom of movement" },
+        { "es": "El derecho a la propiedad privada", "en": "The right to private property" },
+        { "es": "La inviolabilidad de la correspondencia", "en": "The inviolability of correspondence" },
+        { "es": "La libertad individual", "en": "Individual liberty" },
+        { "es": "El derecho de petición", "en": "The right of petition" },
+        { "es": "El derecho al debido proceso", "en": "The right to due process" }
+      ],
+      "moreWrong": [
+        { "es": "El derecho a portar armas sin permiso", "en": "The right to carry weapons without a permit" },
+        { "es": "El derecho a recibir un salario del Estado", "en": "The right to receive a salary from the State" }
       ]
     },
     {
@@ -199,6 +215,28 @@
         { "es": "Ministerio de Defensa Nacional", "en": "Ministry of National Defense" },
         { "es": "Ministerio de Inmigración", "en": "Ministry of Immigration" },
         { "es": "Ministerio del Petróleo", "en": "Ministry of Petroleum" }
+      ],
+      "moreCorrect": [
+        { "es": "Ministerio de la Presidencia", "en": "Ministry of the Presidency" },
+        { "es": "Ministerio de Economía y Finanzas", "en": "Ministry of Economy and Finance" },
+        { "es": "Ministerio de Educación", "en": "Ministry of Education" },
+        { "es": "Ministerio de Obras Públicas", "en": "Ministry of Public Works" },
+        { "es": "Ministerio de Salud", "en": "Ministry of Health" },
+        { "es": "Ministerio de Trabajo y Desarrollo Laboral", "en": "Ministry of Labor and Workforce Development" },
+        { "es": "Ministerio de Comercio e Industrias", "en": "Ministry of Commerce and Industry" },
+        { "es": "Ministerio de Vivienda y Ordenamiento Territorial", "en": "Ministry of Housing and Land Planning" },
+        { "es": "Ministerio de Desarrollo Agropecuario", "en": "Ministry of Agricultural Development" },
+        { "es": "Ministerio de Desarrollo Social", "en": "Ministry of Social Development" },
+        { "es": "Ministerio para Asuntos del Canal", "en": "Ministry for Canal Affairs" },
+        { "es": "Ministerio de Cultura", "en": "Ministry of Culture" },
+        { "es": "Ministerio de Gobierno", "en": "Ministry of Government" },
+        { "es": "Ministerio de Relaciones Exteriores", "en": "Ministry of Foreign Affairs" },
+        { "es": "Ministerio de Ambiente", "en": "Ministry of the Environment" },
+        { "es": "Ministerio de la Mujer", "en": "Ministry of Women" }
+      ],
+      "moreWrong": [
+        { "es": "Ministerio de la Marina", "en": "Ministry of the Navy" },
+        { "es": "Ministerio de Asuntos Religiosos", "en": "Ministry of Religious Affairs" }
       ]
     },
     {
@@ -309,6 +347,16 @@
         { "es": "Expedir los pasaportes", "en": "Issuing passports" },
         { "es": "Juzgar los delitos comunes", "en": "Trying ordinary crimes" },
         { "es": "Aprobar el presupuesto nacional", "en": "Approving the national budget" }
+      ],
+      "moreCorrect": [
+        { "es": "Organizar las elecciones", "en": "Organizing elections" },
+        { "es": "Interpretar y aplicar la ley electoral", "en": "Interpreting and applying the electoral law" },
+        { "es": "Inscribir nacimientos, defunciones y naturalizaciones", "en": "Registering births, deaths and naturalizations" },
+        { "es": "Presentar proyectos de ley sobre materia electoral", "en": "Proposing bills on electoral matters" }
+      ],
+      "moreWrong": [
+        { "es": "Nombrar a los ministros de Estado", "en": "Appointing the cabinet ministers" },
+        { "es": "Dirigir la Policía Nacional", "en": "Commanding the National Police" }
       ]
     },
     {

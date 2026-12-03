@@ -116,8 +116,20 @@ def validate():
                 errors.append(f"{where}: needs exactly 3 wrong options, has {len(wrong)}")
             for w in wrong:
                 check_text(w, f"{where} wrong option", errors)
+            # Optional pools: the app picks one correct answer from correct + moreCorrect
+            # and 3 wrong ones from wrong + moreWrong each time the question comes up.
+            more_correct = item.get("moreCorrect", [])
+            more_wrong = item.get("moreWrong", [])
+            for key, pool in (("moreCorrect", more_correct), ("moreWrong", more_wrong)):
+                if key in item and (not isinstance(pool, list) or not pool):
+                    errors.append(f"{where}: {key}, if present, must be a non-empty list")
+                    continue
+                for t in pool:
+                    check_text(t, f"{where} {key} option", errors)
             for lang in ("es", "en"):
-                options = [item.get("correct", {}).get(lang)] + [w.get(lang) for w in wrong if isinstance(w, dict)]
+                options = [item.get("correct", {}).get(lang)] + [
+                    t.get(lang) for t in wrong + more_correct + more_wrong if isinstance(t, dict)
+                ]
                 if len(set(options)) != len(options):
                     errors.append(f"{where}: two options are identical in \"{lang}\"")
 

@@ -139,6 +139,27 @@
         { "es": "Gabriel García Márquez", "en": "Gabriel García Márquez" },
         { "es": "Rubén Darío", "en": "Rubén Darío" },
         { "es": "Pablo Neruda", "en": "Pablo Neruda" }
+      ],
+      "moreCorrect": [
+        { "es": "Demetrio Korsi", "en": "Demetrio Korsi" },
+        { "es": "Ricardo Miró", "en": "Ricardo Miró" },
+        { "es": "María Olimpia de Obaldía", "en": "María Olimpia de Obaldía" },
+        { "es": "Amelia Denis de Icaza", "en": "Amelia Denis de Icaza" },
+        { "es": "Joaquín Beleño", "en": "Joaquín Beleño" },
+        { "es": "Guillermo Andreve", "en": "Guillermo Andreve" },
+        { "es": "Elsie Alvarado de Ricord", "en": "Elsie Alvarado de Ricord" },
+        { "es": "Ernesto Endara", "en": "Ernesto Endara" },
+        { "es": "Rosa María Crespo de Britton", "en": "Rosa María Crespo de Britton" },
+        { "es": "Ramón Fonseca Mora", "en": "Ramón Fonseca Mora" },
+        { "es": "Juan David Morgan", "en": "Juan David Morgan" },
+        { "es": "Manuel Orestes Nieto", "en": "Manuel Orestes Nieto" }
+      ],
+      "moreWrong": [
+        { "es": "Gabriela Mistral", "en": "Gabriela Mistral" },
+        { "es": "Mario Vargas Llosa", "en": "Mario Vargas Llosa" },
+        { "es": "Jorge Luis Borges", "en": "Jorge Luis Borges" },
+        { "es": "Octavio Paz", "en": "Octavio Paz" },
+        { "es": "Julio Cortázar", "en": "Julio Cortázar" }
       ]
     },
     {
@@ -152,6 +173,25 @@
       ]
     },
     {
+      "questionId": 61,
+      "prompt": { "es": "¿Cuál de estos es un traje típico panameño?", "en": "Which of these is a traditional Panamanian costume?" },
+      "correct": { "es": "La pollera de gala", "en": "The pollera de gala" },
+      "wrong": [
+        { "es": "El huipil", "en": "The huipil" },
+        { "es": "La china poblana", "en": "The china poblana" },
+        { "es": "El poncho", "en": "The poncho" }
+      ],
+      "moreCorrect": [
+        { "es": "La montuna santeña", "en": "The montuna santeña" },
+        { "es": "La ocueña", "en": "The ocueña" },
+        { "es": "La basquiña", "en": "The basquiña" }
+      ],
+      "moreWrong": [
+        { "es": "El traje de charro", "en": "The charro suit" },
+        { "es": "El kimono", "en": "The kimono" }
+      ]
+    },
+    {
       "questionId": 62,
       "prompt": { "es": "¿Cuál de estos es un plato típico panameño?", "en": "Which of these is a traditional Panamanian dish?" },
       "correct": { "es": "Sancocho", "en": "Sancocho" },
@@ -159,6 +199,28 @@
         { "es": "Pupusas", "en": "Pupusas" },
         { "es": "Mole poblano", "en": "Mole poblano" },
         { "es": "Feijoada", "en": "Feijoada" }
+      ],
+      "moreCorrect": [
+        { "es": "Arroz con pollo", "en": "Arroz con pollo (chicken and rice)" },
+        { "es": "Tamal", "en": "Tamal" },
+        { "es": "Bollo de maíz nuevo", "en": "Bollo de maíz nuevo (fresh-corn bollo)" },
+        { "es": "Tortilla changa", "en": "Tortilla changa (sweet-corn tortilla)" },
+        { "es": "Bollo preñao", "en": "Bollo preñao (stuffed bollo)" },
+        { "es": "Pesada de nance", "en": "Pesada de nance (nance fruit pudding)" },
+        { "es": "Bienmesabe", "en": "Bienmesabe" },
+        { "es": "Manjar blanco", "en": "Manjar blanco" },
+        { "es": "Cocada", "en": "Cocada (coconut sweet)" },
+        { "es": "Hojaldre", "en": "Hojaldre (fried dough)" },
+        { "es": "Empanada", "en": "Empanada" },
+        { "es": "Torrejita de maíz nuevo", "en": "Torrejita de maíz nuevo (fresh-corn fritter)" },
+        { "es": "Chicheme", "en": "Chicheme (corn drink)" },
+        { "es": "Mondongo", "en": "Mondongo (tripe stew)" },
+        { "es": "Arroz con guandú", "en": "Arroz con guandú (rice with pigeon peas)" }
+      ],
+      "moreWrong": [
+        { "es": "Pozole", "en": "Pozole" },
+        { "es": "Locro", "en": "Locro" },
+        { "es": "Cuy asado", "en": "Cuy asado (roast guinea pig)" }
       ]
     },
     {
@@ -169,6 +231,19 @@
         { "es": "El tango", "en": "Tango" },
         { "es": "El mariachi", "en": "Mariachi" },
         { "es": "La samba", "en": "Samba" }
+      ],
+      "moreCorrect": [
+        { "es": "El pindín", "en": "Pindín" },
+        { "es": "El atravesao", "en": "The atravesao" },
+        { "es": "La cumbia", "en": "Cumbia" },
+        { "es": "El punto", "en": "The punto" },
+        { "es": "La tamborera", "en": "The tamborera" },
+        { "es": "Los bailes congos", "en": "Congo dances (bailes congos)" }
+      ],
+      "moreWrong": [
+        { "es": "El flamenco", "en": "Flamenco" },
+        { "es": "La bossa nova", "en": "Bossa nova" },
+        { "es": "La polca", "en": "Polka" }
       ]
     },
     {
@@ -199,6 +274,19 @@
         { "es": "Partido Acción Nacional (PAN)", "en": "National Action Party (PAN)" },
         { "es": "Partido Liberación Nacional", "en": "National Liberation Party" },
         { "es": "Partido Justicialista", "en": "Justicialist Party" }
+      ],
+      "moreCorrect": [
+        { "es": "Realizando Metas (RM)", "en": "Realizando Metas (RM)" },
+        { "es": "Cambio Democrático (CD)", "en": "Democratic Change (CD)" },
+        { "es": "Partido Panameñista", "en": "Panameñista Party" },
+        { "es": "MOLIRENA", "en": "MOLIRENA" },
+        { "es": "Frente Amplio por la Democracia (FAD)", "en": "Broad Front for Democracy (FAD)" },
+        { "es": "Movimiento Otro Camino (MOCA)", "en": "Otro Camino Movement (MOCA)" },
+        { "es": "Partido Alianza", "en": "Alianza Party" },
+        { "es": "Partido Popular (PP)", "en": "Popular Party (PP)" }
+      ],
+      "moreWrong": [
+        { "es": "Partido Colorado", "en": "Colorado Party" }
       ]
     },
     {
@@ -209,6 +297,18 @@
         { "es": "El Tiempo", "en": "El Tiempo" },
         { "es": "El País", "en": "El País" },
         { "es": "Clarín", "en": "Clarín" }
+      ],
+      "moreCorrect": [
+        { "es": "La Prensa", "en": "La Prensa" },
+        { "es": "Panamá América", "en": "Panamá América" },
+        { "es": "El Siglo", "en": "El Siglo" },
+        { "es": "Crítica", "en": "Crítica" },
+        { "es": "Mi Diario", "en": "Mi Diario" },
+        { "es": "Día a Día", "en": "Día a Día" }
+      ],
+      "moreWrong": [
+        { "es": "El Mercurio", "en": "El Mercurio" },
+        { "es": "El Universal", "en": "El Universal" }
       ]
     },
     {
@@ -269,6 +369,13 @@
         { "es": "En un desfile patrio", "en": "In a patriotic parade" },
         { "es": "En un edificio público", "en": "On a public building" },
         { "es": "En un acto escolar", "en": "At a school ceremony" }
+      ],
+      "moreCorrect": [
+        { "es": "Como adorno de clubes nocturnos o salas de baile", "en": "As decoration in nightclubs or dance halls" },
+        { "es": "En disfraces", "en": "In costumes" }
+      ],
+      "moreWrong": [
+        { "es": "En una ceremonia oficial", "en": "At an official ceremony" }
       ]
     },
     {
@@ -289,6 +396,50 @@
         { "es": "La Separación de Panamá de Colombia", "en": "Panama's Separation from Colombia" },
         { "es": "El Grito de Independencia de La Villa de Los Santos", "en": "The Cry of Independence of La Villa de Los Santos" },
         { "es": "La Independencia de Panamá de España", "en": "Panama's Independence from Spain" }
+      ]
+    },
+    {
+      "questionId": 70,
+      "prompt": { "es": "¿Qué se conmemora el 3 de noviembre?", "en": "What is commemorated on November 3?" },
+      "correct": { "es": "La Separación de Panamá de Colombia", "en": "Panama's Separation from Colombia" },
+      "wrong": [
+        { "es": "La Independencia de Panamá de España", "en": "Panama's Independence from Spain" },
+        { "es": "El Grito de Independencia de La Villa de Los Santos", "en": "The Cry of Independence of La Villa de Los Santos" },
+        { "es": "El Día de los Mártires", "en": "Martyrs' Day" }
+      ]
+    },
+    {
+      "questionId": 70,
+      "prompt": { "es": "¿Qué se conmemora el 10 de noviembre?", "en": "What is commemorated on November 10?" },
+      "correct": { "es": "El Grito de Independencia de La Villa de Los Santos", "en": "The Cry of Independence of La Villa de Los Santos" },
+      "wrong": [
+        { "es": "La Separación de Panamá de Colombia", "en": "Panama's Separation from Colombia" },
+        { "es": "La Independencia de Panamá de España", "en": "Panama's Independence from Spain" },
+        { "es": "La reafirmación de la separación, en la ciudad de Colón", "en": "The reaffirmation of the separation, in the city of Colón" }
+      ]
+    },
+    {
+      "questionId": 70,
+      "prompt": { "es": "¿Cuál de estas fechas es un día de fiesta o duelo nacional en Panamá?", "en": "Which of these dates is a national holiday or day of mourning in Panama?" },
+      "correct": { "es": "3 de noviembre", "en": "November 3" },
+      "wrong": [
+        { "es": "4 de julio", "en": "July 4" },
+        { "es": "15 de septiembre", "en": "September 15" },
+        { "es": "12 de octubre", "en": "October 12" }
+      ],
+      "moreCorrect": [
+        { "es": "1 de enero", "en": "January 1" },
+        { "es": "9 de enero", "en": "January 9" },
+        { "es": "1 de mayo", "en": "May 1" },
+        { "es": "5 de noviembre", "en": "November 5" },
+        { "es": "10 de noviembre", "en": "November 10" },
+        { "es": "28 de noviembre", "en": "November 28" },
+        { "es": "8 de diciembre", "en": "December 8" },
+        { "es": "20 de diciembre", "en": "December 20" },
+        { "es": "25 de diciembre", "en": "December 25" }
+      ],
+      "moreWrong": [
+        { "es": "14 de febrero", "en": "February 14" }
       ]
     },
     {
