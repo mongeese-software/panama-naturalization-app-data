@@ -313,42 +313,48 @@
     },
     {
       "questionId": 68,
-      "prompt": { "es": "¿En qué deporte se destacó Roberto Durán?", "en": "In which sport did Roberto Durán stand out?" },
-      "correct": { "es": "Boxeo", "en": "Boxing" },
-      "wrong": [
-        { "es": "Béisbol", "en": "Baseball" },
-        { "es": "Fútbol", "en": "Soccer" },
-        { "es": "Atletismo", "en": "Track and field" }
-      ]
-    },
-    {
-      "questionId": 68,
-      "prompt": { "es": "¿En qué deporte se destacó Mariano Rivera?", "en": "In which sport did Mariano Rivera stand out?" },
-      "correct": { "es": "Béisbol", "en": "Baseball" },
-      "wrong": [
-        { "es": "Boxeo", "en": "Boxing" },
-        { "es": "Natación", "en": "Swimming" },
-        { "es": "Fútbol", "en": "Soccer" }
-      ]
-    },
-    {
-      "questionId": 68,
-      "prompt": { "es": "¿En qué deporte se destacó Irving Saladino?", "en": "In which sport did Irving Saladino stand out?" },
-      "correct": { "es": "Atletismo", "en": "Track and field" },
-      "wrong": [
-        { "es": "Natación", "en": "Swimming" },
-        { "es": "Boxeo", "en": "Boxing" },
-        { "es": "Pesas", "en": "Weightlifting" }
-      ]
-    },
-    {
-      "questionId": 68,
       "prompt": { "es": "¿En qué campo se destaca Rubén Blades?", "en": "In which field does Rubén Blades stand out?" },
       "correct": { "es": "Música", "en": "Music" },
       "wrong": [
         { "es": "Pintura", "en": "Painting" },
         { "es": "Béisbol", "en": "Baseball" },
         { "es": "Física nuclear", "en": "Nuclear physics" }
+      ],
+      "variants": [
+        { "prompt": { "es": "¿En qué campo se destaca Olga Sinclair?", "en": "In which field does Olga Sinclair stand out?" }, "correct": { "es": "Pintura", "en": "Painting" } },
+        { "prompt": { "es": "¿En qué campo se destaca Osvaldo Ayala?", "en": "In which field does Osvaldo Ayala stand out?" }, "correct": { "es": "Música", "en": "Music" } },
+        { "prompt": { "es": "¿En qué campo se destaca Ulpiano Vergara?", "en": "In which field does Ulpiano Vergara stand out?" }, "correct": { "es": "Música", "en": "Music" } },
+        { "prompt": { "es": "¿En qué campo se destaca Dorindo Cárdenas?", "en": "In which field does Dorindo Cárdenas stand out?" }, "correct": { "es": "Música", "en": "Music" } },
+        { "prompt": { "es": "¿En qué campo se destaca Rosa María Crespo de Britton?", "en": "In which field does Rosa María Crespo de Britton stand out?" }, "correct": { "es": "Literatura", "en": "Literature" } },
+        { "prompt": { "es": "¿En qué campo se destaca Alfredo Sinclair?", "en": "In which field does Alfredo Sinclair stand out?" }, "correct": { "es": "Pintura", "en": "Painting" } },
+        { "prompt": { "es": "¿En qué campo se destaca Joaquín Beleño?", "en": "In which field does Joaquín Beleño stand out?" }, "correct": { "es": "Literatura", "en": "Literature" } },
+        { "prompt": { "es": "¿En qué campo se destaca Aurea Horta?", "en": "In which field does Aurea Horta stand out?" }, "correct": { "es": "Teatro", "en": "Theater" } },
+        { "prompt": { "es": "¿En qué campo se destaca Jorge Conte Porras?", "en": "In which field does Jorge Conte Porras stand out?" }, "correct": { "es": "Literatura", "en": "Literature" } },
+        { "prompt": { "es": "¿En qué campo se destaca Omar Alfano?", "en": "In which field does Omar Alfano stand out?" }, "correct": { "es": "Música", "en": "Music" } },
+        { "prompt": { "es": "¿En qué campo se destaca Adriano Herrera Barría?", "en": "In which field does Adriano Herrera Barría stand out?" }, "correct": { "es": "Pintura", "en": "Painting" } },
+        { "prompt": { "es": "¿En qué campo se destaca Guillermo Trujillo?", "en": "In which field does Guillermo Trujillo stand out?" }, "correct": { "es": "Pintura", "en": "Painting" } },
+        { "prompt": { "es": "¿En qué campo se destaca Ramón Fonseca Mora?", "en": "In which field does Ramón Fonseca Mora stand out?" }, "correct": { "es": "Literatura", "en": "Literature" } },
+        { "prompt": { "es": "¿En qué campo se destaca Juan Manuel Cedeño?", "en": "In which field does Juan Manuel Cedeño stand out?" }, "correct": { "es": "Pintura", "en": "Painting" } },
+        { "prompt": { "es": "¿En qué campo se destaca Manuel Chong Neto?", "en": "In which field does Manuel Chong Neto stand out?" }, "correct": { "es": "Pintura", "en": "Painting" } },
+        { "prompt": { "es": "¿En qué campo se destaca Mariano Rivera?", "en": "In which field does Mariano Rivera stand out?" }, "correct": { "es": "Béisbol", "en": "Baseball" } },
+        { "prompt": { "es": "¿En qué campo se destaca Carlos Lee?", "en": "In which field does Carlos Lee stand out?" }, "correct": { "es": "Béisbol", "en": "Baseball" } },
+        { "prompt": { "es": "¿En qué campo se destaca Roberto Durán?", "en": "In which field does Roberto Durán stand out?" }, "correct": { "es": "Boxeo", "en": "Boxing" } },
+        { "prompt": { "es": "¿En qué campo se destaca Eileen Coparropa?", "en": "In which field does Eileen Coparropa stand out?" }, "correct": { "es": "Natación", "en": "Swimming" } },
+        { "prompt": { "es": "¿En qué campo se destaca Julio César Dely Valdés?", "en": "In which field does Julio César Dely Valdés stand out?" }, "correct": { "es": "Fútbol", "en": "Soccer" } },
+        { "prompt": { "es": "¿En qué campo se destaca Jorge Luis Dely Valdés?", "en": "In which field does Jorge Luis Dely Valdés stand out?" }, "correct": { "es": "Fútbol", "en": "Soccer" } },
+        { "prompt": { "es": "¿En qué campo se destaca Bruce Chen?", "en": "In which field does Bruce Chen stand out?" }, "correct": { "es": "Béisbol", "en": "Baseball" } },
+        { "prompt": { "es": "¿En qué campo se destaca Rubén Rivera?", "en": "In which field does Rubén Rivera stand out?" }, "correct": { "es": "Béisbol", "en": "Baseball" } },
+        { "prompt": { "es": "¿En qué campo se destaca Irving Saladino?", "en": "In which field does Irving Saladino stand out?" }, "correct": { "es": "Atletismo", "en": "Track and field" } },
+        { "prompt": { "es": "¿En qué campo se destaca Bayano Kamani?", "en": "In which field does Bayano Kamani stand out?" }, "correct": { "es": "Atletismo", "en": "Track and field" } },
+        { "prompt": { "es": "¿En qué campo se destaca Rodney Carew?", "en": "In which field does Rodney Carew stand out?" }, "correct": { "es": "Béisbol", "en": "Baseball" } },
+        { "prompt": { "es": "¿En qué campo se destaca Ildefonso Lee?", "en": "In which field does Ildefonso Lee stand out?" }, "correct": { "es": "Pesas", "en": "Weightlifting" } },
+        { "prompt": { "es": "¿En qué campo se destaca Alonso Edwards?", "en": "In which field does Alonso Edwards stand out?" }, "correct": { "es": "Atletismo", "en": "Track and field" } },
+        { "prompt": { "es": "¿En qué campo se destaca Bernardo Lombardo?", "en": "In which field does Bernardo Lombardo stand out?" }, "correct": { "es": "Física nuclear", "en": "Nuclear physics" } },
+        { "prompt": { "es": "¿En qué campo se destaca Novencido Escobar?", "en": "In which field does Novencido Escobar stand out?" }, "correct": { "es": "Botánica", "en": "Botany" } },
+        { "prompt": { "es": "¿En qué campo se destaca Adán Ríos?", "en": "In which field does Adán Ríos stand out?" }, "correct": { "es": "Medicina", "en": "Medicine" } },
+        { "prompt": { "es": "¿En qué campo se destaca Delary Alberto Kan?", "en": "In which field does Delary Alberto Kan stand out?" }, "correct": { "es": "Medicina", "en": "Medicine" } },
+        { "prompt": { "es": "¿En qué campo se destaca Erika Podest Cardoze?", "en": "In which field does Erika Podest Cardoze stand out?" }, "correct": { "es": "Ingeniería espacial", "en": "Space engineering" } },
+        { "prompt": { "es": "¿En qué campo se destaca Mónica Pertuz?", "en": "In which field does Mónica Pertuz stand out?" }, "correct": { "es": "Ingeniería espacial", "en": "Space engineering" } }
       ]
     },
     {
@@ -386,36 +392,17 @@
         { "es": "La Separación de Panamá de Colombia", "en": "Panama's Separation from Colombia" },
         { "es": "El Grito de Independencia de La Villa de Los Santos", "en": "The Cry of Independence of La Villa de Los Santos" },
         { "es": "El Día de los Mártires", "en": "Martyrs' Day" }
-      ]
-    },
-    {
-      "questionId": 70,
-      "prompt": { "es": "¿Qué se conmemora el 5 de noviembre?", "en": "What is commemorated on November 5?" },
-      "correct": { "es": "La reafirmación de la separación, en la ciudad de Colón", "en": "The reaffirmation of the separation, in the city of Colón" },
-      "wrong": [
-        { "es": "La Separación de Panamá de Colombia", "en": "Panama's Separation from Colombia" },
-        { "es": "El Grito de Independencia de La Villa de Los Santos", "en": "The Cry of Independence of La Villa de Los Santos" },
-        { "es": "La Independencia de Panamá de España", "en": "Panama's Independence from Spain" }
-      ]
-    },
-    {
-      "questionId": 70,
-      "prompt": { "es": "¿Qué se conmemora el 3 de noviembre?", "en": "What is commemorated on November 3?" },
-      "correct": { "es": "La Separación de Panamá de Colombia", "en": "Panama's Separation from Colombia" },
-      "wrong": [
-        { "es": "La Independencia de Panamá de España", "en": "Panama's Independence from Spain" },
-        { "es": "El Grito de Independencia de La Villa de Los Santos", "en": "The Cry of Independence of La Villa de Los Santos" },
-        { "es": "El Día de los Mártires", "en": "Martyrs' Day" }
-      ]
-    },
-    {
-      "questionId": 70,
-      "prompt": { "es": "¿Qué se conmemora el 10 de noviembre?", "en": "What is commemorated on November 10?" },
-      "correct": { "es": "El Grito de Independencia de La Villa de Los Santos", "en": "The Cry of Independence of La Villa de Los Santos" },
-      "wrong": [
-        { "es": "La Separación de Panamá de Colombia", "en": "Panama's Separation from Colombia" },
-        { "es": "La Independencia de Panamá de España", "en": "Panama's Independence from Spain" },
-        { "es": "La reafirmación de la separación, en la ciudad de Colón", "en": "The reaffirmation of the separation, in the city of Colón" }
+      ],
+      "variants": [
+        { "prompt": { "es": "¿Qué se conmemora el 1 de enero?", "en": "What is commemorated on January 1?" }, "correct": { "es": "El Año Nuevo", "en": "New Year's Day" } },
+        { "prompt": { "es": "¿Qué se conmemora el 9 de enero?", "en": "What is commemorated on January 9?" }, "correct": { "es": "El Día de los Mártires", "en": "Martyrs' Day" } },
+        { "prompt": { "es": "¿Qué se conmemora el 1 de mayo?", "en": "What is commemorated on May 1?" }, "correct": { "es": "El Día del Trabajador", "en": "Labor Day" } },
+        { "prompt": { "es": "¿Qué se conmemora el 3 de noviembre?", "en": "What is commemorated on November 3?" }, "correct": { "es": "La Separación de Panamá de Colombia", "en": "Panama's Separation from Colombia" } },
+        { "prompt": { "es": "¿Qué se conmemora el 5 de noviembre?", "en": "What is commemorated on November 5?" }, "correct": { "es": "La reafirmación de la separación, en la ciudad de Colón", "en": "The reaffirmation of the separation, in the city of Colón" } },
+        { "prompt": { "es": "¿Qué se conmemora el 10 de noviembre?", "en": "What is commemorated on November 10?" }, "correct": { "es": "El Grito de Independencia de La Villa de Los Santos", "en": "The Cry of Independence of La Villa de Los Santos" } },
+        { "prompt": { "es": "¿Qué se conmemora el 8 de diciembre?", "en": "What is commemorated on December 8?" }, "correct": { "es": "El Día de la Madre", "en": "Mother's Day" } },
+        { "prompt": { "es": "¿Qué se conmemora el 20 de diciembre?", "en": "What is commemorated on December 20?" }, "correct": { "es": "Duelo nacional por las víctimas de la invasión de Estados Unidos de 1989", "en": "National mourning for the victims of the 1989 U.S. invasion" } },
+        { "prompt": { "es": "¿Qué se conmemora el 25 de diciembre?", "en": "What is commemorated on December 25?" }, "correct": { "es": "La Navidad", "en": "Christmas" } }
       ]
     },
     {
@@ -450,16 +437,6 @@
         { "es": "El segundo domingo de mayo", "en": "The second Sunday in May" },
         { "es": "El 10 de mayo", "en": "May 10" },
         { "es": "El 1 de mayo", "en": "May 1" }
-      ]
-    },
-    {
-      "questionId": 70,
-      "prompt": { "es": "¿Qué se conmemora el 20 de diciembre?", "en": "What is commemorated on December 20?" },
-      "correct": { "es": "Duelo nacional por las víctimas de la invasión de Estados Unidos de 1989", "en": "National mourning for the victims of the 1989 U.S. invasion" },
-      "wrong": [
-        { "es": "El Día de los Mártires", "en": "Martyrs' Day" },
-        { "es": "La Independencia de Panamá de España", "en": "Panama's Independence from Spain" },
-        { "es": "La Separación de Panamá de Colombia", "en": "Panama's Separation from Colombia" }
       ]
     },
     {

@@ -126,6 +126,37 @@ def validate():
                     continue
                 for t in pool:
                     check_text(t, f"{where} {key} option", errors)
+            # Optional variants: the same question about different things ("where is
+            # the X airport?"). The app asks one per round; the other variants' answers
+            # are wrong options for it, along with wrong + moreWrong.
+            variants = item.get("variants")
+            if variants is not None:
+                if not isinstance(variants, list) or not variants:
+                    errors.append(f"{where}: variants, if present, must be a non-empty list")
+                    continue
+                if "moreCorrect" in item:
+                    errors.append(f"{where}: an item can't have both variants and moreCorrect")
+                asked = [{"prompt": item.get("prompt"), "correct": item.get("correct")}] + variants
+                for v in variants:
+                    check_text(v.get("prompt"), f"{where} variant prompt", errors)
+                    check_text(v.get("correct"), f"{where} variant answer", errors)
+                prompts = [v.get("prompt", {}).get("es") for v in asked]
+                if len(set(prompts)) != len(prompts):
+                    errors.append(f"{where}: two variants have the same prompt")
+                texts = [v.get("correct") for v in asked] + wrong + more_wrong
+                # The same Spanish must always have the same English, and vice versa,
+                # or the app could show what looks like the same option twice.
+                pairs = {(t.get("es"), t.get("en")) for t in texts if isinstance(t, dict)}
+                for lang in (0, 1):
+                    keys = [pair[lang] for pair in pairs]
+                    if len(set(keys)) != len(keys):
+                        errors.append(f"{where}: one text has two different translations")
+                for v in asked:
+                    answer = v.get("correct")
+                    others = {pair for pair in pairs if answer is None or pair != (answer.get("es"), answer.get("en"))}
+                    if len(others) < 3:
+                        errors.append(f"{where}: variant \"{v.get('prompt', {}).get('es')}\" has fewer than 3 wrong options")
+                continue
             for lang in ("es", "en"):
                 options = [item.get("correct", {}).get(lang)] + [
                     t.get(lang) for t in wrong + more_correct + more_wrong if isinstance(t, dict)

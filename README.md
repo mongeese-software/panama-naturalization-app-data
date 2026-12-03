@@ -75,6 +75,13 @@ Sources: corregimientos from the Tribunal Electoral's 2024 election results
   `moreCorrect` and 3 wrong ones from `wrong` + `moreWrong`. Every option in an item
   must be different, and every `moreCorrect` answer must be right for the prompt as
   worded. Older app versions ignore the pools and use `correct` and `wrong`.
+- **Variants** (optional) are for the same question about different things, like
+  "where is the X airport?". Add `variants`, a list of `{ "prompt", "correct" }`;
+  the item's own `prompt` and `correct` count as one of them. Each time the item
+  comes up, the app asks one variant at random, and its wrong options come from the
+  other variants' answers plus `wrong` and `moreWrong`. Answers may repeat across
+  variants (two airports in the same city). An item can't have both `variants` and
+  `moreCorrect`. Older app versions ignore variants and ask the item's own prompt.
 - **`sourceConflict`** (optional) notes where the unofficial
   NaturalizaciónPanamá.com guide disagrees with the official one.
 - Changing the *structure* of the JSON (renaming or removing fields) can break

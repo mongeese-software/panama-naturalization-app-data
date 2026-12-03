@@ -59,36 +59,22 @@
         { "es": "Santiago", "en": "Santiago" },
         { "es": "Chitré", "en": "Chitré" },
         { "es": "Penonomé", "en": "Penonomé" }
-      ]
-    },
-    {
-      "questionId": 31,
-      "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Veraguas?", "en": "What is the capital of Veraguas province?" },
-      "correct": { "es": "Santiago", "en": "Santiago" },
-      "wrong": [
-        { "es": "Las Tablas", "en": "Las Tablas" },
-        { "es": "La Chorrera", "en": "La Chorrera" },
-        { "es": "David", "en": "David" }
-      ]
-    },
-    {
-      "questionId": 31,
-      "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Los Santos?", "en": "What is the capital of Los Santos province?" },
-      "correct": { "es": "Las Tablas", "en": "Las Tablas" },
-      "wrong": [
-        { "es": "Chitré", "en": "Chitré" },
-        { "es": "Penonomé", "en": "Penonomé" },
-        { "es": "La Palma", "en": "La Palma" }
-      ]
-    },
-    {
-      "questionId": 31,
-      "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Coclé?", "en": "What is the capital of Coclé province?" },
-      "correct": { "es": "Penonomé", "en": "Penonomé" },
-      "wrong": [
-        { "es": "Chitré", "en": "Chitré" },
-        { "es": "Santiago", "en": "Santiago" },
-        { "es": "La Chorrera", "en": "La Chorrera" }
+      ],
+      "variants": [
+        { "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Bocas del Toro?", "en": "What is the capital of Bocas del Toro province?" }, "correct": { "es": "Bocas del Toro", "en": "Bocas del Toro" } },
+        { "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Coclé?", "en": "What is the capital of Coclé province?" }, "correct": { "es": "Penonomé", "en": "Penonomé" } },
+        { "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Colón?", "en": "What is the capital of Colón province?" }, "correct": { "es": "Colón", "en": "Colón" } },
+        { "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Darién?", "en": "What is the capital of Darién province?" }, "correct": { "es": "La Palma", "en": "La Palma" } },
+        { "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Herrera?", "en": "What is the capital of Herrera province?" }, "correct": { "es": "Chitré", "en": "Chitré" } },
+        { "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Los Santos?", "en": "What is the capital of Los Santos province?" }, "correct": { "es": "Las Tablas", "en": "Las Tablas" } },
+        { "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Panamá?", "en": "What is the capital of Panamá province?" }, "correct": { "es": "Panamá", "en": "Panama City" } },
+        { "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Panamá Oeste?", "en": "What is the capital of Panamá Oeste province?" }, "correct": { "es": "La Chorrera", "en": "La Chorrera" } },
+        { "prompt": { "es": "¿Cuál es la capital (cabecera) de la provincia de Veraguas?", "en": "What is the capital of Veraguas province?" }, "correct": { "es": "Santiago", "en": "Santiago" } },
+        { "prompt": { "es": "¿Cuál es la cabecera de la Comarca Kuna Yala?", "en": "What is the capital of the Kuna Yala Comarca?" }, "correct": { "es": "El Porvenir", "en": "El Porvenir" } },
+        { "prompt": { "es": "¿Cuál es la cabecera de la Comarca Emberá Wounaán?", "en": "What is the capital of the Emberá Wounaán Comarca?" }, "correct": { "es": "Unión Chocó", "en": "Unión Chocó" } },
+        { "prompt": { "es": "¿Cuál es la cabecera de la Comarca Ngäbe-Buglé?", "en": "What is the capital of the Ngäbe-Buglé Comarca?" }, "correct": { "es": "Buabidí", "en": "Buabidí" } },
+        { "prompt": { "es": "¿Cuál es la cabecera de la Comarca Kuna de Madugandí?", "en": "What is the capital of the Kuna de Madugandí Comarca?" }, "correct": { "es": "Akua Yala", "en": "Akua Yala" } },
+        { "prompt": { "es": "¿Cuál es la cabecera de la Comarca Naso Tjër Di?", "en": "What is the capital of the Naso Tjër Di Comarca?" }, "correct": { "es": "Sieyic", "en": "Sieyic" } }
       ]
     },
     {
@@ -139,16 +125,18 @@
         { "es": "Panamá", "en": "Panamá" },
         { "es": "Chiriquí", "en": "Chiriquí" },
         { "es": "Bocas del Toro", "en": "Bocas del Toro" }
-      ]
-    },
-    {
-      "questionId": 34,
-      "prompt": { "es": "¿En qué provincia está el puerto de Balboa?", "en": "In which province is the port of Balboa?" },
-      "correct": { "es": "Panamá", "en": "Panamá" },
-      "wrong": [
-        { "es": "Colón", "en": "Colón" },
-        { "es": "Panamá Oeste", "en": "Panamá Oeste" },
-        { "es": "Coclé", "en": "Coclé" }
+      ],
+      "variants": [
+        { "prompt": { "es": "¿En qué provincia está el puerto de Balboa?", "en": "In which province is the port of Balboa?" }, "correct": { "es": "Panamá", "en": "Panamá" } },
+        { "prompt": { "es": "¿En qué provincia está el puerto de Bahía las Minas?", "en": "In which province is the port of Bahía las Minas?" }, "correct": { "es": "Colón", "en": "Colón" } },
+        { "prompt": { "es": "¿En qué provincia está el puerto de Vacamonte?", "en": "In which province is the port of Vacamonte?" }, "correct": { "es": "Panamá Oeste", "en": "Panamá Oeste" } },
+        { "prompt": { "es": "¿En qué provincia está el puerto de Armuelles?", "en": "In which province is the port of Armuelles?" }, "correct": { "es": "Chiriquí", "en": "Chiriquí" } },
+        { "prompt": { "es": "¿En qué provincia está el puerto de Pedregal?", "en": "In which province is the port of Pedregal?" }, "correct": { "es": "Chiriquí", "en": "Chiriquí" } },
+        { "prompt": { "es": "¿En qué provincia está el puerto de Almirante?", "en": "In which province is the port of Almirante?" }, "correct": { "es": "Bocas del Toro", "en": "Bocas del Toro" } },
+        { "prompt": { "es": "¿En qué provincia está el puerto de Aguadulce?", "en": "In which province is the port of Aguadulce?" }, "correct": { "es": "Coclé", "en": "Coclé" } },
+        { "prompt": { "es": "¿En qué provincia está el puerto de Boca Parita?", "en": "In which province is the port of Boca Parita?" }, "correct": { "es": "Herrera", "en": "Herrera" } },
+        { "prompt": { "es": "¿En qué provincia está el puerto de Mensabé?", "en": "In which province is the port of Mensabé?" }, "correct": { "es": "Los Santos", "en": "Los Santos" } },
+        { "prompt": { "es": "¿En qué provincia está el puerto de Mutis?", "en": "In which province is the port of Mutis?" }, "correct": { "es": "Veraguas", "en": "Veraguas" } }
       ]
     },
     {
@@ -315,16 +303,15 @@
         { "es": "En David, Chiriquí", "en": "In David, Chiriquí" },
         { "es": "En Colón", "en": "In Colón" },
         { "es": "En Santiago, Veraguas", "en": "In Santiago, Veraguas" }
-      ]
-    },
-    {
-      "questionId": 41,
-      "prompt": { "es": "¿Dónde está el aeropuerto internacional Enrique Malek?", "en": "Where is Enrique Malek International Airport?" },
-      "correct": { "es": "En David, Chiriquí", "en": "In David, Chiriquí" },
-      "wrong": [
-        { "es": "En Chitré, Herrera", "en": "In Chitré, Herrera" },
-        { "es": "En Santiago, Veraguas", "en": "In Santiago, Veraguas" },
-        { "es": "En la isla Colón, Bocas del Toro", "en": "On Isla Colón, Bocas del Toro" }
+      ],
+      "variants": [
+        { "prompt": { "es": "¿Dónde está el aeropuerto internacional Marcos A. Gelabert?", "en": "Where is Marcos A. Gelabert International Airport?" }, "correct": { "es": "En la ciudad de Panamá", "en": "In Panama City" } },
+        { "prompt": { "es": "¿Dónde está el aeropuerto internacional Enrique Malek?", "en": "Where is Enrique Malek International Airport?" }, "correct": { "es": "En David, Chiriquí", "en": "In David, Chiriquí" } },
+        { "prompt": { "es": "¿Dónde está el aeropuerto de Howard?", "en": "Where is Howard Airport?" }, "correct": { "es": "En Arraiján, Panamá Oeste", "en": "In Arraiján, Panamá Oeste" } },
+        { "prompt": { "es": "¿Dónde está el aeropuerto Capitán Alonso Valderrama?", "en": "Where is Capitán Alonso Valderrama Airport?" }, "correct": { "es": "En Chitré, Herrera", "en": "In Chitré, Herrera" } },
+        { "prompt": { "es": "¿Dónde está el aeropuerto Rubén Cantú?", "en": "Where is Rubén Cantú Airport?" }, "correct": { "es": "En Santiago, Veraguas", "en": "In Santiago, Veraguas" } },
+        { "prompt": { "es": "¿Dónde está el aeropuerto Manuel Niño?", "en": "Where is Manuel Niño Airport?" }, "correct": { "es": "En Changuinola, Bocas del Toro", "en": "In Changuinola, Bocas del Toro" } },
+        { "prompt": { "es": "¿Dónde está el aeropuerto internacional de Bocas del Toro?", "en": "Where is Bocas del Toro International Airport?" }, "correct": { "es": "En la isla Colón, Bocas del Toro", "en": "On Isla Colón, Bocas del Toro" } }
       ]
     },
     {
