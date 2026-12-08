@@ -82,6 +82,11 @@ Sources: corregimientos from the Tribunal Electoral's 2024 election results
   other variants' answers plus `wrong` and `moreWrong`. Answers may repeat across
   variants (two airports in the same city). An item can't have both `variants` and
   `moreCorrect`. Older app versions ignore variants and ask the item's own prompt.
+- **Modules** (optional, in a section file) split the section into short study
+  units by topic: `modules` is a list of `{ "title", "questionIds" }`, and every
+  question in the section must be in exactly one module. Aim for 3–5 questions.
+  The app teaches and quizzes one module at a time; without `modules` it splits
+  the section into even chunks. Older app versions ignore modules.
 - **`sourceConflict`** (optional) notes where the unofficial
   NaturalizaciónPanamá.com guide disagrees with the official one.
 - Changing the *structure* of the JSON (renaming or removing fields) can break

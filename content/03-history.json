@@ -4,6 +4,11 @@
     "number": 3,
     "title": { "es": "Historia", "en": "History" }
   },
+  "modules": [
+    { "title": { "es": "Descubrimiento y conquista", "en": "Discovery and conquest" }, "questionIds": [42, 43, 44, 45, 46] },
+    { "title": { "es": "Independencia y separación", "en": "Independence and separation" }, "questionIds": [47, 48, 49, 50, 51] },
+    { "title": { "es": "La República", "en": "The Republic" }, "questionIds": [52, 53, 54, 55] }
+  ],
   "questions": [
     {
       "id": 42,

@@ -4,6 +4,11 @@
     "number": 2,
     "title": { "es": "Geografía", "en": "Geography" }
   },
+  "modules": [
+    { "title": { "es": "El territorio", "en": "The territory" }, "questionIds": [30, 31, 32, 33] },
+    { "title": { "es": "Economía y recursos", "en": "Economy and resources" }, "questionIds": [34, 35, 36, 37, 38] },
+    { "title": { "es": "Población e infraestructura", "en": "People and infrastructure" }, "questionIds": [39, 40, 41] }
+  ],
   "questions": [
     {
       "id": 30,

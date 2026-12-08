@@ -87,6 +87,27 @@ def validate():
             if "sourceConflict" in q:
                 check_text(q["sourceConflict"], f"{where} sourceConflict", errors)
 
+        # Modules (optional): every question in exactly one, in this section.
+        if "modules" in data:
+            section_ids = {q.get("id") for q in data.get("questions", [])}
+            placed = []
+            for i, module in enumerate(data["modules"] or [], 1):
+                where = f"{path.name} modules[{i}]"
+                check_text(module.get("title"), f"{where} title", errors)
+                ids = module.get("questionIds")
+                if not ids or not all(isinstance(qid, int) for qid in ids):
+                    errors.append(f"{where}: questionIds must be a non-empty list of question ids")
+                    continue
+                for qid in ids:
+                    if qid not in section_ids:
+                        errors.append(f"{where}: Q{qid} is not a question in this section")
+                placed += ids
+            for qid in sorted({qid for qid in placed if placed.count(qid) > 1}):
+                errors.append(f"{path.name}: Q{qid} is in more than one module")
+            missing = sorted(section_ids - set(placed))
+            if missing:
+                errors.append(f"{path.name}: questions {missing} aren't in any module")
+
     if questions:
         expected = set(range(1, max(questions) + 1))
         missing = sorted(expected - set(questions))

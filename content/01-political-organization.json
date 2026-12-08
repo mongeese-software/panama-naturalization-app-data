@@ -4,6 +4,15 @@
     "number": 1,
     "title": { "es": "Organización Política", "en": "Political Organization" }
   },
+  "modules": [
+    { "title": { "es": "La Constitución y el Gobierno", "en": "The Constitution and the Government" }, "questionIds": [1, 2, 3, 4] },
+    { "title": { "es": "La nacionalidad", "en": "Nationality" }, "questionIds": [5, 6, 7, 8, 9] },
+    { "title": { "es": "El voto y los cargos de elección", "en": "Voting and elected offices" }, "questionIds": [10, 11, 28, 29] },
+    { "title": { "es": "El Órgano Ejecutivo", "en": "The Executive Branch" }, "questionIds": [12, 13, 14, 15, 16] },
+    { "title": { "es": "Legislativo, Judicial y Ministerio Público", "en": "Legislative, Judicial and Public Ministry" }, "questionIds": [17, 18, 19, 20] },
+    { "title": { "es": "Gobierno local", "en": "Local government" }, "questionIds": [21, 22, 23] },
+    { "title": { "es": "El Tribunal Electoral", "en": "The Electoral Tribunal" }, "questionIds": [24, 25, 26, 27] }
+  ],
   "questions": [
     {
       "id": 1,

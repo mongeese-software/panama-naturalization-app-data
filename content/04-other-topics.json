@@ -4,6 +4,12 @@
     "number": 4,
     "title": { "es": "Otros Aspectos", "en": "Other Topics" }
   },
+  "modules": [
+    { "title": { "es": "Símbolos patrios", "en": "National symbols" }, "questionIds": [56, 57, 64, 69, 71] },
+    { "title": { "es": "Literatura", "en": "Literature" }, "questionIds": [58, 59, 60] },
+    { "title": { "es": "Tradiciones y fiestas", "en": "Traditions and holidays" }, "questionIds": [61, 62, 63, 70] },
+    { "title": { "es": "Personajes y vida pública", "en": "Notable people and public life" }, "questionIds": [65, 66, 67, 68] }
+  ],
   "questions": [
     {
       "id": 56,
